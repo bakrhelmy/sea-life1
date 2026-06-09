@@ -1,0 +1,409 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+// ─────────────────────────────────────────
+// CTA — Hero-connected conversion section
+// ─────────────────────────────────────────
+
+.cta {
+  position: relative;
+  overflow: hidden;
+  padding: $spacing-24 0;
+
+  @include lg  { padding: $spacing-20 0; }
+  @include md  { padding: $spacing-16 0; }
+  @include sm  { padding: $spacing-12 0; }
+}
+
+// ── Background (mirrors Hero) ─────────────
+.cta__bg_wrap {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+}
+
+.cta__bg {
+  position: absolute;
+  inset: -8% 0;
+  will-change: transform;
+}
+
+.cta__overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background:
+    linear-gradient(
+      105deg,
+      rgba(5, 5, 4, 0.94)  0%,
+      rgba(5, 5, 4, 0.86)  42%,
+      rgba(107, 0, 0, 0.55) 100%
+    );
+}
+
+.cta__overlay_vignette {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  background:
+    radial-gradient(ellipse 70% 50% at 80% 50%, rgba(201, 162, 39, 0.08) 0%, transparent 65%),
+    radial-gradient(ellipse 60% 60% at 50% 100%, rgba(0, 0, 0, 0.55) 0%, transparent 70%);
+}
+
+// ── Layout ────────────────────────────────
+.cta__container {
+  @include container;
+  position: relative;
+  z-index: 3;
+  display: grid;
+  grid-template-columns: 1fr 340px;
+  align-items: center;
+  gap: $spacing-12;
+
+  @include lg  { grid-template-columns: 1fr 300px; gap: $spacing-10; }
+  @include md  { grid-template-columns: 1fr; gap: $spacing-8; }
+}
+
+// ── Content column ──────────────────────
+.cta__content {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.85s cubic-bezier(0.16, 1, 0.3, 1),
+              transform 0.85s cubic-bezier(0.16, 1, 0.3, 1);
+
+  .cta_visible & {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.cta__eyebrow {
+  display: flex;
+  align-items: center;
+  gap: $spacing-3;
+  margin-bottom: $spacing-5;
+}
+
+.cta__eyebrow_badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  background: rgba(201, 162, 39, 0.12);
+  border: 1px solid rgba(201, 162, 39, 0.35);
+  color: $color-accent;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  padding: 5px $spacing-3;
+  border-radius: $border-radius-sm;
+
+  svg { color: $color-accent; }
+}
+
+.cta__eyebrow_sep {
+  width: 1px;
+  height: 14px;
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.cta__eyebrow_since {
+  font-size: 10px;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.38);
+  letter-spacing: 2px;
+}
+
+.cta__title {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-2;
+  margin-bottom: $spacing-5;
+}
+
+.cta__title_line1 {
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 800;
+  color: $color-white;
+  line-height: 1.08;
+  letter-spacing: -1px;
+  display: block;
+}
+
+.cta__title_line2 {
+  font-size: clamp(1.4rem, 2.8vw, 2rem);
+  font-weight: 600;
+  color: $color-accent;
+  line-height: 1.15;
+  letter-spacing: -0.5px;
+  display: block;
+}
+
+.cta__subtitle {
+  font-size: clamp(0.9rem, 1.1vw, 1.05rem);
+  color: rgba(255, 255, 255, 0.62);
+  line-height: 1.8;
+  max-width: 560px;
+  margin-bottom: $spacing-8;
+
+  @include md { max-width: 100%; margin-bottom: $spacing-6; }
+}
+
+// ── Actions ─────────────────────────────
+.cta__actions {
+  display: flex;
+  align-items: center;
+  gap: $spacing-3;
+  flex-wrap: wrap;
+  margin-bottom: $spacing-6;
+
+  @include sm {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
+
+.cta__btn_primary {
+  display: inline-flex;
+  align-items: center;
+  gap: $spacing-2;
+  background: $color-primary;
+  color: $color-white;
+  padding: 13px $spacing-8;
+  border-radius: $border-radius-md;
+  font-weight: 700;
+  font-size: $font-size-base;
+  border: 2px solid $color-primary;
+  transition: background $transition-base, border-color $transition-base, transform $transition-base;
+  white-space: nowrap;
+
+  &:hover {
+    background: $color-primary-light;
+    border-color: $color-primary-light;
+    transform: translateY(-2px);
+  }
+  &:active { transform: translateY(0); }
+
+  @include sm { justify-content: center; }
+}
+
+.cta__btn_secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: $color-white;
+  padding: 13px $spacing-6;
+  border-radius: $border-radius-md;
+  font-weight: 600;
+  font-size: $font-size-base;
+  border: 1.5px solid rgba(255, 255, 255, 0.28);
+  background: rgba(255, 255, 255, 0.06);
+  transition: background $transition-base, border-color $transition-base, transform $transition-base;
+  white-space: nowrap;
+
+  &:hover {
+    background: rgba(255, 255, 255, 0.12);
+    border-color: rgba(255, 255, 255, 0.45);
+    transform: translateY(-2px);
+  }
+  &:active { transform: translateY(0); }
+}
+
+.cta__btn_whatsapp {
+  display: inline-flex;
+  align-items: center;
+  gap: $spacing-2;
+  color: #4ade80;
+  padding: 13px $spacing-6;
+  border-radius: $border-radius-md;
+  font-weight: 600;
+  font-size: $font-size-base;
+  border: 1.5px solid rgba(74, 222, 128, 0.4);
+  background: rgba(74, 222, 128, 0.06);
+  transition: background $transition-base, border-color $transition-base, transform $transition-base;
+  white-space: nowrap;
+
+  &:hover {
+    background: rgba(74, 222, 128, 0.12);
+    border-color: rgba(74, 222, 128, 0.65);
+    transform: translateY(-2px);
+  }
+  &:active { transform: translateY(0); }
+
+  @include sm { justify-content: center; }
+}
+
+// ── Trust chips ─────────────────────────
+.cta__chips {
+  display: flex;
+  align-items: center;
+  gap: $spacing-2;
+  flex-wrap: wrap;
+}
+
+.cta__chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: $border-radius-full;
+  padding: 5px $spacing-4;
+  font-size: 11px;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.6);
+  letter-spacing: 0.3px;
+  transition: background $transition-fast, border-color $transition-fast, color $transition-fast;
+  white-space: nowrap;
+
+  &:hover {
+    background: rgba(201, 162, 39, 0.1);
+    border-color: rgba(201, 162, 39, 0.3);
+    color: $color-accent;
+  }
+}
+
+.cta__chip_icon {
+  font-size: 7px;
+  color: $color-accent;
+  line-height: 1;
+}
+
+// ── Trust panel ─────────────────────────
+.cta__panel {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: $border-radius-lg;
+  padding: $spacing-6;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  opacity: 0;
+  transform: translateY(24px) translateX(12px);
+  transition: opacity 0.85s cubic-bezier(0.16, 1, 0.3, 1) 0.15s,
+              transform 0.85s cubic-bezier(0.16, 1, 0.3, 1) 0.15s;
+
+  .cta_visible & {
+    opacity: 1;
+    transform: none;
+  }
+
+  @include motion-safe {
+    .cta_visible & {
+      animation: panelFloat 6s ease-in-out infinite;
+    }
+  }
+
+  @include md {
+    transform: translateY(24px);
+
+    .cta_visible & {
+      transform: none;
+    }
+  }
+}
+
+.cta__panel_header {
+  margin-bottom: $spacing-5;
+}
+
+.cta__panel_label {
+  @include section-eyebrow;
+  margin-bottom: 0;
+  color: rgba(255, 255, 255, 0.45);
+}
+
+.cta__certs {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-3;
+}
+
+.cta__cert {
+  display: flex;
+  align-items: center;
+  gap: $spacing-3;
+  padding: $spacing-3 $spacing-4;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: $border-radius-md;
+  border-inline-start: 3px solid var(--cert-color, $color-accent);
+  transition: background $transition-fast, border-color $transition-fast;
+
+  &:hover {
+    background: rgba(255, 255, 255, 0.08);
+  }
+}
+
+.cta__cert_abbr {
+  font-size: $font-size-xs;
+  font-weight: 800;
+  color: $color-accent;
+  letter-spacing: 1px;
+  min-width: 36px;
+}
+
+.cta__cert_name {
+  flex: 1;
+  font-size: 11px;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.65);
+  line-height: 1.4;
+}
+
+.cta__cert_check {
+  color: #4ade80;
+  flex-shrink: 0;
+  opacity: 0.85;
+}
+
+.cta__panel_divider {
+  height: 1px;
+  background: rgba(255, 255, 255, 0.1);
+  margin: $spacing-5 0;
+}
+
+.cta__metrics {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: $spacing-4;
+}
+
+.cta__metric {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+
+  &:last-child {
+    grid-column: 1 / -1;
+    padding-top: $spacing-2;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+  }
+}
+
+.cta__metric_value {
+  font-size: $font-size-2xl;
+  font-weight: 800;
+  color: $color-white;
+  letter-spacing: -0.5px;
+  line-height: 1;
+}
+
+.cta__metric_value_sm {
+  font-size: $font-size-sm;
+  font-weight: 700;
+  color: $color-accent;
+  line-height: 1.3;
+}
+
+.cta__metric_label {
+  font-size: 10px;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.42);
+  letter-spacing: 0.3px;
+  line-height: 1.4;
+}
+
+@keyframes panelFloat {
+  0%, 100% { transform: translateY(0); }
+  50%       { transform: translateY(-4px); }
+}

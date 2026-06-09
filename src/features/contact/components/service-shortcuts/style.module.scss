@@ -1,0 +1,133 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+.shortcuts {
+  @include section-padding-sm;
+  background: $surface-secondary;
+  border-top: 1px solid $color-gray-200;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.shortcuts_visible {
+  opacity: 1;
+  transform: none;
+}
+
+.shortcuts__container {
+  @include container;
+}
+
+.shortcuts__header {
+  text-align: center;
+  max-width: 640px;
+  margin: 0 auto $spacing-10;
+
+  @include md { margin-bottom: $spacing-8; }
+}
+
+.shortcuts__eyebrow {
+  @include section-eyebrow;
+  color: $color-primary;
+}
+
+.shortcuts__title {
+  font-size: $font-size-3xl;
+  font-weight: 800;
+  color: $color-text;
+  margin-bottom: $spacing-4;
+  letter-spacing: -0.5px;
+
+  @include md { font-size: $font-size-2xl; }
+}
+
+.shortcuts__subtitle {
+  font-size: $font-size-base;
+  color: $color-text-light;
+  line-height: 1.8;
+}
+
+.shortcuts__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: $spacing-5;
+
+  @include lg { grid-template-columns: repeat(2, 1fr); }
+  @include sm { grid-template-columns: 1fr; }
+}
+
+.card {
+  background: $color-white;
+  border: 1px solid $color-gray-200;
+  border-radius: $border-radius-lg;
+  padding: $spacing-6;
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-3;
+  transition: transform $transition-base, box-shadow $transition-base;
+  opacity: 0;
+  transform: translateY(16px);
+
+  .shortcuts_visible & {
+    animation: cardUp 0.55s ease forwards;
+    animation-delay: var(--delay, 0ms);
+  }
+
+  &:hover {
+    transform: translateY(-4px);
+    box-shadow: $shadow-lg;
+  }
+}
+
+.card__icon {
+  width: 44px;
+  height: 44px;
+  border-radius: $border-radius-md;
+  background: $color-accent-soft;
+  color: $color-primary;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  svg { width: 22px; height: 22px; }
+}
+
+.card__title {
+  font-size: $font-size-lg;
+  font-weight: 700;
+  color: $color-text;
+}
+
+.card__desc {
+  font-size: $font-size-sm;
+  color: $color-text-light;
+  line-height: 1.7;
+  flex: 1;
+}
+
+.card__cta {
+  display: inline-flex;
+  align-items: center;
+  gap: $spacing-2;
+  margin-top: auto;
+  padding-top: $spacing-3;
+  font-size: $font-size-sm;
+  font-weight: 700;
+  color: $color-primary;
+  background: none;
+  border: none;
+  cursor: pointer;
+  transition: gap $transition-fast, color $transition-fast;
+
+  :lang(ar) & svg { transform: scaleX(-1); }
+
+  &:hover {
+    color: $color-primary-light;
+    gap: $spacing-3;
+  }
+}
+
+@keyframes cardUp {
+  to { opacity: 1; transform: translateY(0); }
+}

@@ -1,0 +1,305 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+// ─────────────────────────────────────────
+// NAVBAR — V2 Premium
+// Transparent on hero → glassmorphism on scroll
+// ─────────────────────────────────────────
+
+.navbar {
+  position: fixed;
+  top: 0;
+  inset-inline: 0;
+  z-index: 100;
+  height: $navbar-height;
+  background: transparent;
+  transition: background 0.4s ease, border-color 0.4s ease;
+  border-bottom: 1px solid transparent;
+}
+
+// Glassmorphism state — activates after 40px scroll
+.navbar__scrolled {
+  background: rgba(13, 13, 11, 0.82);
+  backdrop-filter: blur(20px) saturate(180%);
+  -webkit-backdrop-filter: blur(20px) saturate(180%);
+  border-bottom-color: rgba(255, 255, 255, 0.07);
+}
+
+// When mobile menu is open — solid bg
+.navbar__menu_open {
+  background: rgba(13, 13, 11, 0.97);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+}
+
+// ── Container ────────────────────────────
+.navbar__container {
+  @include container;
+  @include flex-between;
+  height: 100%;
+  gap: $spacing-4;
+}
+
+// ── Logo ─────────────────────────────────
+.navbar__logo {
+  display: flex;
+  align-items: center;
+  gap: $spacing-3;
+  flex-shrink: 0;
+  text-decoration: none;
+}
+
+.navbar__logo_img {
+  border-radius: $border-radius-full;
+  border: 1.5px solid rgba(201, 162, 39, 0.35);
+  transition: border-color $transition-base, transform $transition-base;
+  width: 44px !important;
+  height: 44px !important;
+
+  .navbar__logo:hover & {
+    border-color: rgba(201, 162, 39, 0.7);
+    transform: scale(1.04);
+  }
+}
+
+.navbar__logo_text {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+
+  @include sm { display: none; }
+}
+
+.navbar__logo_name {
+  font-size: $font-size-base;
+  font-weight: 800;
+  color: $color-white;
+  line-height: 1.1;
+  letter-spacing: 0.3px;
+}
+
+.navbar__logo_tagline {
+  font-size: 10px;
+  color: rgba(255, 255, 255, 0.45);
+  letter-spacing: 0.5px;
+  line-height: 1;
+}
+
+// ── Desktop links ─────────────────────────
+.navbar__links {
+  display: flex;
+  align-items: center;
+  gap: $spacing-1;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+
+  @include lg { gap: 0; }
+  @include md { display: none; }
+}
+
+.navbar__link {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  color: rgba(255, 255, 255, 0.72);
+  font-size: $font-size-sm;
+  font-weight: 500;
+  padding: $spacing-2 $spacing-3;
+  border-radius: $border-radius-md;
+  transition: color $transition-fast, background $transition-fast;
+  text-decoration: none;
+
+  &:hover {
+    color: $color-white;
+    background: rgba(255, 255, 255, 0.07);
+  }
+
+  @include lg { padding: $spacing-2 $spacing-2; }
+}
+
+.navbar__link_active {
+  color: $color-white;
+
+  .navbar__link_dot {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+// Active indicator dot
+.navbar__link_dot {
+  width: 4px;
+  height: 4px;
+  border-radius: $border-radius-full;
+  background: $color-accent;
+  opacity: 0;
+  transform: scale(0);
+  transition: opacity $transition-fast, transform $transition-fast;
+}
+
+// ── Right actions ─────────────────────────
+.navbar__actions {
+  display: flex;
+  align-items: center;
+  gap: $spacing-3;
+  flex-shrink: 0;
+}
+
+// Emergency phone
+.navbar__phone {
+  display: flex;
+  align-items: center;
+  gap: $spacing-2;
+  color: rgba(255, 255, 255, 0.55);
+  font-size: $font-size-xs;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+  transition: color $transition-fast;
+  text-decoration: none;
+  white-space: nowrap;
+
+  &:hover { color: $color-accent; }
+
+  @include lg { display: none; }
+}
+
+// Language toggle
+.navbar__lang {
+  color: rgba(255, 255, 255, 0.65);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: transparent;
+  padding: 5px $spacing-3;
+  border-radius: $border-radius-sm;
+  font-size: $font-size-xs;
+  font-weight: 700;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: all $transition-fast;
+
+  &:hover {
+    color: $color-white;
+    border-color: rgba(255, 255, 255, 0.5);
+    background: rgba(255, 255, 255, 0.08);
+  }
+}
+
+// Contact CTA button
+.navbar__cta {
+  display: inline-flex;
+  align-items: center;
+  background: $color-primary;
+  color: $color-white;
+  padding: $spacing-2 $spacing-5;
+  border-radius: $border-radius-md;
+  font-size: $font-size-sm;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background $transition-fast, transform $transition-fast;
+  white-space: nowrap;
+
+  &:hover {
+    background: $color-primary-light;
+    transform: translateY(-1px);
+  }
+
+  @include md { display: none; }
+}
+
+// ── Hamburger ─────────────────────────────
+.navbar__hamburger {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  padding: $spacing-2;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  width: 36px;
+  height: 36px;
+
+  @include md { display: flex; }
+
+  span {
+    display: block;
+    width: 22px;
+    height: 1.5px;
+    background: rgba(255, 255, 255, 0.85);
+    border-radius: $border-radius-full;
+    transition: transform 0.25s ease, opacity 0.25s ease, width 0.25s ease;
+    transform-origin: center;
+  }
+}
+
+// Animated X state
+.navbar__hamburger_open {
+  span:nth-child(1) { transform: translateY(6.5px) rotate(45deg); }
+  span:nth-child(2) { opacity: 0; width: 0; }
+  span:nth-child(3) { transform: translateY(-6.5px) rotate(-45deg); }
+}
+
+// ── Mobile menu ───────────────────────────
+.navbar__mobile {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.35s ease;
+  background: rgba(10, 10, 8, 0.97);
+  backdrop-filter: blur(20px);
+
+  ul {
+    list-style: none;
+    margin: 0;
+    padding: $spacing-4 0 $spacing-2;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+}
+
+.navbar__mobile_open {
+  max-height: 480px;
+}
+
+.navbar__mobile_link {
+  display: block;
+  padding: $spacing-4 $spacing-6;
+  color: rgba(255, 255, 255, 0.7);
+  font-size: $font-size-base;
+  font-weight: 500;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  transition: color $transition-fast, background $transition-fast, padding $transition-fast;
+
+  &:hover {
+    color: $color-white;
+    background: rgba(255, 255, 255, 0.05);
+    padding-inline-start: $spacing-8;
+  }
+}
+
+.navbar__mobile_link_active {
+  color: $color-accent;
+  border-inline-start: 2px solid $color-accent;
+}
+
+.navbar__mobile_phone {
+  display: flex;
+  align-items: center;
+  gap: $spacing-2;
+  padding: $spacing-4 $spacing-6;
+  color: rgba(255, 255, 255, 0.5);
+  font-size: $font-size-sm;
+  font-weight: 600;
+  text-decoration: none;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  margin-top: $spacing-2;
+  transition: color $transition-fast;
+
+  &:hover { color: $color-accent; }
+}

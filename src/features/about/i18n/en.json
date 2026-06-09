@@ -1,0 +1,161 @@
+{
+  "page_hero": {
+    "eyebrow_badge": "ILS CERTIFIED",
+    "eyebrow_since": "SINCE 2021",
+    "title_line1": "Egypt's Trusted Partner",
+    "title_line2": "in Water Safety Operations",
+    "subtitle": "Sea Life Company for Rescue, Water Safety, and First Aid Services — securing beaches, pools, and aquatic venues with internationally certified lifeguard teams across Egypt's premier resorts and institutions.",
+    "breadcrumb_home": "Home",
+    "breadcrumb_current": "About Us",
+    "chip_ils": "ILS & EDLF Accredited",
+    "chip_training": "Training & Educational Institution",
+    "chip_tagline": "We All Work For Your Life"
+  },
+  "overview": {
+    "eyebrow": "Company Overview",
+    "title": "Leading Water Safety Operations Across Egypt",
+    "tagline": "We All Work For Your Life",
+    "who_title": "Who We Are",
+    "who_text": "Sea Life Company for Rescue, Water Safety, and First Aid Services (مؤسسة سي اليف) is a specialized company securing water bodies and providing first aid services. We operate across beaches, swimming pools, water games, and lakes — and train and qualify lifeguards to international standards.",
+    "what_title": "What We Do",
+    "what_items": [
+      "Secure and manage water bodies with qualified lifeguard teams",
+      "Develop comprehensive water security and emergency action plans",
+      "Train and certify lifeguards through ILS-accredited programs",
+      "Supply rescue equipment, safe zones, and operational documentation"
+    ],
+    "purpose_title": "Our Purpose",
+    "purpose_text": "Sea Life is a training and educational institution committed to enhancing lifeguard efficiency, advancing modern rescue techniques, and spreading first aid culture among hotel and tourism sector employees — reducing drowning incidents and elevating safety standards nationwide.",
+    "impact_title": "Our Impact",
+    "impact_stats": [
+      { "value": "19+", "label": "Active Engagements" },
+      { "value": "200+", "label": "Certified Lifeguards" },
+      { "value": "5", "label": "Governorates Covered" },
+      { "value": "ILS", "label": "International Standard" }
+    ]
+  },
+  "vision_mission": {
+    "vision_label": "Our Vision",
+    "vision_title": "Excellence & Leadership in Water Safety",
+    "vision_text": "Sea Life strives to achieve excellence and leadership in the fields of rescue, training, and first aid — meeting the needs of villages and tourist resorts to provide the highest levels of safety for all beachgoers, swimmers, and water park visitors.",
+    "mission_label": "Our Mission",
+    "mission_title": "A Training & Educational Institution",
+    "mission_intro": "Sea Life works to achieve its mission through three core commitments:",
+    "mission_items": [
+      "Preparing outstanding lifeguards in rescue, water safety, first aid, and training for villages, tourist resorts, and hotels at local and regional levels.",
+      "Developing and improving services to elevate the profession of lifeguarding and lifeguards.",
+      "Contributing to sports awareness and the importance of lifeguarding through seminars, workshops, first aid lectures, and water safety training."
+    ]
+  },
+  "values": {
+    "eyebrow": "Core Values",
+    "title": "How We Operate",
+    "subtitle": "The principles that guide every deployment, training program, and safety operation.",
+    "items": [
+      {
+        "num": "01",
+        "title": "Professionalism",
+        "desc": "Every team member represents Sea Life with discipline, uniform standards, and documented operating procedures."
+      },
+      {
+        "num": "02",
+        "title": "Safety First",
+        "desc": "Guest and operator safety is the non-negotiable foundation of every plan, deployment, and emergency response."
+      },
+      {
+        "num": "03",
+        "title": "Excellence",
+        "desc": "We pursue the highest international standards through ILS protocols and continuous quality improvement."
+      },
+      {
+        "num": "04",
+        "title": "Reliability",
+        "desc": "Resort operators trust us season after season because we deliver consistent, accountable operations."
+      },
+      {
+        "num": "05",
+        "title": "Continuous Training",
+        "desc": "Our lifeguards and trainers never stop learning — from rescue techniques to first aid and emergency planning."
+      }
+    ]
+  },
+  "why": {
+    "eyebrow": "Why Sea Life",
+    "blocks": [
+      {
+        "label": "Specialization",
+        "title": "Built exclusively for aquatic safety",
+        "text": "Unlike general security providers, Sea Life is purpose-built for water bodies — beaches, pools, lakes, and water parks. Our entire operation, training curriculum, and equipment supply chain is designed around one discipline: keeping people safe in and around water."
+      },
+      {
+        "label": "Accreditation",
+        "title": "Internationally recognized standards",
+        "text": "We operate in accordance with the Egyptian Diving and Lifesaving Federation and the International Life Saving Federation (ILS). Every lifeguard, trainer, and operational plan reflects protocols recognized by the world's leading safety organizations."
+      },
+      {
+        "label": "Proven Scale",
+        "title": "Trusted by Egypt's leading resorts",
+        "text": "From Caesar Sodic and Jaz Almaza on the North Coast to Sea Star Biovage in Hurghada and Porto Sokhna — Sea Life serves 19+ active engagements with operators who renew contracts season after season."
+      }
+    ]
+  },
+  "certifications": {
+    "eyebrow": "Certifications & Recognition",
+    "title": "Accredited by the World's Leading Safety Bodies",
+    "subtitle": "Every certification represents a rigorous standard — a guarantee of the quality your facility deserves.",
+    "issued_title": "Certificates Issued by Sea Life",
+    "issued_items": [
+      "Lifeguard / Rescue certificates — Egyptian Diving & Lifesaving Federation",
+      "First aid certificates — local and international organizations",
+      "Water Safety & First Aid — SEA LIFE Foundation (SLF)"
+    ],
+    "medical_label": "Staff Medical Certifications",
+    "medical_items": ["BLS — Basic Life Support", "LLS — Lifeguard Life Support", "LTLS — Advanced Life Support"],
+    "items": [
+      { "abbr": "ILS", "name": "International Life Saving Federation", "desc": "World's highest authority in water safety and lifesaving", "color": "#003580" },
+      { "abbr": "EDLF", "name": "Egyptian Diving & Lifesaving Federation", "desc": "Egypt's official governing body for lifesaving", "color": "#006633" },
+      { "abbr": "EAA", "name": "Egyptian Ambulance Authority", "desc": "Government authority for field emergency medical standards", "color": "#B91C1C" },
+      { "abbr": "ERC", "name": "Egyptian Resuscitation Council", "desc": "National council for CPR and resuscitation protocols", "color": "#7C2D12" },
+      { "abbr": "KU", "name": "Kokushikan University, Japan", "desc": "Professional Pre-Hospital Medical Care Program", "color": "#BC002D" },
+      { "abbr": "ASU", "name": "Ain Shams University", "desc": "Egyptian Fellowship in Ambulance", "color": "#1e40af" }
+    ]
+  },
+  "milestones": {
+    "eyebrow": "Our Journey",
+    "title": "Company Milestones",
+    "subtitle": "From founding to nationwide resort operations — a track record of growth and trust.",
+    "items": [
+      { "year": "2021", "title": "Sea Life Founded", "desc": "Established as a specialized rescue, water safety, and first aid company with ILS-aligned operations." },
+      { "year": "2021", "title": "ILS Accreditation", "desc": "Aligned training and operations with International Life Saving Federation standards." },
+      { "year": "2023", "title": "North Coast Expansion", "desc": "Deployed teams to Khalij Jaz Almaza and Marina Resort Marsa Alam — first major seasonal contracts." },
+      { "year": "2024", "title": "Resort Portfolio Growth", "desc": "Added Caesar Sodic, Sea View, Royal Beach Village, and Nadi Capital — reaching 8+ active engagements." },
+      { "year": "2025", "title": "19+ Nationwide Engagements", "desc": "Operating across North Coast, Hurghada, Sokhna, Fifth Settlement, and Qalyubia with 200+ certified lifeguards." },
+      { "year": "2025", "title": "SLF Certificate Programs", "desc": "Launching SEA LIFE Foundation (SLF) Water Safety and First Aid attendance certificates." }
+    ]
+  },
+  "stats": {
+    "eyebrow": "Operational Scale",
+    "headline_line1": "Built for Scale.",
+    "headline_line2": "Trusted Across Egypt.",
+    "metrics": [
+      { "value": "200", "suffix": "+", "label": "Certified Lifeguards", "desc": "Trained and deployed during peak season operations" },
+      { "value": "19", "suffix": "+", "label": "Active Engagements", "desc": "Resorts, hotels, clubs, and institutions nationwide" },
+      { "value": "15", "suffix": "+", "label": "Success Partners", "desc": "Operators who renew contracts season after season" },
+      { "value": "5", "suffix": "", "label": "Governorates", "desc": "North Coast, Red Sea, Sokhna, Cairo, and Qalyubia" },
+      { "value": "6", "suffix": "+", "label": "Accreditation Bodies", "desc": "ILS, EDLF, EAA, ERC, and international academic partners" },
+      { "value": "3", "suffix": "+", "label": "Consecutive Seasons", "desc": "Uninterrupted presence at key resort destinations since 2023" }
+    ],
+    "positioning": "Sea Life is Egypt's leading partner in water safety — combining international accreditation with proven resort operations at scale."
+  },
+  "cta": {
+    "eyebrow_badge": "PARTNER WITH US",
+    "title_line1": "Ready to Work",
+    "title_line2": "With Sea Life?",
+    "subtitle": "Whether you operate a resort, hotel, or aquatic facility — our team is ready to design a safety operation tailored to your venue.",
+    "cta_primary": "Contact Us",
+    "cta_secondary": "Explore Services",
+    "trust_ils": "ILS Certified",
+    "trust_projects": "19+ Projects",
+    "trust_since": "Since 2021"
+  }
+}

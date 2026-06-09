@@ -1,0 +1,145 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+.timeline {
+  @include section-padding;
+  background: $color-white;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.timeline_visible { opacity: 1; transform: none; }
+
+.timeline__container { @include container; max-width: 800px; }
+
+.timeline__header {
+  text-align: center;
+  margin-bottom: $spacing-12;
+
+  @include md { margin-bottom: $spacing-8; }
+}
+
+.timeline__eyebrow {
+  @include section-eyebrow;
+  color: $color-primary;
+}
+
+.timeline__title {
+  font-size: $font-size-3xl;
+  font-weight: 800;
+  color: $color-text;
+  margin-bottom: $spacing-4;
+  letter-spacing: -0.5px;
+
+  @include md { font-size: $font-size-2xl; }
+}
+
+.timeline__subtitle {
+  font-size: $font-size-base;
+  color: $color-text-light;
+  line-height: 1.8;
+}
+
+.timeline__track {
+  position: relative;
+  padding-inline-start: $spacing-10;
+
+  @include sm { padding-inline-start: $spacing-8; }
+}
+
+.timeline__line {
+  position: absolute;
+  inset-inline-start: 11px;
+  top: 8px;
+  bottom: 8px;
+  width: 2px;
+  background: linear-gradient(180deg, $color-accent 0%, $color-primary 100%);
+  transform: scaleY(0);
+  transform-origin: top;
+  border-radius: 1px;
+}
+
+.timeline__items {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-6;
+}
+
+.timeline__item {
+  display: grid;
+  grid-template-columns: 24px 1fr;
+  gap: $spacing-5;
+  position: relative;
+  opacity: 0;
+  transform: translateX(-12px);
+
+  .timeline_visible & {
+    animation: timelineIn 0.6s ease forwards;
+    animation-delay: var(--delay, 0ms);
+  }
+
+  :lang(ar) & {
+    transform: translateX(12px);
+  }
+}
+
+.timeline__marker {
+  display: flex;
+  justify-content: center;
+  padding-top: $spacing-5;
+}
+
+.timeline__dot {
+  width: 12px;
+  height: 12px;
+  border-radius: $border-radius-full;
+  background: $color-accent;
+  border: 3px solid $color-white;
+  box-shadow: 0 0 0 2px $color-primary;
+  flex-shrink: 0;
+}
+
+.timeline__card {
+  padding: $spacing-5 $spacing-6;
+  background: $surface-secondary;
+  border: 1px solid $color-gray-200;
+  border-radius: $border-radius-lg;
+  border-inline-start: 3px solid $color-primary;
+  transition: box-shadow $transition-base, transform $transition-base;
+
+  &:hover {
+    box-shadow: $shadow-md;
+    transform: translateX(4px);
+
+    :lang(ar) & { transform: translateX(-4px); }
+  }
+
+  @include sm { padding: $spacing-4 $spacing-5; }
+}
+
+.timeline__year {
+  display: inline-block;
+  font-size: $font-size-xs;
+  font-weight: 800;
+  color: $color-accent;
+  letter-spacing: 1.5px;
+  margin-bottom: $spacing-2;
+}
+
+.timeline__item_title {
+  font-size: $font-size-lg;
+  font-weight: 700;
+  color: $color-text;
+  margin-bottom: $spacing-2;
+}
+
+.timeline__item_desc {
+  font-size: $font-size-sm;
+  color: $color-text-light;
+  line-height: 1.75;
+}
+
+@keyframes timelineIn {
+  to { opacity: 1; transform: translateX(0); }
+}

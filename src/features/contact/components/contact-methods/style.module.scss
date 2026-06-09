@@ -1,0 +1,173 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+.methods {
+  @include section-padding-sm;
+  background: $surface-secondary;
+  border-bottom: 1px solid $color-gray-200;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.methods_visible {
+  opacity: 1;
+  transform: none;
+}
+
+.methods__container {
+  @include container;
+}
+
+.methods__header {
+  text-align: center;
+  max-width: 640px;
+  margin: 0 auto $spacing-12;
+
+  @include md { margin-bottom: $spacing-8; }
+}
+
+.methods__eyebrow {
+  @include section-eyebrow;
+  color: $color-primary;
+}
+
+.methods__title {
+  font-size: $font-size-3xl;
+  font-weight: 800;
+  color: $color-text;
+  margin-bottom: $spacing-4;
+  letter-spacing: -0.5px;
+
+  @include md { font-size: $font-size-2xl; }
+}
+
+.methods__subtitle {
+  font-size: $font-size-base;
+  color: $color-text-light;
+  line-height: 1.8;
+}
+
+.methods__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: $spacing-5;
+
+  @include lg { grid-template-columns: repeat(2, 1fr); }
+  @include sm { grid-template-columns: 1fr; }
+}
+
+.card {
+  background: $color-white;
+  border: 1px solid $color-gray-200;
+  border-radius: $border-radius-lg;
+  padding: $spacing-6;
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-3;
+  border-top: 3px solid var(--card-accent, $color-primary);
+  transition: transform $transition-base, box-shadow $transition-base, border-color $transition-base;
+  opacity: 0;
+  transform: translateY(16px);
+
+  .methods_visible & {
+    animation: cardIn 0.6s ease forwards;
+    animation-delay: var(--delay, 0ms);
+  }
+
+  &:hover {
+    transform: translateY(-4px);
+    box-shadow: $shadow-lg;
+    border-color: rgba(0, 0, 0, 0.08);
+  }
+
+  @include motion-safe {
+    .methods_visible &:hover {
+      transform: translateY(-4px);
+    }
+  }
+}
+
+.card_highlight {
+  background: linear-gradient(160deg, rgba(37, 211, 102, 0.04) 0%, $color-white 60%);
+  border-color: rgba(37, 211, 102, 0.2);
+}
+
+.card__icon {
+  width: 44px;
+  height: 44px;
+  border-radius: $border-radius-md;
+  background: $color-accent-soft;
+  color: var(--card-accent, $color-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  svg { width: 20px; height: 20px; }
+}
+
+.card__title {
+  font-size: $font-size-lg;
+  font-weight: 700;
+  color: $color-text;
+}
+
+.card__desc {
+  font-size: $font-size-sm;
+  color: $color-text-light;
+  line-height: 1.65;
+  flex: 1;
+}
+
+.card__body {
+  margin-top: auto;
+  padding-top: $spacing-2;
+}
+
+.card__links {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-2;
+}
+
+.card__link {
+  font-size: $font-size-sm;
+  font-weight: 600;
+  color: $color-primary;
+  direction: ltr;
+  text-align: start;
+  transition: color $transition-fast;
+
+  &:hover { color: $color-primary-light; }
+}
+
+.card__address {
+  font-size: $font-size-sm;
+  color: $color-text;
+  line-height: 1.65;
+}
+
+.card__whatsapp_btn {
+  display: inline-flex;
+  align-items: center;
+  gap: $spacing-2;
+  padding: $spacing-3 $spacing-5;
+  border-radius: $border-radius-md;
+  background: rgba(37, 211, 102, 0.1);
+  border: 1px solid rgba(37, 211, 102, 0.3);
+  color: #15803d;
+  font-size: $font-size-sm;
+  font-weight: 700;
+  transition: background $transition-fast, transform $transition-fast;
+
+  svg { width: 18px; height: 18px; }
+
+  &:hover {
+    background: rgba(37, 211, 102, 0.18);
+    transform: translateY(-1px);
+  }
+}
+
+@keyframes cardIn {
+  to { opacity: 1; transform: translateY(0); }
+}

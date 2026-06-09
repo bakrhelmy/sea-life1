@@ -1,0 +1,600 @@
+{
+  "hero": {
+    "title_line1": "Egypt's Leading Partner",
+    "title_line2": "in Water Safety",
+    "subtitle": "We secure beaches, swimming pools and water parks with internationally certified lifeguard teams — serving Egypt's top resorts and hotels since 2021",
+    "cta_primary": "Get a Safety Plan",
+    "cta_whatsapp": "WhatsApp Us",
+    "chip_ils": "ILS Internationally Certified",
+    "chip_projects": "19+ Completed Projects",
+    "chip_egypt": "North Coast to Hurghada",
+    "metric_ils": "Internationally Certified",
+    "metric_lifeguards": "Active Lifeguards",
+    "metric_projects": "Completed Projects",
+    "metric_partners": "Success Partners",
+    "metric_coverage_title": "5 Governorates",
+    "metric_coverage_sub": "Nationwide coverage",
+    "bar_cert": "Internationally Certified",
+    "bar_lifeguards": "Active Lifeguards Per Season",
+    "bar_projects": "Completed Projects",
+    "bar_partners": "Success Partners",
+    "bar_coverage": "North Coast · Sokhna · Hurghada · Marsa Alam",
+    "bar_coverage_sub": "Geographic Coverage"
+  },
+  "stats": {
+    "eyebrow": "Operational Scale",
+    "headline_line1": "Trusted Across Egypt",
+    "headline_line2": "Delivering certified safety operations at scale",
+    "metrics": [
+      {
+        "value": "200",
+        "suffix": "+",
+        "label": "Active Lifeguards",
+        "desc": "Trained and internationally certified in the field during peak season"
+      },
+      {
+        "value": "19",
+        "suffix": "+",
+        "label": "Completed Projects",
+        "desc": "From North Coast to Hurghada and Marsa Alam"
+      },
+      {
+        "value": "15",
+        "suffix": "+",
+        "label": "Success Partners",
+        "desc": "Resorts and hotels that renew contracts season after season"
+      },
+      {
+        "value": "5",
+        "suffix": "",
+        "label": "Governorates",
+        "desc": "Geographic coverage from Cairo to the Red Sea and North Coast"
+      },
+      {
+        "value": "100",
+        "suffix": "+",
+        "label": "Training Programs",
+        "desc": "Rescue and first aid courses certified by ILS and Egyptian Federation"
+      },
+      {
+        "value": "3",
+        "suffix": "",
+        "label": "Consecutive Seasons",
+        "desc": "Uninterrupted seasonal presence since founding in 2021"
+      }
+    ],
+    "positioning": "We don't provide lifeguards — we build a complete safety system"
+  },
+  "why_us": {
+    "title": "Why Sea Life?",
+    "subtitle": "We combine academic expertise and international accreditation to deliver the highest water safety standards",
+    "items": [
+      {
+        "icon": "globe",
+        "title": "Internationally Certified",
+        "desc": "Trainers and lecturers accredited by the International Life Saving Federation ILS and the Egyptian Diving & Lifesaving Federation"
+      },
+      {
+        "icon": "academic",
+        "title": "Academic Excellence",
+        "desc": "Management team holding Master's degrees specializing in rescue and water safety from Benha University"
+      },
+      {
+        "icon": "clock",
+        "title": "Proven Seasonal Track Record",
+        "desc": "A solid portfolio from 2021 to present securing Egypt's top resorts across the North Coast and Red Sea"
+      },
+      {
+        "icon": "map",
+        "title": "Wide Geographic Coverage",
+        "desc": "We operate across the North Coast, Red Sea, Hurghada, Sokhna, and Qalyubia Governorate"
+      }
+    ]
+  },
+  "services_preview": {
+    "title": "Our Services",
+    "subtitle": "Comprehensive water safety solutions aligned with international standards",
+    "cta": "View All Services",
+    "items": [
+      {
+        "icon": "shield",
+        "title": "Water Body Security",
+        "desc": "Providing qualified lifeguards for beaches, swimming pools, and water parks following international standards"
+      },
+      {
+        "icon": "certificate",
+        "title": "Lifeguard Training",
+        "desc": "Certified training programs accredited by the Egyptian and International Lifesaving Federation ILS"
+      },
+      {
+        "icon": "first-aid",
+        "title": "First Aid Services",
+        "desc": "Staff training in first aid with locally and internationally accredited certificates"
+      },
+      {
+        "icon": "tools",
+        "title": "Equipment Supply",
+        "desc": "Supply and installation of modern rescue equipment and designated Swimming Areas"
+      }
+    ]
+  },
+  "emergency": {
+    "title": "Emergency & Safety Standards",
+    "subtitle": "We apply the highest international emergency standards to ensure immediate and effective response at every site",
+    "badge": "ILS Certified",
+    "items": [
+      {
+        "label": "Full Risk Assessment Report",
+        "desc": "Comprehensive evaluation of all water hazards on site"
+      },
+      {
+        "label": "Emergency Action Plan (EAP)",
+        "desc": "Tailored emergency protocols for each facility"
+      },
+      {
+        "label": "Response Timings Per Area",
+        "desc": "Defined response windows for every zone of the venue"
+      },
+      {
+        "label": "Rescue Protocol & Statistics",
+        "desc": "Documented procedures and incident tracking"
+      },
+      {
+        "label": "Standard Operating Procedures",
+        "desc": "Unified operational guidelines for all staff"
+      },
+      {
+        "label": "Monthly, Inventory & Maintenance Reports",
+        "desc": "Regular reporting for full operational transparency"
+      }
+    ],
+    "cta": "Explore Our Services"
+  },
+  "projects_preview": {
+    "title": "Our Work",
+    "subtitle": "Proudly serving Egypt's top resorts and hotels along its coastlines",
+    "cta": "View All Projects",
+    "items": [
+      {
+        "name": "Jaz Almaza Bay",
+        "location": "North Coast",
+        "year": "2023 – 2025"
+      },
+      {
+        "name": "Caesar Sodic Resort",
+        "location": "North Coast",
+        "year": "2024 – 2025"
+      },
+      {
+        "name": "Sea View Resort",
+        "location": "North Coast",
+        "year": "2024 – 2025"
+      },
+      {
+        "name": "Royal Beach Village",
+        "location": "North Coast",
+        "year": "2024 – 2025"
+      },
+      {
+        "name": "Porto Sokhna Hotel",
+        "location": "Sokhna",
+        "year": "2025"
+      },
+      {
+        "name": "Marsa Shajara Resort",
+        "location": "Marsa Alam",
+        "year": "2023 – 2025"
+      }
+    ]
+  },
+  "partners": {
+    "title": "Partners in Success",
+    "tab_accreditation": "Accreditation Bodies",
+    "tab_clients": "Our Clients"
+  },
+  "cta_section": {
+    "eyebrow_badge": "ILS CERTIFIED",
+    "eyebrow_since": "SINCE 2021",
+    "title_line1": "The Professional Choice",
+    "title_line2": "for Safety Operations",
+    "subtitle": "From comprehensive water security plans to ILS-certified lifeguard teams — Sea Life delivers enterprise-grade safety operations trusted by Egypt's leading resorts, hotels, and institutions.",
+    "cta_primary": "Request a Safety Assessment",
+    "cta_secondary": "Explore Our Services",
+    "cta_whatsapp": "WhatsApp Us",
+    "chips_label": "Why operators choose Sea Life",
+    "chips": [
+      "ILS & EDLF Accredited",
+      "19+ Active Engagements",
+      "North Coast to Hurghada"
+    ],
+    "certs_label": "Accredited Standards",
+    "cert_ils": "International Life Saving Federation",
+    "cert_edlf": "Egyptian Diving & Lifesaving Federation",
+    "cert_slf": "SEA LIFE Foundation (SLF)",
+    "trust_team": "Certified Lifeguards",
+    "trust_projects": "Completed Projects",
+    "trust_response_value": "Season-Ready",
+    "trust_response": "Operations & Emergency Planning"
+  },
+  "trust": {
+    "eyebrow": "Accreditation & Recognition",
+    "title": "Recognized by the World's Leading Safety Organizations",
+    "subtitle": "Every certification represents a rigorous international standard — a guarantee of the quality your facility deserves",
+    "certs_label": "Official Accreditation Bodies",
+    "clients_label": "Trusted by",
+    "clients_sub": "Over 15 resorts and hotels across Egypt's coastline",
+    "returning": "Returning client"
+  },
+  "venue_services": {
+    "eyebrow": "Solutions Built For Your Environment",
+    "title_line1": "Solutions Built For",
+    "title_line2": "Every Aquatic Environment",
+    "subtitle": "Select your facility type — we'll show you the solutions designed specifically for you",
+    "cta_label": "Learn More About Our Services",
+    "contact_label": "Get a Custom Plan",
+    "venues": [
+      {
+        "id": "resort",
+        "label": "Resorts",
+        "icon": "resort",
+        "headline": "Full-Spectrum Resort Safety",
+        "desc": "From beach to pool to water games — we cover every water body in your resort with a complete, internationally certified team",
+        "services": [
+          {
+            "title": "Certified Lifeguard Staffing",
+            "desc": "ILS-qualified lifeguard teams for every water body in the resort"
+          },
+          {
+            "title": "Emergency Action Plan (EAP)",
+            "desc": "Custom emergency protocol designed for your resort structure and guest capacity"
+          },
+          {
+            "title": "Hotel Staff First Aid Training",
+            "desc": "First aid courses for all resort staff with internationally accredited certificates"
+          },
+          {
+            "title": "Safety Audits & Compliance",
+            "desc": "Comprehensive risk assessment reports and periodic operational recommendations"
+          },
+          {
+            "title": "Rescue Equipment Supply",
+            "desc": "Rescue boards, AEDs, first aid stations — compliant with international standards"
+          }
+        ],
+        "highlight": "Most Popular",
+        "stat": "12 Resorts"
+      },
+      {
+        "id": "hotel",
+        "label": "Hotels",
+        "icon": "hotel",
+        "headline": "Hotel Pool Safety Excellence",
+        "desc": "We guarantee the highest safety standards for hotel swimming pools with certified lifeguards and complete equipment",
+        "services": [
+          {
+            "title": "Pool Safety Management",
+            "desc": "Continuous monitoring and rapid response protocol for hotel pools"
+          },
+          {
+            "title": "ILS Certified Lifeguards",
+            "desc": "Trained personnel using the latest rescue techniques in hotel environments"
+          },
+          {
+            "title": "Staff CPR & First Aid Training",
+            "desc": "AED and first aid training for the complete hotel team"
+          },
+          {
+            "title": "Safety Signage & Information Boards",
+            "desc": "Installation of warning and guidance signage in multiple languages"
+          }
+        ],
+        "highlight": "",
+        "stat": "4 Hotels"
+      },
+      {
+        "id": "beach",
+        "label": "Beaches",
+        "icon": "beach",
+        "headline": "Open Beach Security Operations",
+        "desc": "Specialized solutions for securing open beaches with lifeguard towers, field teams, and seasonal emergency plans",
+        "services": [
+          {
+            "title": "Lifeguard Towers & Chairs",
+            "desc": "Supply and installation of beach lifeguard towers and stations per international specs"
+          },
+          {
+            "title": "Mobile Field Teams",
+            "desc": "Coastal patrols and rescue teams with water bikes and boats"
+          },
+          {
+            "title": "International Warning Flags",
+            "desc": "Certified maritime signaling system to guide beachgoers"
+          },
+          {
+            "title": "Seasonal Emergency Plan",
+            "desc": "Full peak-season planning with rapid response protocols"
+          },
+          {
+            "title": "Beach Staff Training",
+            "desc": "Complete first aid qualification for all beach service personnel"
+          }
+        ],
+        "highlight": "",
+        "stat": "7 Beaches"
+      },
+      {
+        "id": "pool",
+        "label": "Swimming Pools",
+        "icon": "pool",
+        "headline": "Swimming Pool Safety Management",
+        "desc": "An integrated system for managing swimming pool safety from daily monitoring to emergency response",
+        "services": [
+          {
+            "title": "Internationally Certified Lifeguards",
+            "desc": "ILS-accredited rescue personnel dedicated to swimming pools"
+          },
+          {
+            "title": "Water Safety Training Programs",
+            "desc": "Programs for swimmers of all age groups to ILS international standards"
+          },
+          {
+            "title": "Complete Rescue Equipment",
+            "desc": "Rescue cans, life rings, first aid stations, and AEDs"
+          },
+          {
+            "title": "Pool Rules & Regulation Boards",
+            "desc": "Design and installation of multi-language pool rules signage"
+          }
+        ],
+        "highlight": "",
+        "stat": "8 Pools"
+      },
+      {
+        "id": "waterpark",
+        "label": "Water Parks",
+        "icon": "waterpark",
+        "headline": "High-Risk Water Park Coverage",
+        "desc": "Specialized protocols for high-risk water parks with rapid response teams and precise emergency plans",
+        "services": [
+          {
+            "title": "High-Risk Zone Coverage",
+            "desc": "Specialist lifeguards at maximum-risk points — slides and wave pools"
+          },
+          {
+            "title": "Rapid Response Teams",
+            "desc": "Sub-90-second intervention protocol at any point in the facility"
+          },
+          {
+            "title": "Risk Monitoring & Assessment",
+            "desc": "Detailed risk report per ride with standardized operating procedures"
+          },
+          {
+            "title": "Water Park Emergency Plan",
+            "desc": "Custom EAP with evacuation routes, assembly points, and closure protocols"
+          }
+        ],
+        "highlight": "",
+        "stat": "3 Water Parks"
+      },
+      {
+        "id": "club",
+        "label": "Sports Clubs",
+        "icon": "club",
+        "headline": "Sports Club Safety Programs",
+        "desc": "Flexible solutions for sports clubs including staff training, certification programs, and pool safety management",
+        "services": [
+          {
+            "title": "Rescue Certificate Issuance",
+            "desc": "ILS and Egyptian Federation-accredited certificates for swimming coaches and lifeguards"
+          },
+          {
+            "title": "Club Staff Training",
+            "desc": "CPR and first aid programs for coaches and all club employees"
+          },
+          {
+            "title": "Annual Safety Audit",
+            "desc": "Periodic evaluation of water facilities with improvement recommendations"
+          },
+          {
+            "title": "Core Rescue Equipment Supply",
+            "desc": "Minimum rescue equipment supply per sports federation standards"
+          }
+        ],
+        "highlight": "",
+        "stat": "2 Clubs"
+      }
+    ]
+  },
+  "safety_process": {
+    "eyebrow": "Operational Methodology",
+    "title_line1": "How We Deliver",
+    "title_line2": "Safe Operations",
+    "subtitle": "Every project follows a rigorous 6-phase methodology — designed to international standards to ensure optimal response in every situation",
+    "steps": [
+      {
+        "num": "01",
+        "title": "Site Assessment",
+        "title_en": "Site Assessment",
+        "desc": "Comprehensive field visit to map all water bodies, identify hazard zones and assess guest capacity",
+        "detail": "We measure every water area, study visitor flow, and pinpoint high-risk zones"
+      },
+      {
+        "num": "02",
+        "title": "Risk Analysis",
+        "title_en": "Risk Analysis",
+        "desc": "A full risk assessment report identifying every potential hazard with severity levels and priority rankings",
+        "detail": "We apply the international RFC risk matrix to classify hazards and sequence interventions"
+      },
+      {
+        "num": "03",
+        "title": "Safety Planning",
+        "title_en": "Safety Planning",
+        "desc": "Custom safety plan covering lifeguard positioning, emergency protocols, and evacuation routes",
+        "detail": "Every plan is approved by the operations director and complies with ILS international standards"
+      },
+      {
+        "num": "04",
+        "title": "Team Deployment",
+        "title_en": "Team Deployment",
+        "desc": "Certified lifeguard team equipped and deployed with full rescue and first aid equipment",
+        "detail": "Field operations begin within 72 hours of contract signing"
+      },
+      {
+        "num": "05",
+        "title": "Continuous Monitoring",
+        "title_en": "Continuous Monitoring",
+        "desc": "Daily team performance monitoring, incident logs, and periodic reports to facility management",
+        "detail": "Monthly reports include: intervention statistics, team performance evaluation and development recommendations"
+      },
+      {
+        "num": "06",
+        "title": "Emergency Response",
+        "title_en": "Emergency Response",
+        "desc": "Immediate incident response protocol with full coordination with medical and security authorities",
+        "detail": "Target response time: under 90 seconds at any point in the facility"
+      }
+    ],
+    "standards_label": "Certified to",
+    "standards": [
+      "ILS International",
+      "EDLF Egypt",
+      "Emergency Action Plan"
+    ],
+    "cta_primary": "Get a Safety Plan",
+    "cta_secondary": "Explore Our Services"
+  },
+  "projects_showcase": {
+    "eyebrow": "Project Portfolio",
+    "title_line1": "Trusted By Leading",
+    "title_line2": "Resorts Across Egypt",
+    "subtitle": "19+ completed projects — from the North Coast to Hurghada and Marsa Alam. Returning clients season after season.",
+    "cta_all": "View All Projects",
+    "cta_count": "19+",
+    "returning_label": "Returning Client",
+    "seasons_label": "Season",
+    "service_label": "Service",
+    "location_label": "Location",
+    "projects": [
+      {
+        "id": "jaz",
+        "client": "JAZ ALMAZA",
+        "name": "Jaz Almaza Bay",
+        "location": "North Coast",
+        "region": "North Coast",
+        "years": "2023 – 2025",
+        "seasons": 3,
+        "returning": true,
+        "type": "Open Beach",
+        "type_en": "Open Beach",
+        "summary": "Securing 3 integrated beaches with a team of 20 lifeguards — Sea Life's largest single-season operation",
+        "stats": [
+          "3 Beaches",
+          "20 Lifeguards",
+          "3 Seasons"
+        ],
+        "color": "#C9A227",
+        "img": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=900&q=80"
+      },
+      {
+        "id": "sodic",
+        "client": "CAESAR SODIC",
+        "name": "Caesar Sodic Resort",
+        "location": "North Coast",
+        "region": "North Coast",
+        "years": "2024 – 2025",
+        "seasons": 2,
+        "returning": true,
+        "type": "Integrated Resort",
+        "type_en": "Integrated Resort",
+        "summary": "Securing pools and private beach to international safety standards for resort guests",
+        "stats": [
+          "Pool + Beach",
+          "Full Team",
+          "2 Seasons"
+        ],
+        "color": "#003580",
+        "img": "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=900&q=80"
+      },
+      {
+        "id": "porto",
+        "client": "PORTO SOKHNA",
+        "name": "Porto Sokhna Hotel",
+        "location": "Sokhna, Red Sea",
+        "region": "Red Sea",
+        "years": "2025",
+        "seasons": 1,
+        "returning": false,
+        "type": "Beach Hotel",
+        "type_en": "Beach Hotel",
+        "summary": "Water body safety management for one of Suez Gulf's most prominent resorts on the Red Sea",
+        "stats": [
+          "Red Sea",
+          "Beach + Lake",
+          "Summer Season"
+        ],
+        "color": "#B91C1C",
+        "img": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=900&q=80"
+      },
+      {
+        "id": "seaview",
+        "client": "SEA VIEW",
+        "name": "Sea View Resort",
+        "location": "North Coast",
+        "region": "North Coast",
+        "years": "2024 – 2025",
+        "seasons": 2,
+        "returning": true,
+        "type": "Coastal Village",
+        "type_en": "Coastal Village",
+        "summary": "Comprehensive security covering all water areas from swimming pools to private beaches",
+        "stats": [
+          "Beach + 2 Pools",
+          "Dedicated Team",
+          "2 Seasons"
+        ],
+        "color": "#0369a1",
+        "img": "https://images.unsplash.com/photo-1455264745730-cb3b76250ae8?w=900&q=80"
+      },
+      {
+        "id": "marsa",
+        "client": "MARSA SHAJARA",
+        "name": "Marsa Shajara Resort",
+        "location": "Marsa Alam",
+        "region": "Marsa Alam",
+        "years": "2023 – 2025",
+        "seasons": 3,
+        "returning": true,
+        "type": "Dive & Beach",
+        "type_en": "Dive & Beach",
+        "summary": "Sea Life's southernmost operation — securing a complete dive resort on the Red Sea",
+        "stats": [
+          "Marsa Alam",
+          "Beach + Diving",
+          "3 Seasons"
+        ],
+        "color": "#064e3b",
+        "img": "https://images.unsplash.com/photo-1602002418082-dd4a3f5b2f0c?w=900&q=80"
+      },
+      {
+        "id": "royal",
+        "client": "ROYAL BEACH",
+        "name": "Royal Beach Village",
+        "location": "North Coast",
+        "region": "North Coast",
+        "years": "2024 – 2025",
+        "seasons": 2,
+        "returning": true,
+        "type": "Tourist Village",
+        "type_en": "Tourist Village",
+        "summary": "Full seasonal safety plan for a tourist village with wide beaches and multiple water attractions",
+        "stats": [
+          "Beaches + Water Games",
+          "Emergency EAP",
+          "2 Seasons"
+        ],
+        "color": "#7c3aed",
+        "img": "https://images.unsplash.com/photo-1519046904884-53103b34b206?w=900&q=80"
+      }
+    ]
+  }
+}

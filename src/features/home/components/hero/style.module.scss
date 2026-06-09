@@ -1,0 +1,618 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+// ─────────────────────────────────────────
+// HERO — V2.1 Refined
+// ─────────────────────────────────────────
+
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+// ── Background + parallax ────────────────
+.hero__bg_wrap {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+}
+
+.hero__bg {
+  position: absolute;
+  inset: -10% 0;       // extra height for parallax travel
+  will-change: transform;
+}
+
+// ── Overlay layers ────────────────────────
+// Layer 1: directional — stronger on left for text legibility
+.hero__overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background:
+    linear-gradient(
+      105deg,
+      rgba(5, 5, 4, 0.93)  0%,
+      rgba(5, 5, 4, 0.82)  38%,
+      rgba(5, 5, 4, 0.45)  62%,
+      rgba(5, 5, 4, 0.18) 100%
+    );
+}
+
+// Layer 2: vignette — darkens all edges for depth
+.hero__overlay_vignette {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  background:
+    radial-gradient(ellipse 80% 60% at 50% 100%, rgba(0,0,0,0.6) 0%, transparent 70%),
+    radial-gradient(ellipse 40% 40% at 0% 50%,   rgba(0,0,0,0.4) 0%, transparent 60%);
+}
+
+// ── Main grid ─────────────────────────────
+.hero__grid {
+  position: relative;
+  z-index: 3;
+  flex: 1;
+  display: grid;
+  grid-template-columns: 1fr 380px;
+  align-items: center;
+  gap: $spacing-8;
+  padding-top: calc(#{$navbar-height} + #{$spacing-16});
+  padding-bottom: $spacing-6;
+  padding-inline-start: $spacing-20;
+  padding-inline-end: $spacing-12;
+  max-width: 1300px;
+  width: 100%;
+  margin: 0 auto;
+
+  @include xl  {
+    padding-inline-start: $spacing-16;
+    padding-inline-end: $spacing-10;
+    grid-template-columns: 1fr 340px;
+  }
+  @include lg  {
+    padding-inline-start: $spacing-12;
+    grid-template-columns: 1fr 300px;
+    gap: $spacing-6;
+  }
+  @include md  {
+    grid-template-columns: 1fr;
+    padding-inline-start: $spacing-6;
+    padding-inline-end: $spacing-6;
+    padding-top: calc(#{$navbar-height} + #{$spacing-12});
+  }
+  @include sm  {
+    padding-inline-start: $spacing-4;
+    padding-inline-end: $spacing-4;
+    padding-top: calc(#{$navbar-height} + #{$spacing-8});
+  }
+}
+
+// ── Content column ─────────────────────────
+.hero__content {
+  display: flex;
+  flex-direction: column;
+  max-width: 600px;
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.9s cubic-bezier(0.16, 1, 0.3, 1),
+              transform 0.9s cubic-bezier(0.16, 1, 0.3, 1);
+
+  @include md { max-width: 100%; }
+}
+
+.visible {
+  opacity: 1 !important;
+  transform: none !important;
+}
+
+// ── Eyebrow ───────────────────────────────
+.hero__eyebrow {
+  display: flex;
+  align-items: center;
+  gap: $spacing-3;
+  margin-bottom: $spacing-6;
+
+  @include motion-safe {
+    .visible & {
+      animation: fadeUp 0.6s ease both 0.1s;
+    }
+  }
+}
+
+.hero__eyebrow_badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  background: rgba(201, 162, 39, 0.12);
+  border: 1px solid rgba(201, 162, 39, 0.35);
+  color: $color-accent;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  padding: 5px $spacing-3;
+  border-radius: $border-radius-sm;
+
+  svg { color: $color-accent; }
+}
+
+.hero__eyebrow_sep {
+  width: 1px;
+  height: 14px;
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.hero__eyebrow_since {
+  font-size: 10px;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.38);
+  letter-spacing: 2px;
+}
+
+// ── H1 ────────────────────────────────────
+.hero__title {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-2;
+  margin-bottom: $spacing-5;
+
+  @include motion-safe {
+    .visible & {
+      animation: fadeUp 0.7s ease both 0.2s;
+    }
+  }
+}
+
+.hero__title_line1 {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: 800;
+  color: $color-white;
+  line-height: 1.05;
+  letter-spacing: -1.5px;
+  display: block;
+
+  @include md { letter-spacing: -1px; }
+  @include sm { letter-spacing: -0.5px; }
+}
+
+.hero__title_line2 {
+  font-size: clamp(1.6rem, 3.2vw, 2.6rem);
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.62);
+  line-height: 1.1;
+  letter-spacing: -0.5px;
+  display: block;
+}
+
+// ── Subtitle ──────────────────────────────
+.hero__subtitle {
+  font-size: clamp(0.9rem, 1.2vw, 1.05rem);
+  color: rgba(255, 255, 255, 0.6);
+  line-height: 1.8;
+  max-width: 480px;
+  margin-bottom: $spacing-10;
+
+  @include motion-safe {
+    .visible & {
+      animation: fadeUp 0.7s ease both 0.32s;
+    }
+  }
+
+  @include md  { margin-bottom: $spacing-8; max-width: 100%; }
+}
+
+// ── CTAs ──────────────────────────────────
+.hero__actions {
+  display: flex;
+  align-items: center;
+  gap: $spacing-3;
+  margin-bottom: $spacing-6;
+  flex-wrap: wrap;
+
+  @include motion-safe {
+    .visible & {
+      animation: fadeUp 0.7s ease both 0.44s;
+    }
+  }
+
+  @include sm {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: $spacing-3;
+    width: 100%;
+  }
+}
+
+.hero__btn_primary {
+  display: inline-flex;
+  align-items: center;
+  gap: $spacing-2;
+  background: $color-primary;
+  color: $color-white;
+  padding: 13px $spacing-8;
+  border-radius: $border-radius-md;
+  font-weight: 700;
+  font-size: $font-size-base;
+  border: 2px solid $color-primary;
+  transition: background $transition-base, border-color $transition-base, transform $transition-base;
+  white-space: nowrap;
+  letter-spacing: 0.2px;
+
+  &:hover {
+    background: $color-primary-light;
+    border-color: $color-primary-light;
+    transform: translateY(-2px);
+  }
+  &:active { transform: translateY(0); }
+
+  @include sm { width: 100%; justify-content: center; }
+}
+
+.hero__btn_whatsapp {
+  display: inline-flex;
+  align-items: center;
+  gap: $spacing-2;
+  color: #4ade80;
+  padding: 13px $spacing-6;
+  border-radius: $border-radius-md;
+  font-weight: 600;
+  font-size: $font-size-base;
+  border: 1.5px solid rgba(74, 222, 128, 0.4);
+  background: rgba(74, 222, 128, 0.06);
+  transition: background $transition-base, border-color $transition-base, transform $transition-base;
+  white-space: nowrap;
+
+  &:hover {
+    background: rgba(74, 222, 128, 0.12);
+    border-color: rgba(74, 222, 128, 0.7);
+    transform: translateY(-2px);
+  }
+  &:active { transform: translateY(0); }
+
+  @include sm { width: 100%; justify-content: center; }
+}
+
+// ── Trust chips ───────────────────────────
+.hero__chips {
+  display: flex;
+  align-items: center;
+  gap: $spacing-2;
+  flex-wrap: wrap;
+
+  @include motion-safe {
+    .visible & {
+      animation: fadeUp 0.7s ease both 0.56s;
+    }
+  }
+}
+
+.hero__chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: $border-radius-full;
+  padding: 5px $spacing-4;
+  font-size: 11px;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.6);
+  letter-spacing: 0.3px;
+  transition: background $transition-fast, border-color $transition-fast, color $transition-fast;
+  white-space: nowrap;
+
+  &:hover {
+    background: rgba(201, 162, 39, 0.1);
+    border-color: rgba(201, 162, 39, 0.3);
+    color: $color-accent;
+  }
+}
+
+.hero__chip_icon {
+  font-size: 7px;
+  color: $color-accent;
+  line-height: 1;
+}
+
+// ── Right column — floating cards ─────────
+.hero__right {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-4;
+  opacity: 0;
+  transform: translateX(20px) translateY(10px);
+  transition: opacity 0.9s cubic-bezier(0.16, 1, 0.3, 1) 0.25s,
+              transform 0.9s cubic-bezier(0.16, 1, 0.3, 1) 0.25s;
+
+  @include md { display: none; }
+}
+
+// ── Base card style ───────────────────────
+.hero__card {
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: $border-radius-lg;
+  padding: $spacing-5 $spacing-6;
+  display: flex;
+  align-items: center;
+  gap: $spacing-4;
+  position: relative;
+  overflow: hidden;
+  transition: background $transition-base, border-color $transition-base, transform $transition-base;
+
+  &:hover {
+    background: rgba(255, 255, 255, 0.09);
+    border-color: rgba(255, 255, 255, 0.18);
+    transform: translateX(-3px);
+  }
+}
+
+// ILS certification card — featured
+.hero__card_ils {
+  background: rgba(201, 162, 39, 0.1);
+  border-color: rgba(201, 162, 39, 0.3);
+
+  &:hover {
+    background: rgba(201, 162, 39, 0.15);
+    border-color: rgba(201, 162, 39, 0.5);
+    transform: translateX(-4px);
+  }
+
+  @include motion-safe {
+    .visible & {
+      animation: floatCard 6s ease-in-out infinite 0.5s;
+    }
+  }
+}
+
+// Regular metric card
+.hero__card_metric {
+  @include motion-safe {
+    .visible & {
+      animation: floatCard 7s ease-in-out infinite 1s;
+    }
+  }
+}
+
+// Coverage card
+.hero__card_coverage {
+  background: rgba(139, 0, 0, 0.15);
+  border-color: rgba(139, 0, 0, 0.3);
+
+  &:hover {
+    background: rgba(139, 0, 0, 0.2);
+    border-color: rgba(139, 0, 0, 0.5);
+  }
+
+  @include motion-safe {
+    .visible & {
+      animation: floatCard 8s ease-in-out infinite 1.5s;
+    }
+  }
+}
+
+.hero__card_icon_wrap {
+  width: 48px;
+  height: 48px;
+  border-radius: $border-radius-md;
+  background: rgba(201, 162, 39, 0.15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: $color-accent;
+}
+
+.hero__card_icon_sm {
+  color: rgba(255, 255, 255, 0.3);
+  flex-shrink: 0;
+  margin-inline-start: auto;
+}
+
+.hero__card_body {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.hero__card_value {
+  font-size: $font-size-3xl;
+  font-weight: 900;
+  color: $color-accent;
+  line-height: 1;
+  letter-spacing: -0.5px;
+}
+
+.hero__card_value_sm {
+  font-size: $font-size-xl;
+  font-weight: 800;
+  color: $color-white;
+  line-height: 1.1;
+}
+
+.hero__card_label {
+  font-size: 11px;
+  color: rgba(255, 255, 255, 0.5);
+  letter-spacing: 0.4px;
+  font-weight: 500;
+}
+
+// Animated glow for ILS card
+.hero__card_glow {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at 80% 20%, rgba(201, 162, 39, 0.12), transparent 60%);
+  pointer-events: none;
+}
+
+// Coverage card dots
+.hero__card_dots {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+  margin-inline-start: auto;
+}
+
+.hero__card_dot {
+  width: 6px;
+  height: 6px;
+  border-radius: $border-radius-full;
+  background: $color-primary;
+  opacity: 0.5;
+
+  @include motion-safe {
+    animation: pulseDot 2s ease-in-out infinite;
+  }
+
+  &:nth-child(1) { opacity: 0.9; }
+  &:nth-child(2) { opacity: 0.7; }
+  &:nth-child(3) { opacity: 0.5; }
+  &:nth-child(4) { opacity: 0.3; }
+  &:nth-child(5) { opacity: 0.15; }
+}
+
+// ── Authority bar ─────────────────────────
+.hero__bar {
+  position: relative;
+  z-index: 4;
+  background: rgba(8, 8, 6, 0.9);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
+  margin-top: auto;
+  opacity: 0;
+  transform: translateY(10px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.bar_visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.hero__bar_inner {
+  @include container;
+  display: flex;
+  align-items: center;
+  height: 68px;
+  gap: 0;
+
+  @include md { height: auto; flex-wrap: wrap; padding-block: $spacing-4; gap: $spacing-4; }
+  @include sm { gap: $spacing-3; }
+}
+
+.hero__bar_item {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding-inline: $spacing-8;
+  flex-shrink: 0;
+
+  &:first-child { padding-inline-start: 0; }
+
+  @include lg { padding-inline: $spacing-5; }
+  @include md { padding-inline: 0; }
+}
+
+.hero__bar_num {
+  font-size: $font-size-xl;
+  font-weight: 800;
+  color: $color-accent;
+  line-height: 1;
+  letter-spacing: -0.3px;
+}
+
+.hero__bar_accent {
+  font-size: $font-size-xl;
+  font-weight: 900;
+  color: $color-accent;
+  letter-spacing: 3px;
+  line-height: 1;
+}
+
+.hero__bar_accent_sm {
+  font-size: $font-size-base;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.8);
+  line-height: 1.2;
+}
+
+.hero__bar_label {
+  font-size: 10px;
+  color: rgba(255, 255, 255, 0.38);
+  letter-spacing: 0.6px;
+  white-space: nowrap;
+}
+
+.hero__bar_div {
+  width: 1px;
+  height: 28px;
+  background: rgba(255, 255, 255, 0.1);
+  flex-shrink: 0;
+
+  @include sm { display: none; }
+}
+
+// ── Scroll indicator ──────────────────────
+.hero__scroll {
+  position: absolute;
+  bottom: 84px;
+  inset-inline-start: $spacing-20;
+  z-index: 3;
+
+  @include xl  { inset-inline-start: $spacing-16; }
+  @include lg  { inset-inline-start: $spacing-12; }
+  @include md  { display: none; }
+}
+
+.hero__scroll_track {
+  display: block;
+  width: 20px;
+  height: 34px;
+  border: 1.5px solid rgba(255, 255, 255, 0.25);
+  border-radius: 10px;
+  padding-top: 5px;
+  display: flex;
+  justify-content: center;
+}
+
+.hero__scroll_dot {
+  width: 3px;
+  height: 5px;
+  border-radius: 2px;
+  background: $color-accent;
+
+  @include motion-safe {
+    animation: scrollPulse 2s ease-in-out infinite;
+  }
+}
+
+// ── Keyframes ─────────────────────────────
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(18px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes floatCard {
+  0%, 100% { transform: translateY(0px) translateX(0px); }
+  33%       { transform: translateY(-5px) translateX(-2px); }
+  66%       { transform: translateY(3px) translateX(1px); }
+}
+
+@keyframes pulseDot {
+  0%, 100% { transform: scale(1); }
+  50%       { transform: scale(1.4); }
+}
+
+@keyframes scrollPulse {
+  0%   { opacity: 1; transform: translateY(0); }
+  60%  { opacity: 0; transform: translateY(10px); }
+  100% { opacity: 0; transform: translateY(10px); }
+}

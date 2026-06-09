@@ -1,0 +1,41 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "team": "Management",
+    "services": "Services",
+    "projects": "Our Work",
+    "contact": "Contact Us"
+  },
+  "footer": {
+    "tagline": "We All Work For Your Life",
+    "desc": "Sea Life Company for Rescue, Water Safety, and First Aid Services — securing beaches, swimming pools, water parks, and lakes with ILS-certified lifeguard teams across Egypt's resorts, hotels, and institutions.",
+    "links_title": "Quick Links",
+    "services_title": "Our Services",
+    "contact_title": "Contact Us",
+    "services_list": [
+      "Water Body Security & Management",
+      "Lifeguard Training & Qualification",
+      "First Aid Services & Certification",
+      "Emergency Planning & EAP",
+      "Rescue Equipment Supply",
+      "Safe Zone Installation",
+      "Certified Certificate Issuance"
+    ],
+    "address": "19 College of Commerce St., Al-Ahram, Benha, Qalyubia",
+    "email": "sealife952@gmail.com",
+    "copyright": "© 2026 Sea Life. All rights reserved.",
+    "accreditation": "Accredited by the International Life Saving Federation (ILS) and the Egyptian Diving and Lifesaving Federation",
+    "certifications_title": "Certifications & Accreditations",
+    "certifications_list": [
+      { "abbr": "ILS",  "name": "International Life Saving Federation" },
+      { "abbr": "EDLF", "name": "Egyptian Diving & Lifesaving Federation" },
+      { "abbr": "EAA",  "name": "Egyptian Ambulance Authority" },
+      { "abbr": "ERC",  "name": "Egyptian Resuscitation Council" },
+      { "abbr": "SLF",  "name": "SEA LIFE Foundation" }
+    ],
+    "medical_certs_label": "Staff Medical Certifications",
+    "whatsapp_cta": "Chat on WhatsApp",
+    "whatsapp_hint": "Fast response for resort operators"
+  }
+}

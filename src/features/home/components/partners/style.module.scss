@@ -1,0 +1,151 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+.partners {
+  @include section-padding;
+  background-color: $color-gray-100;
+}
+
+.partners__container {
+  @include container;
+}
+
+.partners__title {
+  font-size: $font-size-4xl;
+  color: $color-primary;
+  text-align: center;
+  margin-bottom: $spacing-8;
+  position: relative;
+  display: inline-block;
+  width: 100%;
+
+  &::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 60px;
+    height: 3px;
+    background-color: $color-accent;
+    border-radius: 2px;
+  }
+
+  @include md { font-size: $font-size-3xl; }
+  @include sm { font-size: $font-size-2xl; }
+}
+
+// ---- Tabs ----
+.partners__tabs {
+  display: flex;
+  justify-content: center;
+  gap: $spacing-3;
+  margin-bottom: $spacing-10;
+  margin-top: $spacing-6;
+
+  @include sm {
+    gap: $spacing-2;
+  }
+}
+
+.tab {
+  padding: $spacing-3 $spacing-8;
+  border-radius: $border-radius-full;
+  font-size: $font-size-sm;
+  font-weight: 600;
+  border: 2px solid $color-gray-300;
+  color: $color-text-light;
+  background: $color-white;
+  cursor: pointer;
+  transition: all $transition-base;
+
+  &:hover {
+    border-color: $color-primary;
+    color: $color-primary;
+  }
+
+  @include sm {
+    padding: $spacing-2 $spacing-5;
+    font-size: 13px;
+  }
+}
+
+.tab__active {
+  background-color: $color-primary;
+  border-color: $color-primary;
+  color: $color-white;
+
+  &:hover {
+    color: $color-white;
+  }
+}
+
+// ---- Grid ----
+.partners__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: $spacing-4;
+
+  @include lg {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  @include sm {
+    grid-template-columns: 1fr;
+    gap: $spacing-3;
+  }
+}
+
+.card {
+  background: $color-white;
+  border: 1px solid $color-gray-200;
+  border-radius: $border-radius-md;
+  padding: $spacing-4 $spacing-5;
+  display: flex;
+  align-items: center;
+  gap: $spacing-4;
+  transition: all $transition-base;
+
+  &:hover {
+    border-color: $color-primary-light;
+    box-shadow: 0 4px 16px rgba(139,0,0,0.08);
+    transform: translateY(-2px);
+  }
+}
+
+.card__avatar {
+  width: 46px;
+  height: 46px;
+  border-radius: $border-radius-md;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: $font-size-sm;
+  font-weight: 800;
+  color: $color-white;
+  flex-shrink: 0;
+  letter-spacing: 0.5px;
+}
+
+.card__info {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+
+.card__name {
+  font-size: $font-size-sm;
+  font-weight: 700;
+  color: $color-gray-900;
+  line-height: 1.2;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.card__full {
+  font-size: 11px;
+  color: $color-text-light;
+  line-height: 1.4;
+}

@@ -1,0 +1,95 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+.certs {
+  @include section-padding;
+  background: $color-gray-100;
+}
+
+.certs__container { @include container; }
+
+.certs__header {
+  text-align: center;
+  margin-bottom: $spacing-10;
+}
+
+.certs__label {
+  display: inline-block;
+  font-size: $font-size-sm;
+  font-weight: 700;
+  color: $color-primary;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: $spacing-3;
+  padding-bottom: $spacing-2;
+  border-bottom: 2px solid $color-accent;
+}
+
+.certs__title {
+  font-size: $font-size-3xl;
+  color: $color-gray-900;
+  font-weight: 800;
+  @include md { font-size: $font-size-2xl; }
+  @include sm { font-size: $font-size-xl; }
+}
+
+.certs__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: $spacing-4;
+  max-width: 860px;
+  margin: 0 auto;
+
+  @include md { grid-template-columns: repeat(2, 1fr); }
+  @include sm { grid-template-columns: 1fr; }
+}
+
+.card {
+  background: $color-white;
+  border: 1px solid $color-gray-200;
+  border-radius: $border-radius-md;
+  padding: $spacing-4 $spacing-5;
+  display: flex;
+  align-items: center;
+  gap: $spacing-4;
+  transition: all $transition-base;
+
+  &:hover {
+    border-color: $color-primary-light;
+    box-shadow: 0 4px 16px rgba(139,0,0,0.08);
+    transform: translateY(-2px);
+  }
+}
+
+.card__avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: $border-radius-md;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  font-weight: 800;
+  color: $color-white;
+  flex-shrink: 0;
+  letter-spacing: 0.5px;
+}
+
+.card__body {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+
+.card__name {
+  font-size: $font-size-sm;
+  font-weight: 800;
+  color: $color-gray-900;
+}
+
+.card__full {
+  font-size: $font-size-xs;
+  color: $color-text-light;
+  line-height: 1.4;
+}

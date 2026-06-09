@@ -1,0 +1,163 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+.hero {
+  position: relative;
+  min-height: 460px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  padding-top: calc(#{$navbar-height} + #{$spacing-10});
+  padding-bottom: $spacing-16;
+
+  @include md { min-height: 400px; padding-bottom: $spacing-12; }
+  @include sm { min-height: 360px; }
+}
+
+.hero__bg_wrap {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+}
+
+.hero__bg {
+  position: absolute;
+  inset: -8% 0;
+}
+
+.hero__overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background:
+    linear-gradient(
+      105deg,
+      rgba(5, 5, 4, 0.93) 0%,
+      rgba(5, 5, 4, 0.82) 45%,
+      rgba(107, 0, 0, 0.5) 100%
+    );
+}
+
+.hero__overlay_vignette {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  background: radial-gradient(ellipse 60% 50% at 50% 100%, rgba(0, 0, 0, 0.55) 0%, transparent 70%);
+}
+
+.hero__content {
+  @include container;
+  position: relative;
+  z-index: 3;
+  max-width: 760px;
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.85s cubic-bezier(0.16, 1, 0.3, 1),
+              transform 0.85s cubic-bezier(0.16, 1, 0.3, 1);
+
+  &.visible {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.hero__breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: $spacing-2;
+  font-size: $font-size-sm;
+  margin-bottom: $spacing-6;
+
+  a { color: $color-accent; transition: opacity $transition-fast; &:hover { opacity: 0.8; } }
+  span:nth-child(2) { color: rgba(255, 255, 255, 0.35); }
+  span:last-child { color: rgba(255, 255, 255, 0.65); }
+}
+
+.hero__eyebrow {
+  display: flex;
+  align-items: center;
+  gap: $spacing-3;
+  margin-bottom: $spacing-5;
+}
+
+.hero__eyebrow_badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  background: rgba(201, 162, 39, 0.12);
+  border: 1px solid rgba(201, 162, 39, 0.35);
+  color: $color-accent;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  padding: 5px $spacing-3;
+  border-radius: $border-radius-sm;
+}
+
+.hero__eyebrow_sep {
+  width: 1px;
+  height: 14px;
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.hero__eyebrow_since {
+  font-size: 10px;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.38);
+  letter-spacing: 2px;
+}
+
+.hero__title {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-2;
+  margin-bottom: $spacing-5;
+}
+
+.hero__title_line1 {
+  font-size: clamp(2rem, 4.5vw, 3.25rem);
+  font-weight: 800;
+  color: $color-white;
+  line-height: 1.08;
+  letter-spacing: -1px;
+}
+
+.hero__title_line2 {
+  font-size: clamp(1.5rem, 3vw, 2.25rem);
+  font-weight: 600;
+  color: $color-accent;
+  line-height: 1.12;
+}
+
+.hero__subtitle {
+  font-size: clamp(0.9rem, 1.1vw, 1.05rem);
+  color: rgba(255, 255, 255, 0.62);
+  line-height: 1.8;
+  max-width: 620px;
+  margin-bottom: $spacing-6;
+}
+
+.hero__chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: $spacing-2;
+}
+
+.hero__chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: $border-radius-full;
+  padding: 5px $spacing-4;
+  font-size: 11px;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.hero__chip_icon {
+  font-size: 7px;
+  color: $color-accent;
+}

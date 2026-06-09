@@ -1,0 +1,126 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+.vm {
+  background: $surface-secondary;
+  border-block: 1px solid $color-gray-200;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.vm_visible { opacity: 1; transform: none; }
+
+.vm__container { @include container; padding-block: $spacing-16; @include md { padding-block: $spacing-12; } }
+
+.vm__split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 480px;
+  border-radius: $border-radius-xl;
+  overflow: hidden;
+  box-shadow: $shadow-xl;
+
+  @include md { grid-template-columns: 1fr; min-height: auto; }
+}
+
+.vm__vision {
+  background: $color-primary-dark;
+  padding: $spacing-12 $spacing-10;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+
+  &::before {
+    content: '';
+    position: absolute;
+    bottom: -60px;
+    inset-inline-end: -60px;
+    width: 280px;
+    height: 280px;
+    border-radius: $border-radius-full;
+    background: rgba(201, 162, 39, 0.06);
+    pointer-events: none;
+  }
+
+  @include sm { padding: $spacing-8 $spacing-6; }
+}
+
+.vm__mission {
+  background: $color-white;
+  padding: $spacing-12 $spacing-10;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  @include sm { padding: $spacing-8 $spacing-6; }
+}
+
+.vm__label {
+  @include section-eyebrow;
+  margin-bottom: $spacing-4;
+
+  .vm__vision & { color: $color-accent; }
+  .vm__mission & { color: $color-primary; }
+}
+
+.vm__title {
+  font-size: $font-size-3xl;
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.5px;
+  margin-bottom: $spacing-5;
+
+  .vm__vision & { color: $color-white; }
+  .vm__mission & { color: $color-text; }
+
+  @include md { font-size: $font-size-2xl; }
+}
+
+.vm__text,
+.vm__intro {
+  font-size: $font-size-base;
+  line-height: 1.85;
+
+  .vm__vision & { color: rgba(255, 255, 255, 0.62); max-width: 420px; }
+  .vm__mission & { color: $color-text-light; margin-bottom: $spacing-6; }
+}
+
+.vm__accent_line {
+  width: 48px;
+  height: 3px;
+  background: $color-accent;
+  border-radius: 2px;
+  margin-top: $spacing-8;
+}
+
+.vm__list {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-5;
+  list-style: none;
+}
+
+.vm__list_item {
+  display: flex;
+  gap: $spacing-4;
+  align-items: flex-start;
+}
+
+.vm__list_num {
+  font-size: $font-size-2xl;
+  font-weight: 800;
+  color: $color-accent;
+  line-height: 1;
+  flex-shrink: 0;
+  min-width: 36px;
+}
+
+.vm__list_text {
+  font-size: $font-size-sm;
+  color: $color-text;
+  line-height: 1.75;
+  padding-top: 4px;
+}

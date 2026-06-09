@@ -1,0 +1,476 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+// ─────────────────────────────────────────
+// VENUE-BASED SERVICES — V2
+// White background — visual rest after dark stats
+// Interactive tab selector + animated panel
+// ─────────────────────────────────────────
+
+.vs {
+  background: $surface-primary;
+  padding: $spacing-24 0;
+  overflow: hidden;
+
+  @include lg { padding: $spacing-20 0; }
+  @include md { padding: $spacing-16 0; }
+  @include sm { padding: $spacing-12 0; }
+
+  // entrance
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.vs_visible { opacity: 1; transform: none; }
+
+// ── Container ─────────────────────────────
+.vs__container {
+  @include container;
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-12;
+
+  @include md { gap: $spacing-10; }
+  @include sm { gap: $spacing-8; }
+}
+
+// ── Header ────────────────────────────────
+.vs__header {
+  max-width: 680px;
+}
+
+.vs__eyebrow {
+  @include section-eyebrow;
+  color: $color-primary;
+}
+
+.vs__title {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin-bottom: $spacing-4;
+}
+
+.vs__title_l1 {
+  font-size: $font-size-5xl;
+  font-weight: 800;
+  color: $color-text;
+  line-height: 1.05;
+  letter-spacing: -1.5px;
+  display: block;
+
+  @include lg { font-size: $font-size-4xl; letter-spacing: -1px; }
+  @include md { font-size: $font-size-3xl; }
+  @include sm { font-size: $font-size-2xl; letter-spacing: -0.5px; }
+}
+
+.vs__title_l2 {
+  font-size: $font-size-5xl;
+  font-weight: 800;
+  color: $color-primary;
+  line-height: 1.05;
+  letter-spacing: -1.5px;
+  display: block;
+
+  @include lg { font-size: $font-size-4xl; letter-spacing: -1px; }
+  @include md { font-size: $font-size-3xl; }
+  @include sm { font-size: $font-size-2xl; letter-spacing: -0.5px; }
+}
+
+.vs__subtitle {
+  font-size: $font-size-base;
+  color: $color-text-light;
+  line-height: 1.7;
+  max-width: 500px;
+}
+
+// ── Tabs ──────────────────────────────────
+.vs__tabs {
+  display: flex;
+  gap: $spacing-2;
+  overflow-x: auto;
+  scrollbar-width: none;
+  padding-bottom: 2px;
+
+  &::-webkit-scrollbar { display: none; }
+
+  // bottom border track
+  position: relative;
+  &::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: $color-gray-200;
+  }
+
+  @include sm { gap: $spacing-1; }
+}
+
+.vs__tab {
+  display: flex;
+  align-items: center;
+  gap: $spacing-2;
+  padding: $spacing-3 $spacing-5;
+  border-radius: $border-radius-md $border-radius-md 0 0;
+  border: 1px solid transparent;
+  border-bottom: none;
+  background: transparent;
+  color: $color-text-muted;
+  font-size: $font-size-sm;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: color $transition-fast, background $transition-fast, border-color $transition-fast;
+  position: relative;
+  z-index: 1;
+
+  &:hover:not(.vs__tab_active) {
+    color: $color-text;
+    background: $color-gray-100;
+  }
+
+  @include sm {
+    padding: $spacing-3 $spacing-3;
+    font-size: $font-size-xs;
+    gap: $spacing-1;
+  }
+}
+
+.vs__tab_active {
+  color: $color-primary;
+  background: $surface-primary;
+  border-color: $color-gray-200;
+  border-bottom-color: $surface-primary;
+
+  .vs__tab_icon { color: $color-primary; }
+}
+
+.vs__tab_icon {
+  width: 18px;
+  height: 18px;
+  color: $color-gray-400;
+  flex-shrink: 0;
+  transition: color $transition-fast;
+
+  svg { width: 100%; height: 100%; }
+
+  @include sm { width: 16px; height: 16px; }
+}
+
+.vs__tab_label {
+  @include sm { display: none; }
+}
+
+.vs__tab_badge {
+  font-size: 9px;
+  font-weight: 700;
+  color: $color-white;
+  background: $color-primary;
+  border-radius: $border-radius-full;
+  padding: 1px 6px;
+  letter-spacing: 0.3px;
+  white-space: nowrap;
+
+  @include sm { display: none; }
+}
+
+// ── Panel ─────────────────────────────────
+.vs__panel {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: $spacing-16;
+  align-items: start;
+  border: 1px solid $color-gray-200;
+  border-radius: 0 $border-radius-lg $border-radius-lg $border-radius-lg;
+  padding: $spacing-10 $spacing-10;
+  background: $surface-primary;
+
+  @include lg { gap: $spacing-10; padding: $spacing-8; }
+  @include md {
+    grid-template-columns: 1fr;
+    gap: $spacing-8;
+    padding: $spacing-6;
+    border-radius: $border-radius-lg;
+  }
+  @include sm { padding: $spacing-5 $spacing-4; gap: $spacing-6; }
+}
+
+// Panel transition classes (toggled via JS)
+.panel_exit {
+  @include motion-safe {
+    animation: panelOut 0.22s ease both;
+  }
+}
+
+.panel_enter {
+  @include motion-safe {
+    animation: panelIn 0.35s cubic-bezier(0.16, 1, 0.3, 1) both;
+  }
+}
+
+// ── Info column (left) ────────────────────
+.vs__info {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-5;
+}
+
+.vs__info_top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.vs__venue_icon {
+  width: 56px;
+  height: 56px;
+  border-radius: $border-radius-md;
+  background: rgba(139, 0, 0, 0.07);
+  color: $color-primary;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  svg { width: 26px; height: 26px; }
+}
+
+.vs__venue_stat {
+  font-size: $font-size-sm;
+  font-weight: 700;
+  color: $color-primary;
+  background: rgba(139, 0, 0, 0.07);
+  border-radius: $border-radius-full;
+  padding: 4px $spacing-4;
+  display: block;
+  text-align: center;
+}
+
+.vs__venue_badge {
+  font-size: 10px;
+  font-weight: 700;
+  color: $color-accent;
+  background: rgba(201, 162, 39, 0.1);
+  border: 1px solid rgba(201, 162, 39, 0.3);
+  border-radius: $border-radius-full;
+  padding: 2px $spacing-3;
+  display: block;
+  text-align: center;
+  margin-top: 4px;
+}
+
+.vs__venue_headline {
+  font-size: $font-size-2xl;
+  font-weight: 800;
+  color: $color-text;
+  line-height: 1.2;
+  letter-spacing: -0.3px;
+
+  @include sm { font-size: $font-size-xl; }
+}
+
+.vs__venue_desc {
+  font-size: $font-size-base;
+  color: $color-text-light;
+  line-height: 1.75;
+  margin: 0;
+
+  @include sm { font-size: $font-size-sm; }
+}
+
+// Service count
+.vs__service_count {
+  display: flex;
+  align-items: center;
+  gap: $spacing-3;
+  padding: $spacing-4 $spacing-5;
+  background: $surface-secondary;
+  border-radius: $border-radius-md;
+  border-inline-start: 3px solid $color-accent;
+}
+
+.vs__service_count_num {
+  font-size: $font-size-3xl;
+  font-weight: 900;
+  color: $color-primary;
+  line-height: 1;
+}
+
+.vs__service_count_label {
+  font-size: $font-size-sm;
+  color: $color-text-light;
+  line-height: 1.4;
+}
+
+// Actions
+.vs__actions {
+  display: flex;
+  gap: $spacing-3;
+  flex-wrap: wrap;
+  margin-top: $spacing-2;
+
+  @include sm { flex-direction: column; }
+}
+
+.vs__btn_primary {
+  display: inline-flex;
+  align-items: center;
+  gap: $spacing-2;
+  background: $color-primary;
+  color: $color-white;
+  padding: 12px $spacing-6;
+  border-radius: $border-radius-md;
+  font-weight: 700;
+  font-size: $font-size-sm;
+  text-decoration: none;
+  border: 2px solid $color-primary;
+  transition: background $transition-base, border-color $transition-base, transform $transition-fast;
+  white-space: nowrap;
+
+  &:hover {
+    background: $color-primary-light;
+    border-color: $color-primary-light;
+    transform: translateY(-1px);
+  }
+
+  @include sm { justify-content: center; }
+}
+
+.vs__btn_ghost {
+  display: inline-flex;
+  align-items: center;
+  padding: 12px $spacing-5;
+  border-radius: $border-radius-md;
+  font-weight: 600;
+  font-size: $font-size-sm;
+  color: $color-text-light;
+  text-decoration: none;
+  border: 1.5px solid $color-gray-200;
+  transition: color $transition-fast, border-color $transition-fast;
+  white-space: nowrap;
+
+  &:hover {
+    color: $color-primary;
+    border-color: $color-primary;
+  }
+
+  @include sm { justify-content: center; }
+}
+
+// ── Services list (right) ──────────────────
+.vs__services {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-6;
+}
+
+.vs__list {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.vs__item {
+  display: flex;
+  gap: $spacing-4;
+  align-items: flex-start;
+  padding: $spacing-4 0;
+  border-bottom: 1px solid $color-gray-100;
+
+  &:last-child { border-bottom: none; }
+
+  // stagger entrance when panel enters
+  @include motion-safe {
+    .panel_enter & {
+      animation: itemIn 0.4s cubic-bezier(0.16, 1, 0.3, 1) both;
+      animation-delay: calc(var(--item-i, 0) * 60ms + 100ms);
+    }
+  }
+
+  &:hover {
+    .vs__item_check { background: $color-primary; color: $color-white; }
+    .vs__item_title { color: $color-primary; }
+  }
+}
+
+.vs__item_check {
+  width: 24px;
+  height: 24px;
+  border-radius: $border-radius-full;
+  background: rgba(139, 0, 0, 0.08);
+  color: $color-primary;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 2px;
+  transition: background $transition-fast, color $transition-fast;
+}
+
+.vs__item_body {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.vs__item_title {
+  font-size: $font-size-sm;
+  font-weight: 700;
+  color: $color-text;
+  line-height: 1.3;
+  transition: color $transition-fast;
+}
+
+.vs__item_desc {
+  font-size: $font-size-xs;
+  color: $color-text-muted;
+  line-height: 1.55;
+}
+
+// ── Progress dots ──────────────────────────
+.vs__progress {
+  display: flex;
+  align-items: center;
+  gap: $spacing-2;
+}
+
+.vs__progress_dot {
+  width: 6px;
+  height: 6px;
+  border-radius: $border-radius-full;
+  background: $color-gray-300;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  transition: background $transition-fast, width $transition-fast;
+
+  &:hover { background: $color-gray-400; }
+}
+
+.vs__progress_dot_active {
+  background: $color-primary;
+  width: 18px;
+  border-radius: 3px;
+}
+
+// ── Keyframes ─────────────────────────────
+@keyframes panelOut {
+  from { opacity: 1; transform: translateY(0); }
+  to   { opacity: 0; transform: translateY(-8px); }
+}
+
+@keyframes panelIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes itemIn {
+  from { opacity: 0; transform: translateX(12px); }
+  to   { opacity: 1; transform: translateX(0); }
+}

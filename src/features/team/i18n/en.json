@@ -1,0 +1,120 @@
+{
+  "page_hero": {
+    "title": "Management & Experts",
+    "subtitle": "Sea Life is led by a team of locally and internationally certified experts in rescue, water safety, and first aid",
+    "breadcrumb_home": "Home",
+    "breadcrumb_current": "Management Team"
+  },
+  "leadership": {
+    "label": "Leadership Team",
+    "title": "Executive Leadership",
+    "subtitle": "Academically qualified and internationally certified professionals leading the institution toward excellence",
+    "cv_btn": "View CV",
+    "members": [
+      {
+        "name": "Cpt. Ahmed Adel Darwesh",
+        "role": "Chairman of the Board",
+        "qualifications": [
+          "Bachelor's in Physical Education — Aquatics & Lifeguarding",
+          "Master's Researcher — Benha University, Rescue & Water Safety",
+          "Certified Trainer & Lecturer — ILS & Egyptian Diving Federation",
+          "Swimming Coach & Technical Director at several clubs",
+          "Rescue Manager & Expert at Safe Line Company (2017 – 2021)"
+        ]
+      },
+      {
+        "name": "Cpt. Mohamed Abbas Abdel Salam",
+        "role": "General Manager",
+        "qualifications": [
+          "Bachelor's in Physical Education — Kafr El-Sheikh University, Aquatics",
+          "Master's Researcher — Benha University, Rescue & Water Safety",
+          "Certified Trainer & Lecturer — ILS & Egyptian Diving Federation",
+          "Swimming Coach & Technical Director at several clubs",
+          "Rescue Manager & Expert at Safe Line Company (2015 – 2024)"
+        ]
+      },
+      {
+        "name": "Cpt. Ahmed Mohamed Al-Tahan",
+        "role": "Operations & Training Manager",
+        "qualifications": [
+          "Bachelor's in Physical Education — Kafr El-Sheikh University, Athletics",
+          "Master's Researcher — Benha University, Rescue & Water Safety",
+          "Certified Trainer & Lecturer — ILS & Egyptian Diving Federation",
+          "Swimming & Fitness Coach at several clubs",
+          "Rescue Manager & Expert at Safe Line Company (2017 – 2021)"
+        ]
+      }
+    ]
+  },
+  "advisor": {
+    "label": "Technical & Administrative Advisor",
+    "name": "Prof. Dr. Mohamed Ahmed Mansour",
+    "role": "Technical & Administrative Advisor — Sea Life Foundation",
+    "qualifications": [
+      "Professor at Faculty of Physical Education, Benha University — Sports Management & Recreation",
+      "Certified Trainer & Lecturer — ILS & Egyptian Diving and Lifesaving Federation",
+      "Technical Director of Swimming & Rescue at several clubs",
+      "Head of Swimming at Dolphin Pool, Benha City"
+    ],
+    "cv_btn": "View CV"
+  },
+  "training_team": {
+    "label": "Training & First Aid Team",
+    "title": "First Aid Trainers",
+    "subtitle": "Internationally accredited specialists in first aid and cardiopulmonary resuscitation",
+    "certifications_label": "Certifications",
+    "cv_btn": "View CV",
+    "members": [
+      {
+        "name": "Cpt. Mohammed Ahmed Awaad",
+        "role": "Trainer of Trainers & First Aid Lecturer",
+        "certifications": ["BLS", "LLS", "LTLS"],
+        "qualifications": [
+          "Supervisor & Trainer at the Egyptian Ambulance Authority",
+          "Pre-Hospital Medical Care Program — Kokshikan University, Japan",
+          "Egyptian Ambulance Fellowship — Ain Shams University",
+          "Master's in Sports Health Sciences — Benha University",
+          "Accredited by Egyptian Ambulance Authority, Egyptian Resuscitation Council, Kokshikan University & Heart Association of Japan"
+        ]
+      },
+      {
+        "name": "Cpt. Mustafa Mahmoud Abd Rabbo",
+        "role": "Trainer of Trainers & First Aid Lecturer",
+        "certifications": ["BLS", "LLS"],
+        "qualifications": [
+          "Supervisor & Trainer at the Egyptian Ambulance Authority",
+          "Pre-Hospital Medical Care Program — Kokshikan University, Japan",
+          "Egyptian Ambulance Fellowship — Ain Shams University",
+          "Accredited by Egyptian Ambulance Authority, Kokshikan University & Heart Association of Japan"
+        ]
+      }
+    ]
+  },
+  "why_team": {
+    "label": "Why Our Team?",
+    "title": "Numbers Speak for Themselves",
+    "stats": [
+      { "value": "15+", "label": "Years of Combined Experience" },
+      { "value": "ILS", "label": "Internationally Certified Trainers" },
+      { "value": "6",   "label": "Specialized Experts" },
+      { "value": "100%","label": "International Safety Standards" }
+    ]
+  },
+  "certifications": {
+    "label": "Accreditation Bodies",
+    "title": "Accredited by Leading International Organizations",
+    "items": [
+      { "name": "ILS",       "full": "International Life Saving Federation",    "color": "#003580" },
+      { "name": "EDLF",      "full": "Egyptian Diving & Lifesaving Federation", "color": "#006633" },
+      { "name": "Ambulance", "full": "Egyptian Ambulance Authority",            "color": "#CC0000" },
+      { "name": "ERC",       "full": "Egyptian Resuscitation Council",          "color": "#8B0000" },
+      { "name": "Kokshikan", "full": "Kokshikan University — Japan",            "color": "#BC002D" },
+      { "name": "Ain Shams", "full": "Ain Shams University",                   "color": "#004B87" }
+    ]
+  },
+  "cta": {
+    "title": "Get in Touch with Our Team",
+    "subtitle": "Our certified experts are ready to answer your inquiries and provide the best water safety solutions",
+    "btn": "Contact Us"
+  }
+}

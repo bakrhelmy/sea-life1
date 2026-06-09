@@ -1,0 +1,61 @@
+@use 'variables' as *;
+
+// ===== RESPONSIVE =====
+@mixin sm  { @media (max-width: #{$bp-sm})  { @content; } }
+@mixin md  { @media (max-width: #{$bp-md})  { @content; } }
+@mixin lg  { @media (max-width: #{$bp-lg})  { @content; } }
+@mixin xl  { @media (max-width: #{$bp-xl})  { @content; } }
+@mixin min-md { @media (min-width: #{$bp-md}) { @content; } }
+
+// ===== CONTAINER =====
+@mixin container {
+  max-width: $container-max-width;
+  margin: 0 auto;
+  padding: 0 $spacing-8;
+
+  @include lg  { padding: 0 $spacing-6; }
+  @include md  { padding: 0 $spacing-5; }
+  @include sm  { padding: 0 $spacing-4; }
+}
+
+// ===== FLEX HELPERS =====
+@mixin flex-center  { display: flex; align-items: center; justify-content: center; }
+@mixin flex-between { display: flex; align-items: center; justify-content: space-between; }
+@mixin flex-start   { display: flex; align-items: flex-start; }
+
+// ===== SECTION PADDING =====
+@mixin section-padding {
+  padding: $spacing-24 0;
+  @include lg  { padding: $spacing-20 0; }
+  @include md  { padding: $spacing-16 0; }
+  @include sm  { padding: $spacing-12 0; }
+}
+
+@mixin section-padding-sm {
+  padding: $spacing-16 0;
+  @include md  { padding: $spacing-12 0; }
+  @include sm  { padding: $spacing-10 0; }
+}
+
+// ===== SECTION TITLE =====
+@mixin section-eyebrow {
+  display: inline-block;
+  font-size: $font-size-xs;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2.5px;
+  color: $color-accent;
+  margin-bottom: $spacing-4;
+}
+
+// ===== TYPOGRAPHY =====
+@mixin text-truncate {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+// ===== REDUCED MOTION =====
+@mixin motion-safe {
+  @media (prefers-reduced-motion: no-preference) { @content; }
+}

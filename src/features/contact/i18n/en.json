@@ -1,0 +1,195 @@
+{
+  "page_hero": {
+    "eyebrow_badge": "ILS CERTIFIED",
+    "eyebrow_since": "SINCE 2021",
+    "title_line1": "Let's Discuss Your",
+    "title_line2": "Safety Requirements",
+    "subtitle": "Partner with Egypt's leading water safety operator. Our team supports resorts, hotels, beach clubs, and aquatic facilities with certified lifeguard operations, training, and emergency planning.",
+    "breadcrumb_home": "Home",
+    "breadcrumb_current": "Contact",
+    "chip_ils": "ILS & EDLF Accredited",
+    "chip_response": "Season-Ready Deployment",
+    "chip_coverage": "Nationwide Coverage"
+  },
+  "methods": {
+    "eyebrow": "Reach Our Team",
+    "title": "Multiple Ways to Connect",
+    "subtitle": "Speak directly with our operations team — available by phone, email, WhatsApp, or in person at our Benha headquarters.",
+    "phone_title": "Phone & WhatsApp",
+    "phone_desc": "Call or message our team for immediate assistance with quotes, deployments, and season planning.",
+    "email_title": "Email",
+    "email_desc": "Send detailed inquiries, RFPs, and partnership proposals to our operations inbox.",
+    "office_title": "Head Office",
+    "office_desc": "Visit or correspond with our headquarters in Benha, Qalyubia.",
+    "whatsapp_title": "WhatsApp",
+    "whatsapp_desc": "Fastest channel for resort operators — get a response within business hours.",
+    "whatsapp_cta": "Start a Conversation"
+  },
+  "form": {
+    "eyebrow": "Request a Consultation",
+    "title": "Tell Us About Your Facility",
+    "subtitle": "Complete the form below and our team will respond with a tailored safety assessment proposal.",
+    "field_name": "Full Name",
+    "field_name_placeholder": "Your full name",
+    "field_company": "Company / Facility Name",
+    "field_company_placeholder": "Resort, hotel, or organization name",
+    "field_email": "Email Address",
+    "field_email_placeholder": "you@company.com",
+    "field_phone": "Phone Number",
+    "field_phone_placeholder": "01xxxxxxxxx",
+    "field_facility": "Facility Type",
+    "field_facility_placeholder": "Select facility type",
+    "field_service": "Service Needed",
+    "field_service_placeholder": "Select service",
+    "field_message": "Message",
+    "field_message_placeholder": "Describe your facility, season dates, and safety requirements...",
+    "facility_options": [
+      { "value": "resort", "label": "Resort" },
+      { "value": "hotel", "label": "Hotel" },
+      { "value": "beach_club", "label": "Beach Club" },
+      { "value": "water_park", "label": "Water Park" },
+      { "value": "sports", "label": "Sports Facility" },
+      { "value": "developer", "label": "Property Developer" },
+      { "value": "other", "label": "Other" }
+    ],
+    "service_options": [
+      { "value": "lifeguard", "label": "Lifeguard Services" },
+      { "value": "first_aid", "label": "First Aid Training" },
+      { "value": "audit", "label": "Safety Audit & Risk Assessment" },
+      { "value": "emergency", "label": "Emergency Planning (EAP)" },
+      { "value": "equipment", "label": "Rescue Equipment Supply" },
+      { "value": "certification", "label": "Certification Programs" },
+      { "value": "other", "label": "Other / Multiple Services" }
+    ],
+    "btn_submit": "Request Consultation",
+    "btn_loading": "Sending...",
+    "error_required": "This field is required",
+    "error_email": "Please enter a valid email address",
+    "error_phone": "Please enter a valid phone number",
+    "success_title": "Consultation Request Received",
+    "success_message": "Thank you for reaching out. Our operations team will review your requirements and respond within 1–2 business days.",
+    "success_cta": "Send Another Request"
+  },
+  "why": {
+    "eyebrow": "Why Sea Life",
+    "title": "Why Operators Choose Sea Life",
+    "subtitle": "Enterprise-grade water safety backed by international accreditation and proven resort operations across Egypt.",
+    "pillars": [
+      {
+        "icon": "certified",
+        "stat": "200+",
+        "stat_label": "Certified Lifeguards",
+        "title": "Certified Teams",
+        "desc": "Every lifeguard is trained and qualified through ILS-accredited programs and the Egyptian Diving and Lifesaving Federation."
+      },
+      {
+        "icon": "standards",
+        "stat": "ILS",
+        "stat_label": "International Standard",
+        "title": "International Standards",
+        "desc": "Operations follow ILS protocols, Egyptian Federation requirements, and documented Standard Operating Procedures."
+      },
+      {
+        "icon": "experience",
+        "stat": "19+",
+        "stat_label": "Active Engagements",
+        "title": "Proven Experience",
+        "desc": "Trusted by Caesar Sodic, Jaz Almaza, Sea View, Royal Beach, and 15+ resorts from North Coast to Hurghada."
+      },
+      {
+        "icon": "emergency",
+        "stat": "EAP",
+        "stat_label": "Emergency Ready",
+        "title": "Emergency Preparedness",
+        "desc": "Full risk assessments, emergency action plans, response protocols, and monthly operational reporting."
+      }
+    ]
+  },
+  "shortcuts": {
+    "eyebrow": "Quick Inquiries",
+    "title": "Service Inquiry Shortcuts",
+    "subtitle": "Select a service area to start a focused conversation with our specialists.",
+    "items": [
+      {
+        "id": "lifeguard",
+        "title": "Lifeguard Services",
+        "desc": "Seasonal and year-round lifeguard deployment for beaches, pools, and water parks with full team management.",
+        "cta": "Inquire About Lifeguards"
+      },
+      {
+        "id": "first_aid",
+        "title": "First Aid Training",
+        "desc": "ILS-certified first aid programs for hotel staff, sports departments, and tourism workers — local and international certificates.",
+        "cta": "Inquire About Training"
+      },
+      {
+        "id": "audit",
+        "title": "Safety Audits",
+        "desc": "Comprehensive water body risk assessments, site evaluations, and compliance reviews against international standards.",
+        "cta": "Request a Safety Audit"
+      },
+      {
+        "id": "emergency",
+        "title": "Emergency Planning",
+        "desc": "Emergency action plans (EAP), response protocols, SOPs, and operational documentation for your facility.",
+        "cta": "Plan Emergency Response"
+      }
+    ]
+  },
+  "location": {
+    "eyebrow": "Our Location",
+    "title": "Head Office & Coverage",
+    "subtitle": "Based in Benha with active operations across Egypt's premier coastal and tourism destinations.",
+    "address_label": "Head Office",
+    "address": "19 College of Commerce Street, Al-Ahram, Benha, Qalyubia, Egypt",
+    "hours_label": "Business Hours",
+    "hours": "Sunday – Thursday, 9:00 AM – 5:00 PM",
+    "coverage_label": "Active Coverage Areas",
+    "coverage_areas": [
+      "North Coast",
+      "Marsa Alam",
+      "Ain Sokhna",
+      "Hurghada",
+      "Fifth Settlement",
+      "Qalyubia & Greater Cairo"
+    ],
+    "map_cta": "Open in Google Maps"
+  },
+  "faq": {
+    "eyebrow": "Common Questions",
+    "title": "Frequently Asked Questions",
+    "subtitle": "Answers to the questions resort operators and facility managers ask most often.",
+    "items": [
+      {
+        "q": "How quickly can Sea Life deploy teams?",
+        "a": "For seasonal contracts, we recommend contacting us 4–6 weeks before your opening date. For urgent requirements, we can mobilize certified teams within days depending on location and scope. Our operations team will provide a deployment timeline during your initial consultation."
+      },
+      {
+        "q": "What certifications do your lifeguards hold?",
+        "a": "All Sea Life lifeguards are trained and certified through the Egyptian Diving and Lifesaving Federation, with programs accredited by the International Life Saving Federation (ILS). Many hold additional certifications including BLS, LLS, and first aid credentials from recognized medical bodies."
+      },
+      {
+        "q": "Do you provide nationwide coverage?",
+        "a": "Yes. Sea Life operates across Egypt including the North Coast, Marsa Alam, Ain Sokhna, Hurghada, Fifth Settlement, and the Greater Cairo/Qalyubia region. We currently serve 19+ active engagements and can scale teams for new locations."
+      },
+      {
+        "q": "Do you offer training programs for hotel staff?",
+        "a": "Yes. We deliver first aid and water safety training programs for hotel employees, sports department staff, and tourism workers. Certificates are issued locally or internationally through multiple accredited organizations, including SEA LIFE Foundation (SLF) attendance certificates."
+      },
+      {
+        "q": "What documentation do you provide for operations?",
+        "a": "Sea Life delivers full operational documentation including risk assessment reports, emergency action plans (EAP), response timing protocols, Standard Operating Procedures, monthly reports, inventory reports, and maintenance reports."
+      }
+    ]
+  },
+  "final_cta": {
+    "title_line1": "Ready to Secure",
+    "title_line2": "Your Facility?",
+    "subtitle": "Join 19+ resorts and hotels that trust Sea Life for certified water safety operations. Speak with our team today.",
+    "cta_primary": "Request a Safety Assessment",
+    "cta_whatsapp": "WhatsApp Us Now",
+    "trust_ils": "ILS Certified",
+    "trust_projects": "19+ Projects",
+    "trust_partners": "15+ Partners"
+  }
+}

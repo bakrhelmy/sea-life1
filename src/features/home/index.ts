@@ -1,0 +1,9 @@
+export { default as HeroSection }           from './components/hero';
+export { default as TrustStripSection }     from './components/trust-strip';
+export { default as StatsSection }          from './components/stats';
+export { default as VenueServicesSection }  from './components/venue-services';
+export { default as SafetyProcessSection }  from './components/safety-process';
+export { default as ProjectsShowcase }      from './components/projects-showcase';
+export { default as PartnersSection }       from './components/partners';
+export { default as WhyUsSection }          from './components/why-us';
+export { default as CtaSection }            from './components/cta';

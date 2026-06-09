@@ -1,0 +1,339 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+// ─────────────────────────────────────────
+// STATS — V2 Authority Metrics
+// Background: $surface-dark (#1A1F2E)
+// 6 metrics in a 3×2 grid
+// ─────────────────────────────────────────
+
+.stats {
+  position: relative;
+  background: $surface-dark;
+  padding: $spacing-24 0;
+  overflow: hidden;
+
+  @include lg { padding: $spacing-20 0; }
+  @include md { padding: $spacing-16 0; }
+  @include sm { padding: $spacing-12 0; }
+
+  // entrance
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.stats_visible {
+  opacity: 1;
+  transform: none;
+}
+
+// ── Texture & depth ───────────────────────
+// Subtle SVG noise for non-flat surface feel
+.stats__noise {
+  position: absolute;
+  inset: 0;
+  opacity: 0.018;
+  background-image:
+    url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+  background-size: 200px 200px;
+  pointer-events: none;
+}
+
+// Large background shape — bottom-right
+.stats__shape {
+  position: absolute;
+  bottom: -120px;
+  inset-inline-end: -100px;
+  width: 500px;
+  height: 500px;
+  border-radius: $border-radius-full;
+  background: radial-gradient(circle, rgba(139, 0, 0, 0.07) 0%, transparent 65%);
+  pointer-events: none;
+
+  @include md { width: 300px; height: 300px; }
+}
+
+// ── Container ─────────────────────────────
+.stats__container {
+  @include container;
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-16;
+
+  @include md { gap: $spacing-12; }
+  @include sm { gap: $spacing-10; }
+}
+
+// ── Header ────────────────────────────────
+.stats__header {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-3;
+  max-width: 640px;
+}
+
+.stats__eyebrow {
+  @include section-eyebrow;
+  color: $color-accent;
+}
+
+.stats__headline {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-1;
+}
+
+.stats__headline_l1 {
+  font-size: $font-size-5xl;
+  font-weight: 800;
+  color: $color-white;
+  line-height: 1.05;
+  letter-spacing: -1.5px;
+  display: block;
+
+  @include lg { font-size: $font-size-4xl; letter-spacing: -1px; }
+  @include md { font-size: $font-size-3xl; }
+  @include sm { font-size: $font-size-2xl; letter-spacing: -0.5px; }
+}
+
+.stats__headline_l2 {
+  font-size: $font-size-2xl;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.42);
+  line-height: 1.3;
+  letter-spacing: -0.3px;
+  display: block;
+
+  @include md { font-size: $font-size-xl; }
+  @include sm { font-size: $font-size-lg; }
+}
+
+// ── Metrics grid ──────────────────────────
+.stats__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0;
+
+  @include lg { grid-template-columns: repeat(3, 1fr); }
+  @include md { grid-template-columns: repeat(2, 1fr); }
+  @include sm { grid-template-columns: repeat(2, 1fr); }
+}
+
+// ── Single metric ─────────────────────────
+.metric {
+  position: relative;
+  padding: $spacing-10 $spacing-8;
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-2;
+  cursor: default;
+  overflow: hidden;
+
+  // Right border divider (not on last in row)
+  border-inline-end: 1px solid rgba(255, 255, 255, 0.07);
+  // Bottom border (first row)
+  &:nth-child(-n+3) {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+  }
+
+  // Remove right border from every 3rd (last col)
+  &:nth-child(3n) {
+    border-inline-end: none;
+  }
+
+  @include md {
+    padding: $spacing-8 $spacing-6;
+
+    // 2 col — remove right on even, bottom on first 2
+    &:nth-child(3n) {
+      border-inline-end: 1px solid rgba(255, 255, 255, 0.07);
+    }
+    &:nth-child(2n) {
+      border-inline-end: none;
+    }
+    &:nth-child(-n+3) {
+      border-bottom: none;
+    }
+    &:nth-child(-n+4) {
+      border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+    }
+    &:nth-child(4) {
+      border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+    }
+    &:nth-child(5),
+    &:nth-child(6) {
+      border-bottom: none;
+    }
+  }
+
+  @include sm {
+    padding: $spacing-6 $spacing-4;
+  }
+
+  // Entrance stagger
+  @include motion-safe {
+    .stats_visible & {
+      animation: metricIn 0.55s cubic-bezier(0.16, 1, 0.3, 1) both;
+      animation-delay: calc(var(--metric-index, 0) * 90ms + 200ms);
+    }
+  }
+
+  // Hover: subtle background lift + accent line top
+  &::before {
+    content: '';
+    position: absolute;
+    inset-inline-start: 0;
+    top: 0;
+    width: 0;
+    height: 2px;
+    background: $color-accent;
+    transition: width 0.4s ease;
+  }
+
+  &:hover {
+    background: rgba(255, 255, 255, 0.025);
+
+    &::before { width: 100%; }
+
+    .metric__num { color: $color-accent; }
+
+    .metric__idx {
+      opacity: 0.08;
+    }
+  }
+}
+
+// ── Number row ────────────────────────────
+.metric__numrow {
+  display: flex;
+  align-items: baseline;
+  gap: 2px;
+  line-height: 1;
+}
+
+.metric__num {
+  font-size: clamp(3rem, 5vw, 4.5rem);
+  font-weight: 900;
+  color: $color-white;
+  line-height: 1;
+  letter-spacing: -2px;
+  font-variant-numeric: tabular-nums;
+  transition: color 0.3s ease;
+
+  @include sm {
+    font-size: clamp(2.2rem, 8vw, 3rem);
+    letter-spacing: -1px;
+  }
+}
+
+.metric__suffix {
+  font-size: clamp(1.5rem, 2.5vw, 2.2rem);
+  font-weight: 800;
+  color: $color-accent;
+  line-height: 1;
+  letter-spacing: -0.5px;
+  padding-bottom: 4px;
+
+  @include sm { font-size: 1.3rem; }
+}
+
+// ── Label ─────────────────────────────────
+.metric__label {
+  font-size: $font-size-base;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.85);
+  letter-spacing: 0.2px;
+  line-height: 1.2;
+
+  @include sm { font-size: $font-size-sm; }
+}
+
+// ── Description ───────────────────────────
+.metric__desc {
+  font-size: $font-size-xs;
+  color: rgba(255, 255, 255, 0.38);
+  line-height: 1.6;
+  max-width: 220px;
+  margin: 0;
+
+  @include sm { font-size: 11px; max-width: 100%; }
+}
+
+// ── Index ghost number ─────────────────────
+.metric__idx {
+  position: absolute;
+  bottom: $spacing-3;
+  inset-inline-end: $spacing-4;
+  font-size: 4rem;
+  font-weight: 900;
+  color: $color-white;
+  opacity: 0.03;
+  line-height: 1;
+  user-select: none;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+  font-variant-numeric: tabular-nums;
+
+  @include sm { display: none; }
+}
+
+// ── Positioning quote ─────────────────────
+.stats__quote {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: $spacing-4;
+  padding: $spacing-8 $spacing-10;
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
+
+  @include motion-safe {
+    .stats_visible & {
+      animation: metricIn 0.6s ease both 800ms;
+    }
+  }
+
+  @include sm {
+    gap: $spacing-3;
+    padding: $spacing-6 $spacing-4;
+  }
+}
+
+.stats__quote_mark {
+  font-size: 3rem;
+  color: rgba(201, 162, 39, 0.25);
+  line-height: 1;
+  font-family: Georgia, serif;
+  flex-shrink: 0;
+  margin-top: -$spacing-2;
+
+  @include sm { font-size: 2rem; }
+}
+
+.stats__quote_text {
+  font-size: $font-size-lg;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.55);
+  text-align: center;
+  line-height: 1.6;
+  max-width: 560px;
+  margin: 0;
+  font-style: italic;
+
+  @include md { font-size: $font-size-base; }
+  @include sm { font-size: $font-size-sm; }
+}
+
+// ── Keyframes ─────────────────────────────
+@keyframes metricIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
