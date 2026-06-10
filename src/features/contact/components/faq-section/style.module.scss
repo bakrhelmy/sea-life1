@@ -2,137 +2,88 @@
 @use 'mixins' as *;
 
 .faq {
-  @include section-padding-sm;
-  background: $surface-secondary;
-  border-top: 1px solid $color-gray-200;
-  opacity: 0;
-  transform: translateY(20px);
+  background: $surface-primary;
+  padding: $spacing-20 0;
+  opacity: 0; transform: translateY(16px);
   transition: opacity 0.7s ease, transform 0.7s ease;
+
+  @include md { padding: $spacing-16 0; }
+  @include sm { padding: $spacing-12 0; }
 }
 
-.faq_visible {
-  opacity: 1;
-  transform: none;
-}
+.faq_visible { opacity: 1; transform: none; }
 
 .faq__container {
   @include container;
-  max-width: 800px;
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: $spacing-16;
+  align-items: start;
+
+  @include lg { grid-template-columns: 260px 1fr; gap: $spacing-10; }
+  @include md { grid-template-columns: 1fr; gap: $spacing-8; }
 }
 
-.faq__header {
-  text-align: center;
-  margin-bottom: $spacing-10;
+.faq__header { position: sticky; top: calc(#{$navbar-height} + #{$spacing-6}); @include md { position: static; } }
 
-  @include md { margin-bottom: $spacing-8; }
-}
-
-.faq__eyebrow {
-  @include section-eyebrow;
-  color: $color-primary;
-}
+.faq__eyebrow { @include section-eyebrow; color: $color-primary; }
 
 .faq__title {
-  font-size: $font-size-3xl;
-  font-weight: 800;
-  color: $color-text;
-  margin-bottom: $spacing-4;
-  letter-spacing: -0.5px;
+  font-size: $font-size-4xl; font-weight: 800; color: $color-text;
+  letter-spacing: -0.5px; line-height: 1.1; margin-bottom: $spacing-4;
 
-  @include md { font-size: $font-size-2xl; }
+  @include lg { font-size: $font-size-3xl; }
+  @include sm { font-size: $font-size-2xl; }
 }
 
-.faq__subtitle {
-  font-size: $font-size-base;
-  color: $color-text-light;
-  line-height: 1.8;
-}
+.faq__subtitle { font-size: $font-size-sm; color: $color-text-light; line-height: 1.7; margin: 0; }
 
-.faq__list {
-  display: flex;
-  flex-direction: column;
-  gap: $spacing-3;
-}
+.faq__list { display: flex; flex-direction: column; gap: 0; }
 
 .faq__item {
-  background: $color-white;
-  border: 1px solid $color-gray-200;
-  border-radius: $border-radius-lg;
-  overflow: hidden;
-  transition: border-color $transition-fast, box-shadow $transition-fast;
-  opacity: 0;
-  transform: translateY(12px);
+  border-bottom: 1px solid $color-gray-200;
 
-  .faq_visible & {
-    animation: faqIn 0.5s ease forwards;
-    animation-delay: var(--delay, 0ms);
+  @include motion-safe {
+    .faq_visible & {
+      animation: fadeIn 0.5s ease both;
+      animation-delay: var(--delay, 0ms);
+    }
   }
+}
 
-  &_open {
-    border-color: rgba(139, 0, 0, 0.2);
-    box-shadow: $shadow-sm;
+.faq__item_open {
+  .faq__question { color: $color-primary; }
+  .faq__icon {
+    transform: rotate(45deg);
+    background: $color-primary; color: $color-white;
   }
 }
 
 .faq__question {
-  width: 100%;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: $spacing-4;
-  padding: $spacing-5 $spacing-6;
-  text-align: start;
-  font-size: $font-size-base;
-  font-weight: 700;
-  color: $color-text;
-  background: none;
-  border: none;
-  cursor: pointer;
+  display: flex; align-items: center; justify-content: space-between;
+  gap: $spacing-4; width: 100%; padding: $spacing-5 0;
+  font-size: $font-size-base; font-weight: 700; color: $color-text;
+  background: none; border: none; cursor: pointer; text-align: start;
   transition: color $transition-fast;
 
   &:hover { color: $color-primary; }
-
-  @include sm { padding: $spacing-4; font-size: $font-size-sm; }
 }
 
 .faq__icon {
-  width: 28px;
-  height: 28px;
-  border-radius: $border-radius-full;
-  background: $color-accent-soft;
-  color: $color-primary;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  width: 28px; height: 28px; border-radius: $border-radius-full;
+  background: $surface-secondary;
+  color: $color-text-muted;
+  display: flex; align-items: center; justify-content: center;
   flex-shrink: 0;
-  transition: transform $transition-base, background $transition-base;
+  transition: transform $transition-base, background $transition-base, color $transition-base;
 
   svg { width: 14px; height: 14px; }
-
-  .faq__item_open & {
-    transform: rotate(45deg);
-    background: $color-primary;
-    color: $color-white;
-  }
 }
 
-.faq__answer_wrap {
-  padding: 0 $spacing-6 $spacing-5;
+.faq__answer_wrap { overflow: hidden; }
+.faq__answer { padding: 0 $spacing-10 $spacing-5 0; font-size: $font-size-sm; color: $color-text-light; line-height: 1.75; margin: 0; }
 
-  @include sm { padding: 0 $spacing-4 $spacing-4; }
-
-  &[hidden] { display: none; }
-}
-
-.faq__answer {
-  font-size: $font-size-sm;
-  color: $color-text-light;
-  line-height: 1.8;
-  padding-top: $spacing-1;
-  border-top: 1px solid $color-gray-200;
-  padding-block-start: $spacing-4;
-}
-
-@keyframes faqIn {
-  to { opacity: 1; transform: translateY(0); }
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateX(-8px); }
+  to   { opacity: 1; transform: translateX(0); }
 }

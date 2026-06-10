@@ -1,0 +1,93 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+.faq {
+  background: $surface-primary;
+  padding: $spacing-20 0;
+  opacity: 0; transform: translateY(16px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+
+  @include md { padding: $spacing-16 0; }
+  @include sm { padding: $spacing-12 0; }
+}
+
+.faq_visible { opacity: 1; transform: none; }
+
+.faq__container {
+  @include container;
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: $spacing-16;
+  align-items: start;
+
+  @include lg { grid-template-columns: 260px 1fr; gap: $spacing-10; }
+  @include md { grid-template-columns: 1fr; gap: $spacing-8; }
+}
+
+.faq__header { position: sticky; top: calc(#{$navbar-height} + #{$spacing-6}); @include md { position: static; } }
+.faq__eyebrow { @include section-eyebrow; color: $color-primary; }
+
+.faq__title {
+  font-size: $font-size-4xl; font-weight: 800; color: $color-text;
+  letter-spacing: -0.5px; line-height: 1.1; margin-bottom: $spacing-4;
+
+  @include lg { font-size: $font-size-3xl; }
+  @include sm { font-size: $font-size-2xl; }
+}
+
+.faq__subtitle { font-size: $font-size-sm; color: $color-text-light; line-height: 1.7; margin: 0; }
+
+.faq__list { display: flex; flex-direction: column; gap: 0; }
+
+.faq__item {
+  border-bottom: 1px solid $color-gray-200;
+
+  @include motion-safe {
+    .faq_visible & {
+      animation: fadeIn 0.5s ease both;
+      animation-delay: var(--delay, 0ms);
+    }
+  }
+}
+
+.faq__item_open {
+  .faq__question { color: $color-primary; }
+  .faq__icon {
+    transform: rotate(45deg);
+    background: $color-primary; color: $color-white;
+  }
+}
+
+.faq__question {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: $spacing-4; width: 100%; padding: $spacing-5 0;
+  font-size: $font-size-base; font-weight: 700; color: $color-text;
+  background: none; border: none; cursor: pointer; text-align: start;
+  transition: color $transition-fast;
+
+  &:hover { color: $color-primary; }
+}
+
+.faq__icon {
+  width: 28px; height: 28px; border-radius: $border-radius-full;
+  background: $surface-secondary;
+  color: $color-text-muted;
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+  transition: transform $transition-base, background $transition-base, color $transition-base;
+
+  svg { width: 14px; height: 14px; }
+}
+
+.faq__answer_wrap { overflow: hidden; }
+
+.faq__answer {
+  padding: 0 $spacing-10 $spacing-5 0;
+  font-size: $font-size-sm; color: $color-text-light;
+  line-height: 1.75; margin: 0;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateX(-8px); }
+  to   { opacity: 1; transform: translateX(0); }
+}

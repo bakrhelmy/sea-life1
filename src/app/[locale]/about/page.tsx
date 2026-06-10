@@ -1,18 +1,14 @@
 import {
   AboutPageHero,
   CompanyOverviewSection,
-  VisionMissionSection,
   CoreValuesSection,
-  WhySeaLifeSection,
   CertificationsSection,
   MilestonesSection,
   AboutStatsSection,
   AboutCta,
 } from '@/features/about';
 
-type Props = {
-  params: Promise<{ locale: string }>;
-};
+type Props = { params: Promise<{ locale: string }> };
 
 export default async function AboutPage({ params }: Props) {
   const { locale } = await params;
@@ -21,9 +17,7 @@ export default async function AboutPage({ params }: Props) {
     <>
       <AboutPageHero         locale={locale} />
       <CompanyOverviewSection />
-      <VisionMissionSection />
       <CoreValuesSection />
-      <WhySeaLifeSection />
       <CertificationsSection />
       <MilestonesSection />
       <AboutStatsSection />

@@ -1,0 +1,349 @@
+{
+  "page_hero": {
+    "eyebrow_badge": "ILS CERTIFIED",
+    "eyebrow_since": "SINCE 2021",
+    "title_line1": "Water Safety Services",
+    "title_line2": "Built for Your Facility",
+    "subtitle": "From lifeguard deployment to training and equipment — Sea Life delivers end-to-end water safety operations aligned with ILS and Egyptian Federation standards.",
+    "breadcrumb_home": "Home",
+    "breadcrumb_current": "Services",
+    "chip_ils": "ILS & EDLF Accredited",
+    "chip_coverage": "19+ Active Projects",
+    "chip_consultative": "Consultative Approach",
+    "cta_primary": "Request a Consultation"
+  },
+  "facility_selector": {
+    "eyebrow": "Solution Finder",
+    "title_line1": "Which Services Fit",
+    "title_line2": "Your Facility?",
+    "subtitle": "Select your facility type — we'll show the solutions most relevant to your operational needs.",
+    "contact_label": "Get a Custom Plan",
+    "venues": [
+      {
+        "id": "resort",
+        "label": "Resorts",
+        "icon": "resort",
+        "headline": "Full-Spectrum Resort Safety",
+        "desc": "From beach to pool to water games — complete coverage for every water body in your resort with internationally certified teams.",
+        "services": [
+          { "title": "Certified Lifeguard Staffing", "desc": "ILS-qualified teams for every water body in the resort" },
+          { "title": "Emergency Action Plan (EAP)", "desc": "Custom emergency protocol for your resort structure and guest capacity" },
+          { "title": "Hotel Staff First Aid Training", "desc": "Internationally accredited first aid courses for all resort staff" },
+          { "title": "Safety Audits & Compliance", "desc": "Risk assessment reports and periodic operational recommendations" },
+          { "title": "Rescue Equipment Supply", "desc": "Rescue boards, AEDs, first aid stations — ILS compliant" }
+        ],
+        "highlight": "Most Popular",
+        "stat": "12 Resorts"
+      },
+      {
+        "id": "hotel",
+        "label": "Hotels",
+        "icon": "hotel",
+        "headline": "Hotel Pool Safety Excellence",
+        "desc": "Certified lifeguards, continuous monitoring, and complete equipment for hotel swimming pools.",
+        "services": [
+          { "title": "Pool Safety Management", "desc": "Continuous monitoring and rapid response protocol for hotel pools" },
+          { "title": "ILS Certified Lifeguards", "desc": "Trained personnel using the latest rescue techniques" },
+          { "title": "Staff CPR & First Aid Training", "desc": "AED and first aid training for the complete hotel team" },
+          { "title": "Safety Signage & Information Boards", "desc": "Multi-language warning and guidance signage" }
+        ],
+        "highlight": "",
+        "stat": "4 Hotels"
+      },
+      {
+        "id": "beach",
+        "label": "Beaches",
+        "icon": "beach",
+        "headline": "Open Beach Security Operations",
+        "desc": "Lifeguard towers, field teams, and seasonal emergency plans for open coastal environments.",
+        "services": [
+          { "title": "Lifeguard Towers & Chairs", "desc": "Supply and installation per international specifications" },
+          { "title": "Mobile Field Teams", "desc": "Coastal patrols with water bikes and rescue equipment" },
+          { "title": "International Warning Flags", "desc": "Certified maritime signaling system" },
+          { "title": "Seasonal Emergency Plan", "desc": "Full peak-season planning with rapid response protocols" },
+          { "title": "Safe Zone Installation", "desc": "Designated swimming areas for guest security" }
+        ],
+        "highlight": "",
+        "stat": "7 Beaches"
+      },
+      {
+        "id": "pool",
+        "label": "Swimming Pools",
+        "icon": "pool",
+        "headline": "Swimming Pool Safety Management",
+        "desc": "Integrated pool safety from daily monitoring to emergency response and staff certification.",
+        "services": [
+          { "title": "Internationally Certified Lifeguards", "desc": "ILS-accredited rescue personnel dedicated to pools" },
+          { "title": "Water Safety Training Programs", "desc": "Programs for swimmers of all age groups" },
+          { "title": "Complete Rescue Equipment", "desc": "Rescue cans, life rings, first aid stations, and AEDs" },
+          { "title": "Pool Rules & Regulation Boards", "desc": "Multi-language pool rules signage" }
+        ],
+        "highlight": "",
+        "stat": "8 Pools"
+      },
+      {
+        "id": "waterpark",
+        "label": "Water Parks",
+        "icon": "waterpark",
+        "headline": "High-Risk Water Park Coverage",
+        "desc": "Specialized protocols for high-risk environments with rapid response teams and precise emergency plans.",
+        "services": [
+          { "title": "High-Risk Zone Coverage", "desc": "Specialist lifeguards at slides and wave pools" },
+          { "title": "Rapid Response Teams", "desc": "Sub-90-second intervention protocol at any point" },
+          { "title": "Risk Monitoring & Assessment", "desc": "Detailed risk report per ride with SOPs" },
+          { "title": "Water Park Emergency Plan", "desc": "Custom EAP with evacuation routes and assembly points" }
+        ],
+        "highlight": "",
+        "stat": "3 Water Parks"
+      },
+      {
+        "id": "club",
+        "label": "Sports Clubs",
+        "icon": "club",
+        "headline": "Sports Club Safety Programs",
+        "desc": "Flexible solutions including staff training, certification programs, and pool safety management.",
+        "services": [
+          { "title": "Rescue Certificate Issuance", "desc": "ILS and Egyptian Federation-accredited certificates" },
+          { "title": "Club Staff Training", "desc": "CPR and first aid programs for coaches and employees" },
+          { "title": "Annual Safety Audit", "desc": "Periodic evaluation with improvement recommendations" },
+          { "title": "Core Rescue Equipment Supply", "desc": "Minimum equipment per sports federation standards" }
+        ],
+        "highlight": "",
+        "stat": "2 Clubs"
+      }
+    ]
+  },
+  "core_services": {
+    "eyebrow": "Core Services",
+    "title_line1": "Complete Water Safety",
+    "title_line2": "Solutions Portfolio",
+    "subtitle": "Every service is delivered to ILS and Egyptian Diving and Lifesaving Federation standards — with documented procedures and measurable outcomes.",
+    "items": [
+      {
+        "id": "security",
+        "icon": "shield",
+        "title": "Securing & Managing Water Bodies",
+        "desc": "Providing qualified lifeguards trained in the latest rescue techniques according to international standards — for beaches, swimming pools, water games, and lakes.",
+        "benefits": [
+          "ILS-certified lifeguard teams deployed to your facility",
+          "Continuous on-site monitoring and incident response",
+          "Uniform standards and documented operating procedures",
+          "Seasonal and year-round staffing options"
+        ],
+        "detail": "Our lifeguards are trained through ILS-accredited programs and operate under Standard Operating Procedures approved for each venue."
+      },
+      {
+        "id": "planning",
+        "icon": "plan",
+        "title": "Comprehensive Water Security Planning",
+        "desc": "Developing security plans for beaches, swimming pools, lakes, and water games — including full risk assessment reports and Emergency Action Plans.",
+        "benefits": [
+          "Full risk assessment report for every water hazard",
+          "Custom Emergency Action Plan (EAP) per facility",
+          "Response timings defined for each operational zone",
+          "Standard Operating Procedures and monthly reports"
+        ],
+        "detail": "Every plan covers lifeguard positioning, emergency protocols, evacuation routes, and coordination with medical authorities."
+      },
+      {
+        "id": "training",
+        "icon": "certificate",
+        "title": "Lifeguard Training & Qualification",
+        "desc": "Training lifeguards and sports activity personnel on the latest rescue methods through ILS-certified trainers — aligned with Egyptian Federation standards.",
+        "benefits": [
+          "Rescue certificate issuance and renewal",
+          "Sports department training programs without lifeguard certification",
+          "Trainer-of-trainers programs for facility staff",
+          "Theoretical and practical assessment"
+        ],
+        "detail": "Certificates are accredited by the Egyptian Diving and Lifesaving Federation through institution trainers accredited by ILS."
+      },
+      {
+        "id": "equipment",
+        "icon": "tools",
+        "title": "Safe Zones & Rescue Equipment",
+        "desc": "Supplying, executing, and installing safe swimming areas alongside contemporary rescue tools — from rescue tubes and boards to AEDs and lifeguard stations.",
+        "benefits": [
+          "Safe zone design and installation for beaches and pools",
+          "Rescue tubes, boards, life rings, and rescue cans",
+          "Lifeguard stations, towers, and warning flags",
+          "Inventory and maintenance reporting"
+        ],
+        "detail": "Equipment supply includes uniforms, communication tools, first aid devices, and infrastructure per international specifications."
+      },
+      {
+        "id": "firstaid",
+        "icon": "firstaid",
+        "title": "First Aid Training & Certification",
+        "desc": "Enhancing tourism workers' first aid skills through ILS-certified instructors — with locally and internationally accredited certificates.",
+        "benefits": [
+          "First aid certificates from multiple accredited organizations",
+          "BLS, LLS, and LTLS medical certifications for staff",
+          "First aid tools and equipment supply",
+          "SEA LIFE Foundation (SLF) attendance certificates"
+        ],
+        "detail": "Programs are delivered by instructors accredited through the Egyptian Ambulance Authority and international resuscitation councils."
+      },
+      {
+        "id": "recreation",
+        "icon": "recreation",
+        "title": "Recreation & Operational Support",
+        "desc": "Providing recreation services for beaches and swimming pools — pool attendants, beach boys, and operational support aligned with safety standards.",
+        "benefits": [
+          "Pool attendant and beach boy services",
+          "Guest safety guidance and zone management",
+          "Integration with lifeguard operations",
+          "Multi-language guest communication"
+        ],
+        "detail": "Recreation staff work under the same safety protocols and reporting structure as our certified lifeguard teams."
+      }
+    ]
+  },
+  "safety_system": {
+    "eyebrow": "Operational Framework",
+    "title_line1": "Why Our Safety",
+    "title_line2": "System Works",
+    "subtitle": "Every engagement follows a structured operational workflow — from initial assessment to live emergency response — designed to international standards.",
+    "steps": [
+      {
+        "num": "01",
+        "title": "Risk Assessment",
+        "desc": "Comprehensive evaluation of all water hazards, guest capacity, and high-risk zones using the international RFC risk matrix.",
+        "detail": "Full risk assessment report delivered before any deployment begins."
+      },
+      {
+        "num": "02",
+        "title": "Safety Planning",
+        "desc": "Custom safety plan covering lifeguard positioning, emergency protocols, evacuation routes, and Standard Operating Procedures.",
+        "detail": "Every plan is approved by the operations director and complies with ILS standards."
+      },
+      {
+        "num": "03",
+        "title": "Team Deployment",
+        "desc": "Certified lifeguard team equipped with full rescue and first aid equipment — field operations within 72 hours of contract signing.",
+        "detail": "Teams include ILS-qualified personnel with documented certifications and uniform standards."
+      },
+      {
+        "num": "04",
+        "title": "Monitoring",
+        "desc": "Daily performance monitoring, incident logs, monthly reports, inventory tracking, and maintenance documentation.",
+        "detail": "Operational transparency through monthly, inventory, and maintenance reports to facility management."
+      },
+      {
+        "num": "05",
+        "title": "Emergency Response",
+        "desc": "Immediate incident response protocol with full coordination with medical and security authorities — target response under 90 seconds.",
+        "detail": "Rescue protocol and statistics documented for every intervention and reviewed periodically."
+      }
+    ],
+    "standards_label": "Certified to",
+    "standards": ["ILS International", "EDLF Egypt", "Emergency Action Plan"]
+  },
+  "certifications": {
+    "eyebrow": "Accreditation & Standards",
+    "title": "Recognized by Leading Safety Organizations",
+    "subtitle": "Every certification represents a rigorous international standard — a guarantee of the quality your facility deserves.",
+    "items": [
+      {
+        "abbr": "ILS",
+        "name": "International Life Saving Federation",
+        "desc": "Global standard for lifeguard training, rescue protocols, and water safety operations",
+        "color": "#1A5276"
+      },
+      {
+        "abbr": "EDLF",
+        "name": "Egyptian Diving & Lifesaving Federation",
+        "desc": "National accrediting body for rescue certificates and lifeguard qualifications in Egypt",
+        "color": "#8B0000"
+      },
+      {
+        "abbr": "SLF",
+        "name": "SEA LIFE Foundation",
+        "desc": "Water Safety and First Aid course attendance certificates issued by Sea Life",
+        "color": "#C9A227"
+      }
+    ],
+    "issued_title": "Certificates We Issue",
+    "issued_items": [
+      "Lifeguard / Rescue certificates — Egyptian Federation via ILS-accredited trainers",
+      "First aid certificates — local and international organizations",
+      "Water Safety & First Aid attendance — SEA LIFE Foundation (SLF)"
+    ],
+    "medical_label": "Staff Medical Certifications",
+    "medical_items": ["BLS — Basic Life Support", "LLS — Lifeguard Life Support", "LTLS — Advanced Life Support"]
+  },
+  "outcomes": {
+    "eyebrow": "Service Outcomes",
+    "headline_line1": "Measurable Value",
+    "headline_line2": "For Your Operations",
+    "positioning": "We don't just deploy lifeguards — we deliver documented safety systems that resort operators can trust season after season.",
+    "metrics": [
+      {
+        "value": "90",
+        "suffix": "s",
+        "label": "Faster Response",
+        "desc": "Target emergency response time at any point in the facility"
+      },
+      {
+        "value": "100",
+        "suffix": "%",
+        "label": "Safer Operations",
+        "desc": "Documented SOPs, EAPs, and risk assessments for every engagement"
+      },
+      {
+        "value": "ILS",
+        "suffix": "",
+        "label": "Better Compliance",
+        "desc": "Operations aligned with ILS and Egyptian Federation standards"
+      },
+      {
+        "value": "200",
+        "suffix": "+",
+        "label": "Trained Personnel",
+        "desc": "Certified lifeguards and first aid instructors deployed nationwide"
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "Service FAQ",
+    "title": "Common Questions About Our Services",
+    "subtitle": "Answers to the questions facility managers ask before choosing a water safety partner.",
+    "items": [
+      {
+        "q": "What types of facilities does Sea Life serve?",
+        "a": "We serve tourist resorts, hotels, beaches, swimming pools, water parks, sports clubs, universities, and youth centers across Egypt — from the North Coast to Hurghada, Sokhna, and Qalyubia."
+      },
+      {
+        "q": "How quickly can you deploy a lifeguard team?",
+        "a": "Field operations typically begin within 72 hours of contract signing. For seasonal contracts, we recommend engaging 4–6 weeks before peak season to allow full risk assessment and safety planning."
+      },
+      {
+        "q": "Are your lifeguards internationally certified?",
+        "a": "Yes. All Sea Life lifeguards are trained through programs accredited by the International Life Saving Federation (ILS) and the Egyptian Diving and Lifesaving Federation. Certificates are issued and renewed through our ILS-accredited trainers."
+      },
+      {
+        "q": "Do you provide equipment as well as personnel?",
+        "a": "Yes. We supply rescue tools (rescue tubes, boards, life rings), first aid equipment (AEDs, first aid bags), lifeguard stations, warning flags, safe zone installation, and uniforms — all compliant with international specifications."
+      },
+      {
+        "q": "Can you train our hotel staff in first aid?",
+        "a": "Absolutely. We offer first aid training programs for hotel and tourism sector employees, with locally and internationally accredited certificates. Programs are delivered by ILS-certified instructors."
+      },
+      {
+        "q": "What documentation do you provide during operations?",
+        "a": "We deliver full risk assessment reports, Emergency Action Plans, Standard Operating Procedures, monthly operational reports, inventory reports, and maintenance reports — ensuring complete operational transparency."
+      }
+    ]
+  },
+  "cta": {
+    "eyebrow_badge": "START YOUR SAFETY PLAN",
+    "title_line1": "Ready to Secure",
+    "title_line2": "Your Facility?",
+    "subtitle": "Speak with our operations team — we'll assess your facility and recommend the right service package for your needs.",
+    "cta_primary": "Request a Consultation",
+    "cta_secondary": "Talk to Our Team",
+    "trust_ils": "ILS Certified Since 2021",
+    "trust_projects": "19+ Active Projects",
+    "trust_response": "72-Hour Deployment"
+  }
+}

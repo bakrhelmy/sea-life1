@@ -1,0 +1,227 @@
+{
+  "page_hero": {
+    "eyebrow_badge": "19+ مشروع",
+    "eyebrow_since": "منذ 2021",
+    "title_line1": "حماية أبرز",
+    "title_line2": "منتجعات ومرافق مائية في مصر",
+    "subtitle": "من الساحل الشمالي إلى الغردقة ومرسى علم — تؤمن سي لايف الشواطئ وحمامات السباحة والألعاب المائية لأرقى منتجعات وفنادق ومؤسسات مصر.",
+    "breadcrumb_home": "الرئيسية",
+    "breadcrumb_current": "مشاريعنا",
+    "chip_projects": "19+ تعاقد نشط",
+    "chip_returning": "عملاء يعودون موسم بعد موسم",
+    "chip_coverage": "5 محافظات",
+    "cta_primary": "ناقش مشروعك"
+  },
+  "overview_stats": {
+    "eyebrow": "النطاق التشغيلي",
+    "headline_line1": "خبرة مثبتة",
+    "headline_line2": "على سواحل مصر",
+    "positioning": "يعود مشغلو المنتجعات إلى سي لايف موسم بعد موسم لأننا نقدم عمليات سلامة موثقة — وليس مجرد توفير منقذين.",
+    "metrics": [
+      { "value": "19", "suffix": "+", "label": "إجمالي المشاريع", "desc": "تعاقدات نشطة ومكتملة على مستوى الجمهورية" },
+      { "value": "15", "suffix": "+", "label": "منشآت شريكة", "desc": "منتجعات وفنادق وأندية ومؤسسات" },
+      { "value": "5", "suffix": "", "label": "مواقع مغطاة", "desc": "الساحل الشمالي والبحر الأحمر والغردقة والسخنة والقليوبية" },
+      { "value": "200", "suffix": "+", "label": "منقذون نشطون", "desc": "كوادر معتمدة ILS منتشرة على مستوى الجمهورية" }
+    ]
+  },
+  "featured": {
+    "eyebrow": "تعاقدات رائدة",
+    "title_line1": "مشاريع",
+    "title_line2": "مميزة",
+    "subtitle": "أقوى عملياتنا — حيث يحدد الحجم والتعقيد وثقة العملاء المتكررة المعيار الذي نجلبه لكل تعاقد جديد.",
+    "services_label": "الخدمات المقدمة",
+    "results_label": "النتائج المحققة",
+    "seasons_label": "مواسم",
+    "returning_label": "عميل متكرر",
+    "items": [
+      {
+        "id": "jaz-almaza",
+        "client": "JAZ ALMAZA",
+        "name": "خليج جاز الماظة",
+        "location": "الساحل الشمالي",
+        "years": "2023 – 2025",
+        "seasons": 3,
+        "returning": true,
+        "type": "منتجع شاطئ مفتوح",
+        "summary": "أكبر عملية شاطئية لموسم واحد — تأمين 3 شواطئ متكاملة بفريق منقذين كامل وخطة طوارئ ومعدات إنقاذ.",
+        "services": [
+          "توفير منقذين معتمدين لـ 3 شواطئ",
+          "تقييم مخاطر كامل وخطة طوارئ EAP",
+          "توريد معدات إنقاذ ومحطات منقذين",
+          "تقارير تشغيلية موسمية"
+        ],
+        "results": [
+          "20 منقذاً على 3 شواطئ",
+          "3 مواسم متتالية من التعاقد المتكرر",
+          "توثيق EAP وSOP كامل"
+        ],
+        "img": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1200&q=85",
+        "color": "#C9A227"
+      },
+      {
+        "id": "caesar-sodic",
+        "client": "CAESAR SODIC",
+        "name": "منتجع سيزر سوديك",
+        "location": "الساحل الشمالي",
+        "years": "2024 – 2025",
+        "seasons": 2,
+        "returning": true,
+        "type": "منتجع متكامل",
+        "summary": "تأمين شامل لمنتجع سوديك المتكامل — شاطئ خاص وحمامات سباحة وفق معايير السلامة الدولية.",
+        "services": [
+          "فرق منقذين للشاطئ والحمام",
+          "تدريب موظفي الفندق على الإسعافات",
+          "لوحات السلامة والإرشاد",
+          "تقارير تشغيلية شهرية"
+        ],
+        "results": [
+          "تغطية شاطئ + حمام في عقد واحد",
+          "موسمان من ثقة العميل المتكرر",
+          "فريق معتمد ILS مع SOP موثقة"
+        ],
+        "img": "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1200&q=85",
+        "color": "#003580"
+      },
+      {
+        "id": "marina-marsa",
+        "client": "MARSA SHAJARA",
+        "name": "منتجع مارينا (مرسى شagra)",
+        "location": "مرسى علم",
+        "years": "2023 – 2025",
+        "seasons": 3,
+        "returning": true,
+        "type": "منتجع غوص وشاطئ",
+        "summary": "أقصى عملياتنا جنوباً على البحر الأحمر — تأمين منتجع غوص كامل مع دوريات شاطئية وتخطيط طوارئ موسمي.",
+        "services": [
+          "تغطية الشاطئ ومناطق الغوص",
+          "خطة طوارئ موسمية EAP",
+          "معدات إنقاذ للموقع الساحلي النائي",
+          "مراقبة مستمرة وتقارير حوادث"
+        ],
+        "results": [
+          "3 مواسم في مرسى علم",
+          "نشر ميداني خلال 72 ساعة",
+          "EAP مكيّف لبيئة منتجع الغوص"
+        ],
+        "img": "https://images.unsplash.com/photo-1602002418082-dd4a3f5b2f0c?w=1200&q=85",
+        "color": "#064e3b"
+      },
+      {
+        "id": "porto-sokhna",
+        "client": "PORTO SOKHNA",
+        "name": "فندق بورتو السخنة",
+        "location": "السخنة، البحر الأحمر",
+        "years": "2025",
+        "seasons": 1,
+        "returning": false,
+        "type": "فندق شاطئي",
+        "summary": "إدارة سلامة المسطحات المائية لفندق شاطئي بارز على خليج السويس — شاطئ وبحيرة مع بروتوكولات استجابة سريعة.",
+        "services": [
+          "توفير منقذين للشاطئ والبحيرة",
+          "خطة طوارئ EAP لعمليات الفندق",
+          "توريد معدات إسعافات أولية",
+          "برامج إحاطة السلامة للموظفين"
+        ],
+        "results": [
+          "تأمين فندق البحر الأحمر لموسم 2025",
+          "بروتوكول استجابة أقل من 90 ثانية",
+          "تقييم مخاطر كامل قبل النشر"
+        ],
+        "img": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=1200&q=85",
+        "color": "#B91C1C"
+      }
+    ]
+  },
+  "showcase": {
+    "eyebrow": "المحفظة الكاملة",
+    "title_line1": "جميع",
+    "title_line2": "المشاريع",
+    "subtitle": "صفِّ حسب نوع المنشأة للعثور على مشاريع مشابهة لمنشأتك.",
+    "filter_all": "جميع المشاريع",
+    "filter_resort": "منتجعات",
+    "filter_hotel": "فنادق",
+    "filter_beach": "شواطئ",
+    "filter_pool": "حمامات سباحة",
+    "filter_waterpark": "ألعاب مائية",
+    "services_label": "الخدمات",
+    "returning_label": "متكرر",
+    "empty": "لا توجد مشاريع تطابق هذا التصفية.",
+    "projects": [
+      { "id": "jaz-almaza", "name": "خليج جاز الماظة", "client": "JAZ ALMAZA", "location": "الساحل الشمالي", "years": "2023 – 2025", "returning": true, "category": "beach", "services": ["منقذون", "EAP", "معدات"], "summary": "3 شواطئ متكاملة بـ 20 منقذاً — أكبر عملية شاطئية", "img": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80", "color": "#C9A227" },
+      { "id": "caesar-sodic", "name": "منتجع سيزر سوديك", "client": "CAESAR SODIC", "location": "الساحل الشمالي", "years": "2024 – 2025", "returning": true, "category": "resort", "services": ["شاطئ + حمام", "تدريب", "EAP"], "summary": "تأمين شاطئ وحمام لمنتجع متكامل", "img": "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800&q=80", "color": "#003580" },
+      { "id": "sea-view", "name": "منتجع Sea View", "client": "SEA VIEW", "location": "الساحل الشمالي", "years": "2024 – 2025", "returning": true, "category": "resort", "services": ["شاطئ + حمامات", "فريق منقذين", "EAP"], "summary": "تأمين شامل من الحمامات إلى الشواطئ الخاصة", "img": "https://images.unsplash.com/photo-1455264745730-cb3b76250ae8?w=800&q=80", "color": "#0369a1" },
+      { "id": "royal-beach", "name": "Royal Beach Village", "client": "ROYAL BEACH", "location": "الساحل الشمالي", "years": "2024 – 2025", "returning": true, "category": "waterpark", "services": ["شواطئ", "ألعاب مائية", "EAP"], "summary": "قرية سياحية بشواطئ واسعة وألعاب مائية", "img": "https://images.unsplash.com/photo-1519046904884-53103b34b206?w=800&q=80", "color": "#7c3aed" },
+      { "id": "marina-marsa", "name": "منتجع مارينا (مرسى شagra)", "client": "MARSA SHAJARA", "location": "مرسى علم", "years": "2023 – 2025", "returning": true, "category": "beach", "services": ["شاطئ + غوص", "EAP", "معدات"], "summary": "أقصى عملياتنا جنوباً على البحر الأحمر", "img": "https://images.unsplash.com/photo-1602002418082-dd4a3f5b2f0c?w=800&q=80", "color": "#064e3b" },
+      { "id": "nadi-capital", "name": "نادي Capital", "client": "CAPITAL CLUB", "location": "بنها، القليوبية", "years": "2024 – 2025", "returning": true, "category": "pool", "services": ["سلامة حمام", "تدريب", "شهادات"], "summary": "سلامة حمام النادي وشهادات الإنقاذ", "img": "https://images.unsplash.com/photo-1576010778768-829a932f75a4?w=800&q=80", "color": "#8B0000" },
+      { "id": "dolphin-pool", "name": "حمام Dolphin", "client": "ATREBE YOUTH CENTER", "location": "بنها، القليوبية", "years": "2023 – 2025", "returning": true, "category": "pool", "services": ["منقذو حمام", "تدريب", "معدات"], "summary": "إدارة سلامة حمام مركز الشباب", "img": "https://images.unsplash.com/photo-1571902943202-507ec2618e8f?w=800&q=80", "color": "#0891b2" },
+      { "id": "benha-university", "name": "حمام كلية التربية الرياضية", "client": "BENHA UNIVERSITY", "location": "بنها، القليوبية", "years": "2023 – 2025", "returning": true, "category": "pool", "services": ["سلامة حمام", "برامج تدريب", "EAP"], "summary": "سلامة حمام الجامعة وبرامج التدريب", "img": "https://images.unsplash.com/photo-1519315901367-f34ff9154480?w=800&q=80", "color": "#4f46e5" },
+      { "id": "sedra", "name": "منتجع Sedra", "client": "SEDRA", "location": "الساحل الشمالي", "years": "2025", "returning": false, "category": "resort", "services": ["منقذون", "EAP", "معدات"], "summary": "تأمين مسطحات مائية لمنتجع 2025", "img": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=800&q=80", "color": "#0d9488" },
+      { "id": "nc-summer", "name": "North Coast Summer Resort", "client": "NC SUMMER", "location": "الساحل الشمالي", "years": "2025", "returning": false, "category": "resort", "services": ["تأمين شاطئ", "فريق منقذين", "EAP"], "summary": "عمليات سلامة شاطئ وحمام موسمية", "img": "https://images.unsplash.com/photo-1476517855236-09a9878180f8?w=800&q=80", "color": "#0284c7" },
+      { "id": "june-sodic", "name": "منتجع June Sodic", "client": "SODIC", "location": "الساحل الشمالي", "years": "2025", "returning": false, "category": "resort", "services": ["شاطئ + حمام", "تدريب", "EAP"], "summary": "خطة سلامة متكاملة لمنتجع سوديك", "img": "https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=800&q=80", "color": "#003580" },
+      { "id": "ogami", "name": "منتجع Ogami", "client": "OGAMI", "location": "الساحل الشمالي", "years": "2025", "returning": false, "category": "resort", "services": ["منقذون", "مناطق آمنة", "EAP"], "summary": "سلامة شاطئ وحمام لموسم 2025", "img": "https://images.unsplash.com/photo-1540541338287-41700207dee6?w=800&q=80", "color": "#059669" },
+      { "id": "inertia", "name": "منتجع Al-Jafira Inertia", "client": "INERTIA", "location": "الساحل الشمالي", "years": "2025", "returning": false, "category": "resort", "services": ["تأمين شاطئ", "فريق منقذين", "معدات"], "summary": "عمليات سلامة مائية لمنتجع Inertia", "img": "https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=800&q=80", "color": "#6366f1" },
+      { "id": "cecilia", "name": "منتجع Cecilia Lodges", "client": "CECILIA", "location": "الساحل الشمالي", "years": "2025", "returning": false, "category": "resort", "services": ["سلامة حمام", "دوريات شاطئ", "EAP"], "summary": "تغطية حمام وشاطئ لمنتجع اللodges", "img": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=800&q=80", "color": "#a855f7" },
+      { "id": "almaza-rock", "name": "Almaza Bay Rock Resort", "client": "ALMAZA BAY", "location": "الساحل الشمالي", "years": "2025", "returning": false, "category": "resort", "services": ["منقذون", "EAP", "معدات"], "summary": "سلامة مائية متكاملة لمنتجع Almaza Bay", "img": "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=800&q=80", "color": "#C9A227" },
+      { "id": "villa-sodic", "name": "Villa Sodic Resort", "client": "SODIC", "location": "التجمع الخامس", "years": "2025", "returning": false, "category": "resort", "services": ["سلامة حمام", "فريق منقذين", "تدريب"], "summary": "إدارة سلامة حمام منتجع القاهرة", "img": "https://images.unsplash.com/photo-1584132967334-10e028692106?w=800&q=80", "color": "#003580" },
+      { "id": "travco", "name": "Almaza Resort Travco Villas", "client": "TRAVCO", "location": "الساحل الشمالي", "years": "2025", "returning": false, "category": "resort", "services": ["شاطئ + حمام", "فريق منقذين", "EAP"], "summary": "تأمين مسطحات مائية لفلل Travco", "img": "https://images.unsplash.com/photo-1439066615861-d1af774d6920?w=800&q=80", "color": "#dc2626" },
+      { "id": "porto-sokhna", "name": "فندق بورتو السخنة", "client": "PORTO SOKHNA", "location": "السخنة، البحر الأحمر", "years": "2025", "returning": false, "category": "hotel", "services": ["شاطئ + بحيرة", "EAP", "معدات"], "summary": "إدارة سلامة فندق البحر الأحمر", "img": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=800&q=80", "color": "#B91C1C" },
+      { "id": "sea-star", "name": "Sea Star Biovage Hotel", "client": "SEA STAR", "location": "الغردقة", "years": "2025", "returning": false, "category": "hotel", "services": ["حمام + شاطئ", "فريق منقذين", "تدريب"], "summary": "عمليات سلامة حمام وشاطئ بالغردقة", "img": "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=800&q=80", "color": "#0369a1" }
+    ]
+  },
+  "industries": {
+    "eyebrow": "خبرة قطاعية",
+    "title_line1": "القطاعات",
+    "title_line2": "التي نخدمها",
+    "subtitle": "عمليات سلامة مائية متخصصة لكل نوع منشأة — من الشواطئ المفتوحة إلى حمامات الجامعات.",
+    "items": [
+      { "id": "resort", "icon": "resort", "title": "منتجعات", "desc": "تغطية شاملة للمنتجعات المتكاملة — شواطئ وحمامات وألعاب مائية في خطة سلامة واحدة.", "stat": "12+ مشروع" },
+      { "id": "hotel", "icon": "hotel", "title": "فنادق", "desc": "سلامة حمامات وشواطئ الفنادق مع منقذين معتمدين وتدريب الموظفين.", "stat": "4 فنادق" },
+      { "id": "beach", "icon": "beach", "title": "شواطئ", "desc": "عمليات شاطئ مفتوح مع أبراج إنقاذ وأعلام تحذير ودوريات ميدانية.", "stat": "7 شواطئ" },
+      { "id": "waterpark", "icon": "waterpark", "title": "ألعاب مائية", "desc": "تغطية مناطق عالية الخطورة مع فرق استجابة سريعة وتقييم مخاطر لكل لعبة.", "stat": "ألعاب مائية" },
+      { "id": "club", "icon": "club", "title": "أندية رياضية", "desc": "سلامة حمامات الأندية وبرامج الشهادات والتدقيق السنوي.", "stat": "2 نادي" }
+    ]
+  },
+  "trusted": {
+    "eyebrow": "شركاء النجاح",
+    "title": "موثوق من أبرز المنشآت",
+    "subtitle": "مشغلو المنتجعات ومجموعات الفنادق والمؤسسات في مصر يختارون سي لايف لعمليات السلامة المائية.",
+    "clients": [
+      { "name": "SODIC", "full": "SODIC Developments" },
+      { "name": "Jaz Hotels", "full": "Jaz Hotels & Resorts" },
+      { "name": "Travco", "full": "Travco Properties" },
+      { "name": "Porto Group", "full": "Porto Sokhna Beach Resort" },
+      { "name": "Inertia", "full": "Inertia Egypt" },
+      { "name": "Sea View", "full": "Sea View North Coast" },
+      { "name": "Royal Beach", "full": "Royal Beach Village" },
+      { "name": "Cecilia", "full": "Cecilia Lodges Resort" },
+      { "name": "Sedra", "full": "Sedra North Coast" },
+      { "name": "Ogami", "full": "Ogami Resort" },
+      { "name": "Almaza Bay", "full": "Almaza Bay Rock Resort" },
+      { "name": "Benha University", "full": "Faculty of Physical Education" }
+    ]
+  },
+  "approach": {
+    "eyebrow": "كيف ننفذ",
+    "title_line1": "منهجية",
+    "title_line2": "المشاريع",
+    "subtitle": "كل تعاقد يتبع نفس المنهجية الصارمة — من تقييم الموقع إلى إدارة السلامة المستمرة.",
+    "steps": [
+      { "num": "01", "title": "التقييم", "desc": "زيارة ميدانية شاملة لرسم جميع المسطحات المائية ومناطق الخطر وعدد الضيوف.", "detail": "تقرير تقييم مخاطر كامل يُسلَّم قبل بدء النشر." },
+      { "num": "02", "title": "التخطيط", "desc": "خطة سلامة مخصصة مع توزيع المنقذين وبروتوكولات الطوارئ وخطوط الإخلاء.", "detail": "خطة EAP معتمدة من مدير العمليات وفق معايير ILS." },
+      { "num": "03", "title": "النشر", "desc": "فريق منقذين معتمد ومجهز — العمليات الميدانية خلال 72 ساعة.", "detail": "كوادر ILS بشهادات موثقة ومعايير زي موحدة." },
+      { "num": "04", "title": "المراقبة", "desc": "تتبع الأداء اليومي وسجلات الحوادث والتقارير الشهرية.", "detail": "شفافية تشغيلية عبر تقارير شهرية وجرد وصيانة." },
+      { "num": "05", "title": "إدارة السلامة", "desc": "إشراف مستمر مع تدقيق دوري وتطوير الكوادر وتنسيق الطوارئ.", "detail": "استجابة أقل من 90 ثانية مع تنسيق الجهات الطبية." }
+    ]
+  },
+  "cta": {
+    "eyebrow_badge": "ابدأ مشروعك",
+    "title_line1": "مستعد لتحسين السلامة",
+    "title_line2": "في منشأتك؟",
+    "subtitle": "أخبرنا عن منشأتك — سنشارك دراسات حالة ذات صلة ونوصي بمنهجية بناءً على مشاريع مشابهة.",
+    "cta_primary": "اطلب استشارة",
+    "cta_secondary": "تواصل مع فريقنا",
+    "trust_ils": "معتمد ILS منذ 2021",
+    "trust_projects": "19+ مشروع مكتمل",
+    "trust_returning": "عملاء متكررون كل موسم"
+  }
+}

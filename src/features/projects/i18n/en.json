@@ -1,0 +1,530 @@
+{
+  "page_hero": {
+    "eyebrow_badge": "19+ PROJECTS",
+    "eyebrow_since": "SINCE 2021",
+    "title_line1": "Protecting Egypt's Leading",
+    "title_line2": "Resorts & Aquatic Facilities",
+    "subtitle": "From the North Coast to Hurghada and Marsa Alam — Sea Life secures beaches, pools, and water parks for Egypt's premier resorts, hotels, and institutions.",
+    "breadcrumb_home": "Home",
+    "breadcrumb_current": "Our Projects",
+    "chip_projects": "19+ Active Engagements",
+    "chip_returning": "Returning Clients Season After Season",
+    "chip_coverage": "5 Governorates Covered",
+    "cta_primary": "Discuss Your Project"
+  },
+  "overview_stats": {
+    "eyebrow": "Operational Scale",
+    "headline_line1": "Proven Across",
+    "headline_line2": "Egypt's Coastlines",
+    "positioning": "Resort operators return to Sea Life season after season because we deliver documented safety operations — not just lifeguard staffing.",
+    "metrics": [
+      {
+        "value": "19",
+        "suffix": "+",
+        "label": "Total Projects",
+        "desc": "Active and completed engagements across Egypt"
+      },
+      {
+        "value": "15",
+        "suffix": "+",
+        "label": "Partner Facilities",
+        "desc": "Resorts, hotels, clubs, and institutions served"
+      },
+      {
+        "value": "5",
+        "suffix": "",
+        "label": "Covered Locations",
+        "desc": "North Coast, Red Sea, Hurghada, Sokhna, Qalyubia"
+      },
+      {
+        "value": "200",
+        "suffix": "+",
+        "label": "Active Lifeguards",
+        "desc": "ILS-certified personnel deployed nationwide"
+      }
+    ]
+  },
+  "featured": {
+    "eyebrow": "Flagship Engagements",
+    "title_line1": "Featured",
+    "title_line2": "Projects",
+    "subtitle": "Our strongest operations — where scale, complexity, and returning trust define the standard we bring to every new engagement.",
+    "services_label": "Services Delivered",
+    "results_label": "Results Achieved",
+    "seasons_label": "Seasons",
+    "returning_label": "Returning Client",
+    "items": [
+      {
+        "id": "jaz-almaza",
+        "client": "JAZ ALMAZA",
+        "name": "Khalij Jaz Almaza",
+        "location": "North Coast",
+        "years": "2023 – 2025",
+        "seasons": 3,
+        "returning": true,
+        "type": "Open Beach Resort",
+        "summary": "Sea Life's largest single-season beach operation — securing three integrated beaches with a full lifeguard team, emergency action plan, and rescue equipment supply.",
+        "services": [
+          "Certified lifeguard staffing for 3 beaches",
+          "Full risk assessment and Emergency Action Plan",
+          "Rescue equipment and lifeguard station supply",
+          "Seasonal operational reporting"
+        ],
+        "results": [
+          "20 lifeguards deployed across 3 beaches",
+          "3 consecutive seasons of returning engagement",
+          "Complete EAP and SOP documentation delivered"
+        ],
+        "img": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1200&q=85",
+        "color": "#C9A227"
+      },
+      {
+        "id": "caesar-sodic",
+        "client": "CAESAR SODIC",
+        "name": "Caesar Sodic Resort",
+        "location": "North Coast",
+        "years": "2024 – 2025",
+        "seasons": 2,
+        "returning": true,
+        "type": "Integrated Resort",
+        "summary": "Comprehensive water body security for an integrated SODIC resort — covering private beach and swimming pools to international safety standards.",
+        "services": [
+          "Pool and beach lifeguard teams",
+          "Hotel staff first aid training",
+          "Safety signage and information boards",
+          "Monthly operational reports"
+        ],
+        "results": [
+          "Full pool + beach coverage in one contract",
+          "2 seasons of returning client trust",
+          "ILS-certified team with documented SOPs"
+        ],
+        "img": "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1200&q=85",
+        "color": "#003580"
+      },
+      {
+        "id": "marina-marsa",
+        "client": "MARSA SHAJARA",
+        "name": "Marina Resort (Marsa Shagra)",
+        "location": "Marsa Alam",
+        "years": "2023 – 2025",
+        "seasons": 3,
+        "returning": true,
+        "type": "Dive & Beach Resort",
+        "summary": "Sea Life's southernmost Red Sea operation — securing a complete dive resort with beach patrol, emergency planning, and seasonal lifeguard deployment.",
+        "services": [
+          "Beach and dive zone lifeguard coverage",
+          "Seasonal Emergency Action Plan",
+          "Rescue equipment for remote coastal site",
+          "Continuous monitoring and incident reporting"
+        ],
+        "results": [
+          "3 seasons operating in Marsa Alam",
+          "Remote site deployment within 72 hours",
+          "Full EAP adapted for dive resort environment"
+        ],
+        "img": "https://images.unsplash.com/photo-1602002418082-dd4a3f5b2f0c?w=1200&q=85",
+        "color": "#064e3b"
+      },
+      {
+        "id": "porto-sokhna",
+        "client": "PORTO SOKHNA",
+        "name": "Porto Sokhna Hotel",
+        "location": "Sokhna, Red Sea",
+        "years": "2025",
+        "seasons": 1,
+        "returning": false,
+        "type": "Beach Hotel",
+        "summary": "Water body safety management for one of the Suez Gulf's most prominent beach hotels — covering beach and lagoon areas with rapid response protocols.",
+        "services": [
+          "Beach and lagoon lifeguard staffing",
+          "Emergency Action Plan for hotel operations",
+          "First aid equipment supply",
+          "Staff safety briefing programs"
+        ],
+        "results": [
+          "Red Sea beach hotel secured for 2025 season",
+          "Sub-90-second response protocol established",
+          "Complete risk assessment before deployment"
+        ],
+        "img": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=1200&q=85",
+        "color": "#B91C1C"
+      }
+    ]
+  },
+  "showcase": {
+    "eyebrow": "Full Portfolio",
+    "title_line1": "All",
+    "title_line2": "Projects",
+    "subtitle": "Filter by facility type to find projects most similar to yours.",
+    "filter_all": "All Projects",
+    "filter_resort": "Resorts",
+    "filter_hotel": "Hotels",
+    "filter_beach": "Beaches",
+    "filter_pool": "Pools",
+    "filter_waterpark": "Water Parks",
+    "services_label": "Services",
+    "returning_label": "Returning",
+    "empty": "No projects match this filter.",
+    "projects": [
+      {
+        "id": "jaz-almaza",
+        "name": "Khalij Jaz Almaza",
+        "client": "JAZ ALMAZA",
+        "location": "North Coast",
+        "years": "2023 – 2025",
+        "returning": true,
+        "category": "beach",
+        "services": ["Lifeguard Staffing", "EAP", "Equipment"],
+        "summary": "3 integrated beaches secured with 20 lifeguards — largest beach operation",
+        "img": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80",
+        "color": "#C9A227"
+      },
+      {
+        "id": "caesar-sodic",
+        "name": "Caesar Sodic Resort",
+        "client": "CAESAR SODIC",
+        "location": "North Coast",
+        "years": "2024 – 2025",
+        "returning": true,
+        "category": "resort",
+        "services": ["Pool + Beach", "Staff Training", "EAP"],
+        "summary": "Integrated resort pool and private beach security",
+        "img": "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800&q=80",
+        "color": "#003580"
+      },
+      {
+        "id": "sea-view",
+        "name": "Sea View Resort",
+        "client": "SEA VIEW",
+        "location": "North Coast",
+        "years": "2024 – 2025",
+        "returning": true,
+        "category": "resort",
+        "services": ["Beach + Pools", "Lifeguard Team", "EAP"],
+        "summary": "Comprehensive security from pools to private beaches",
+        "img": "https://images.unsplash.com/photo-1455264745730-cb3b76250ae8?w=800&q=80",
+        "color": "#0369a1"
+      },
+      {
+        "id": "royal-beach",
+        "name": "Royal Beach Village",
+        "client": "ROYAL BEACH",
+        "location": "North Coast",
+        "years": "2024 – 2025",
+        "returning": true,
+        "category": "waterpark",
+        "services": ["Beaches", "Water Games", "EAP"],
+        "summary": "Tourist village with wide beaches and water attractions",
+        "img": "https://images.unsplash.com/photo-1519046904884-53103b34b206?w=800&q=80",
+        "color": "#7c3aed"
+      },
+      {
+        "id": "marina-marsa",
+        "name": "Marina Resort (Marsa Shagra)",
+        "client": "MARSA SHAJARA",
+        "location": "Marsa Alam",
+        "years": "2023 – 2025",
+        "returning": true,
+        "category": "beach",
+        "services": ["Beach + Diving", "EAP", "Equipment"],
+        "summary": "Southernmost Red Sea dive resort operation",
+        "img": "https://images.unsplash.com/photo-1602002418082-dd4a3f5b2f0c?w=800&q=80",
+        "color": "#064e3b"
+      },
+      {
+        "id": "nadi-capital",
+        "name": "Nadi Capital",
+        "client": "CAPITAL CLUB",
+        "location": "Benha, Qalyubia",
+        "years": "2024 – 2025",
+        "returning": true,
+        "category": "pool",
+        "services": ["Pool Safety", "Staff Training", "Certificates"],
+        "summary": "Sports club pool safety and lifeguard certification",
+        "img": "https://images.unsplash.com/photo-1576010778768-829a932f75a4?w=800&q=80",
+        "color": "#8B0000"
+      },
+      {
+        "id": "dolphin-pool",
+        "name": "Dolphin Swimming Pool",
+        "client": "ATREBE YOUTH CENTER",
+        "location": "Benha, Qalyubia",
+        "years": "2023 – 2025",
+        "returning": true,
+        "category": "pool",
+        "services": ["Pool Lifeguards", "Training", "Equipment"],
+        "summary": "Youth center swimming pool safety management",
+        "img": "https://images.unsplash.com/photo-1571902943202-507ec2618e8f?w=800&q=80",
+        "color": "#0891b2"
+      },
+      {
+        "id": "benha-university",
+        "name": "Faculty of Physical Education Pool",
+        "client": "BENHA UNIVERSITY",
+        "location": "Benha, Qalyubia",
+        "years": "2023 – 2025",
+        "returning": true,
+        "category": "pool",
+        "services": ["Pool Safety", "Training Programs", "EAP"],
+        "summary": "University swimming pool safety and training programs",
+        "img": "https://images.unsplash.com/photo-1519315901367-f34ff9154480?w=800&q=80",
+        "color": "#4f46e5"
+      },
+      {
+        "id": "sedra",
+        "name": "Sedra Resort",
+        "client": "SEDRA",
+        "location": "North Coast",
+        "years": "2025",
+        "returning": false,
+        "category": "resort",
+        "services": ["Lifeguard Staffing", "EAP", "Equipment"],
+        "summary": "North Coast resort water body security for 2025 season",
+        "img": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=800&q=80",
+        "color": "#0d9488"
+      },
+      {
+        "id": "nc-summer",
+        "name": "North Coast Summer Resort",
+        "client": "NC SUMMER",
+        "location": "North Coast",
+        "years": "2025",
+        "returning": false,
+        "category": "resort",
+        "services": ["Beach Security", "Lifeguard Team", "EAP"],
+        "summary": "Seasonal resort beach and pool safety operations",
+        "img": "https://images.unsplash.com/photo-1476517855236-09a9878180f8?w=800&q=80",
+        "color": "#0284c7"
+      },
+      {
+        "id": "june-sodic",
+        "name": "June Sodic Resort",
+        "client": "SODIC",
+        "location": "North Coast",
+        "years": "2025",
+        "returning": false,
+        "category": "resort",
+        "services": ["Pool + Beach", "Staff Training", "EAP"],
+        "summary": "SODIC North Coast resort integrated safety plan",
+        "img": "https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=800&q=80",
+        "color": "#003580"
+      },
+      {
+        "id": "ogami",
+        "name": "Ogami Resort",
+        "client": "OGAMI",
+        "location": "North Coast",
+        "years": "2025",
+        "returning": false,
+        "category": "resort",
+        "services": ["Lifeguard Staffing", "Safe Zones", "EAP"],
+        "summary": "Resort beach and pool safety for 2025 season",
+        "img": "https://images.unsplash.com/photo-1540541338287-41700207dee6?w=800&q=80",
+        "color": "#059669"
+      },
+      {
+        "id": "inertia",
+        "name": "Al-Jafira Inertia Resort",
+        "client": "INERTIA",
+        "location": "North Coast",
+        "years": "2025",
+        "returning": false,
+        "category": "resort",
+        "services": ["Beach Security", "Lifeguard Team", "Equipment"],
+        "summary": "Inertia Egypt resort water safety operations",
+        "img": "https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=800&q=80",
+        "color": "#6366f1"
+      },
+      {
+        "id": "cecilia",
+        "name": "Cecilia Lodges Resort",
+        "client": "CECILIA",
+        "location": "North Coast",
+        "years": "2025",
+        "returning": false,
+        "category": "resort",
+        "services": ["Pool Safety", "Beach Patrol", "EAP"],
+        "summary": "Lodges resort pool and beach lifeguard coverage",
+        "img": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=800&q=80",
+        "color": "#a855f7"
+      },
+      {
+        "id": "almaza-rock",
+        "name": "Almaza Bay Rock Resort",
+        "client": "ALMAZA BAY",
+        "location": "North Coast",
+        "years": "2025",
+        "returning": false,
+        "category": "resort",
+        "services": ["Lifeguard Staffing", "EAP", "Equipment"],
+        "summary": "Almaza Bay resort integrated water safety",
+        "img": "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=800&q=80",
+        "color": "#C9A227"
+      },
+      {
+        "id": "villa-sodic",
+        "name": "Villa Sodic Resort",
+        "client": "SODIC",
+        "location": "Fifth Settlement",
+        "years": "2025",
+        "returning": false,
+        "category": "resort",
+        "services": ["Pool Safety", "Lifeguard Team", "Training"],
+        "summary": "Cairo compound resort pool safety management",
+        "img": "https://images.unsplash.com/photo-1584132967334-10e028692106?w=800&q=80",
+        "color": "#003580"
+      },
+      {
+        "id": "travco",
+        "name": "Almaza Resort Travco Villas",
+        "client": "TRAVCO",
+        "location": "North Coast",
+        "years": "2025",
+        "returning": false,
+        "category": "resort",
+        "services": ["Beach + Pool", "Lifeguard Team", "EAP"],
+        "summary": "Travco villas resort water body security",
+        "img": "https://images.unsplash.com/photo-1439066615861-d1af774d6920?w=800&q=80",
+        "color": "#dc2626"
+      },
+      {
+        "id": "porto-sokhna",
+        "name": "Porto Sokhna Hotel",
+        "client": "PORTO SOKHNA",
+        "location": "Sokhna, Red Sea",
+        "years": "2025",
+        "returning": false,
+        "category": "hotel",
+        "services": ["Beach + Lagoon", "EAP", "Equipment"],
+        "summary": "Red Sea beach hotel water safety management",
+        "img": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=800&q=80",
+        "color": "#B91C1C"
+      },
+      {
+        "id": "sea-star",
+        "name": "Sea Star Biovage Hotel",
+        "client": "SEA STAR",
+        "location": "Hurghada",
+        "years": "2025",
+        "returning": false,
+        "category": "hotel",
+        "services": ["Pool + Beach", "Lifeguard Team", "Staff Training"],
+        "summary": "Hurghada hotel pool and beach safety operations",
+        "img": "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=800&q=80",
+        "color": "#0369a1"
+      }
+    ]
+  },
+  "industries": {
+    "eyebrow": "Sector Expertise",
+    "title_line1": "Industries",
+    "title_line2": "We Serve",
+    "subtitle": "Specialized water safety operations tailored to each facility type — from open beaches to university pools.",
+    "items": [
+      {
+        "id": "resort",
+        "icon": "resort",
+        "title": "Resorts",
+        "desc": "Full-spectrum coverage for integrated resorts — beaches, pools, and water games under one safety plan.",
+        "stat": "12+ Projects"
+      },
+      {
+        "id": "hotel",
+        "icon": "hotel",
+        "title": "Hotels",
+        "desc": "Hotel pool and beach safety with certified lifeguards, staff training, and guest safety protocols.",
+        "stat": "4 Hotels"
+      },
+      {
+        "id": "beach",
+        "icon": "beach",
+        "title": "Beaches",
+        "desc": "Open beach operations with lifeguard towers, warning flags, mobile patrols, and seasonal EAPs.",
+        "stat": "7 Beaches"
+      },
+      {
+        "id": "waterpark",
+        "icon": "waterpark",
+        "title": "Water Parks",
+        "desc": "High-risk zone coverage with rapid response teams and ride-specific risk assessments.",
+        "stat": "Water Games"
+      },
+      {
+        "id": "club",
+        "icon": "club",
+        "title": "Sports Clubs",
+        "desc": "Club pool safety, staff certification programs, and annual safety audits.",
+        "stat": "2 Clubs"
+      }
+    ]
+  },
+  "trusted": {
+    "eyebrow": "Partners in Success",
+    "title": "Trusted By Leading Facilities",
+    "subtitle": "Resort operators, hotel groups, and institutions across Egypt choose Sea Life for water safety operations.",
+    "clients": [
+      { "name": "SODIC", "full": "SODIC Developments" },
+      { "name": "Jaz Hotels", "full": "Jaz Hotels & Resorts" },
+      { "name": "Travco", "full": "Travco Properties" },
+      { "name": "Porto Group", "full": "Porto Sokhna Beach Resort" },
+      { "name": "Inertia", "full": "Inertia Egypt" },
+      { "name": "Sea View", "full": "Sea View North Coast" },
+      { "name": "Royal Beach", "full": "Royal Beach Village" },
+      { "name": "Cecilia", "full": "Cecilia Lodges Resort" },
+      { "name": "Sedra", "full": "Sedra North Coast" },
+      { "name": "Ogami", "full": "Ogami Resort" },
+      { "name": "Almaza Bay", "full": "Almaza Bay Rock Resort" },
+      { "name": "Benha University", "full": "Faculty of Physical Education" }
+    ]
+  },
+  "approach": {
+    "eyebrow": "How We Deliver",
+    "title_line1": "Our Project",
+    "title_line2": "Approach",
+    "subtitle": "Every engagement follows the same rigorous methodology — from initial site assessment to ongoing safety management.",
+    "steps": [
+      {
+        "num": "01",
+        "title": "Assessment",
+        "desc": "Comprehensive site visit mapping all water bodies, hazard zones, guest capacity, and operational constraints.",
+        "detail": "Full risk assessment report delivered before deployment begins."
+      },
+      {
+        "num": "02",
+        "title": "Planning",
+        "desc": "Custom safety plan with lifeguard positioning, emergency protocols, evacuation routes, and Standard Operating Procedures.",
+        "detail": "Emergency Action Plan approved by operations director per ILS standards."
+      },
+      {
+        "num": "03",
+        "title": "Deployment",
+        "desc": "Certified lifeguard team equipped with rescue and first aid equipment — field operations within 72 hours.",
+        "detail": "ILS-qualified personnel with documented certifications and uniform standards."
+      },
+      {
+        "num": "04",
+        "title": "Monitoring",
+        "desc": "Daily performance tracking, incident logs, monthly reports, and inventory maintenance documentation.",
+        "detail": "Operational transparency through monthly, inventory, and maintenance reports."
+      },
+      {
+        "num": "05",
+        "title": "Safety Management",
+        "desc": "Ongoing safety oversight with periodic audits, staff development, and emergency response coordination.",
+        "detail": "Target response under 90 seconds with full medical authority coordination."
+      }
+    ]
+  },
+  "cta": {
+    "eyebrow_badge": "START YOUR PROJECT",
+    "title_line1": "Ready to Improve Safety",
+    "title_line2": "at Your Facility?",
+    "subtitle": "Tell us about your facility — we'll share relevant case studies and recommend an approach based on projects like yours.",
+    "cta_primary": "Request a Consultation",
+    "cta_secondary": "Contact Our Team",
+    "trust_ils": "ILS Certified Since 2021",
+    "trust_projects": "19+ Completed Projects",
+    "trust_returning": "Returning Clients Every Season"
+  }
+}

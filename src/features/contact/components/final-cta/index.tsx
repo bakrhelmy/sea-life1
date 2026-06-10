@@ -1,7 +1,6 @@
 'use client';
 
 import { useTranslations } from 'next-intl';
-import Image from 'next/image';
 import { useEffect, useRef, useState } from 'react';
 import styles from './style.module.scss';
 
@@ -29,20 +28,6 @@ export default function ContactFinalCta() {
       className={`${styles.cta} ${visible ? styles.cta_visible : ''}`}
       aria-label={t('title_line1')}
     >
-      <div className={styles.cta__bg_wrap} aria-hidden="true">
-        <div className={styles.cta__bg}>
-          <Image
-            src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1920&q=85"
-            alt=""
-            fill
-            sizes="100vw"
-            style={{ objectFit: 'cover', objectPosition: 'center 50%' }}
-          />
-        </div>
-      </div>
-      <div className={styles.cta__overlay} aria-hidden="true" />
-      <div className={styles.cta__overlay_vignette} aria-hidden="true" />
-
       <div className={styles.cta__container}>
         <h2 className={styles.cta__title}>
           <span className={styles.cta__title_line1}>{t('title_line1')}</span>
@@ -56,8 +41,7 @@ export default function ContactFinalCta() {
           </a>
           <a
             href="https://wa.me/201090951434"
-            target="_blank"
-            rel="noopener noreferrer"
+            target="_blank" rel="noopener noreferrer"
             className={styles.cta__btn_whatsapp}
           >
             <svg viewBox="0 0 24 24" fill="currentColor" width="17" height="17" aria-hidden="true">

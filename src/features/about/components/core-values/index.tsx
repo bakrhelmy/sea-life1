@@ -7,7 +7,7 @@ import styles from './style.module.scss';
 type Value = { num: string; title: string; desc: string };
 
 export default function CoreValuesSection() {
-  const t = useTranslations('about.values');
+  const t     = useTranslations('about.values');
   const items = t.raw('items') as Value[];
 
   const sectionRef = useRef<HTMLElement>(null);
@@ -18,7 +18,7 @@ export default function CoreValuesSection() {
     if (!el) return;
     const obs = new IntersectionObserver(
       ([e]) => { if (e.isIntersecting) { setVisible(true); obs.disconnect(); } },
-      { threshold: 0.1 }
+      { threshold: 0.08 }
     );
     obs.observe(el);
     return () => obs.disconnect();
@@ -31,18 +31,22 @@ export default function CoreValuesSection() {
       aria-labelledby="values-title"
     >
       <div className={styles.values__container}>
+
+        {/* Sticky left anchor */}
         <header className={styles.values__header}>
           <span className={styles.values__eyebrow}>{t('eyebrow')}</span>
           <h2 id="values-title" className={styles.values__title}>{t('title')}</h2>
           <p className={styles.values__subtitle}>{t('subtitle')}</p>
         </header>
 
+        {/* Editorial list */}
         <div className={styles.values__list} role="list">
           {items.map((item, i) => (
             <article
               key={item.num}
               className={styles.values__item}
               role="listitem"
+              tabIndex={0}
               style={{ '--delay': `${i * 70}ms` } as React.CSSProperties}
             >
               <span className={styles.values__num} aria-hidden="true">{item.num}</span>
@@ -50,7 +54,6 @@ export default function CoreValuesSection() {
                 <h3 className={styles.values__item_title}>{item.title}</h3>
                 <p className={styles.values__item_desc}>{item.desc}</p>
               </div>
-              <span className={styles.values__line} aria-hidden="true" />
             </article>
           ))}
         </div>

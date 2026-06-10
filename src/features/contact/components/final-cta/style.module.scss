@@ -2,162 +2,105 @@
 @use 'mixins' as *;
 
 .cta {
-  position: relative;
-  overflow: hidden;
+  background: $surface-dark;
   padding: $spacing-24 0;
-  text-align: center;
+  position: relative; overflow: hidden;
+  opacity: 0; transform: translateY(16px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
 
-  @include md { padding: $spacing-16 0; }
+  &::before {
+    content: '';
+    position: absolute; inset: 0;
+    background:
+      radial-gradient(ellipse 60% 60% at 10% 50%, rgba(139,0,0,0.08), transparent 55%),
+      radial-gradient(ellipse 40% 40% at 90% 80%, rgba(201,162,39,0.05), transparent 50%);
+    pointer-events: none;
+  }
+
+  @include md { padding: $spacing-20 0; }
+  @include sm { padding: $spacing-16 0; }
 }
 
-.cta__bg_wrap {
-  position: absolute;
-  inset: 0;
-  z-index: 0;
-}
-
-.cta__bg {
-  position: absolute;
-  inset: -8% 0;
-}
-
-.cta__overlay {
-  position: absolute;
-  inset: 0;
-  z-index: 1;
-  background:
-    linear-gradient(
-      135deg,
-      rgba(5, 5, 4, 0.92) 0%,
-      rgba(107, 0, 0, 0.65) 100%
-    );
-}
-
-.cta__overlay_vignette {
-  position: absolute;
-  inset: 0;
-  z-index: 2;
-  background: radial-gradient(ellipse 70% 60% at 50% 100%, rgba(0, 0, 0, 0.5) 0%, transparent 70%);
-}
+.cta_visible { opacity: 1; transform: none; }
 
 .cta__container {
   @include container;
-  position: relative;
-  z-index: 3;
-  max-width: 680px;
-  opacity: 0;
-  transform: translateY(24px);
-  transition: opacity 0.85s cubic-bezier(0.16, 1, 0.3, 1),
-              transform 0.85s cubic-bezier(0.16, 1, 0.3, 1);
-
-  .cta_visible & {
-    opacity: 1;
-    transform: none;
-  }
+  position: relative; z-index: 1;
+  display: flex; flex-direction: column;
+  align-items: center; text-align: center;
+  gap: $spacing-6;
 }
 
 .cta__title {
-  display: flex;
-  flex-direction: column;
-  gap: $spacing-2;
-  margin-bottom: $spacing-5;
+  display: flex; flex-direction: column; gap: 2px; max-width: 700px;
 }
 
 .cta__title_line1 {
-  font-size: clamp(2rem, 4vw, 2.75rem);
-  font-weight: 800;
-  color: $color-white;
-  letter-spacing: -0.5px;
+  font-size: clamp(2.2rem, 4.5vw, 3.8rem);
+  font-weight: 800; color: $color-white;
+  line-height: 1.05; letter-spacing: -1px; display: block;
 }
 
 .cta__title_line2 {
-  font-size: clamp(1.4rem, 2.8vw, 2rem);
-  font-weight: 600;
-  color: $color-accent;
+  font-size: clamp(2.2rem, 4.5vw, 3.8rem);
+  font-weight: 800; color: $color-accent;
+  line-height: 1.05; letter-spacing: -1px; display: block;
 }
 
 .cta__subtitle {
-  font-size: $font-size-base;
-  color: rgba(255, 255, 255, 0.62);
-  line-height: 1.8;
-  margin-bottom: $spacing-8;
+  font-size: $font-size-lg; color: rgba(255,255,255,0.55);
+  line-height: 1.75; max-width: 540px; margin: 0;
+
+  @include sm { font-size: $font-size-base; }
 }
 
 .cta__actions {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: $spacing-3;
-  flex-wrap: wrap;
-  margin-bottom: $spacing-6;
+  display: flex; align-items: center; gap: $spacing-4;
+  flex-wrap: wrap; justify-content: center; margin-top: $spacing-2;
 
-  @include sm { flex-direction: column; }
+  @include sm { flex-direction: column; width: 100%; }
 }
 
 .cta__btn_primary {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  background: $color-primary;
-  color: $color-white;
-  padding: 13px $spacing-10;
-  border-radius: $border-radius-md;
-  font-weight: 700;
-  font-size: $font-size-base;
+  display: inline-flex; align-items: center; gap: $spacing-2;
+  background: $color-primary; color: $color-white;
+  padding: 14px $spacing-10; border-radius: $border-radius-md;
+  font-weight: 700; font-size: $font-size-base; text-decoration: none;
   border: 2px solid $color-primary;
-  transition: background $transition-base, transform $transition-base;
+  transition: background $transition-base, transform $transition-fast;
 
-  &:hover {
-    background: $color-primary-light;
-    border-color: $color-primary-light;
-    transform: translateY(-2px);
-  }
-
-  @include sm { width: 100%; max-width: 320px; }
+  &:hover { background: $color-primary-light; transform: translateY(-2px); }
+  @include sm { width: 100%; justify-content: center; }
 }
 
 .cta__btn_whatsapp {
-  display: inline-flex;
-  align-items: center;
-  gap: $spacing-2;
-  color: #4ade80;
-  padding: 13px $spacing-8;
-  border-radius: $border-radius-md;
-  font-weight: 600;
-  font-size: $font-size-base;
-  border: 1.5px solid rgba(74, 222, 128, 0.4);
-  background: rgba(74, 222, 128, 0.06);
-  transition: background $transition-base, transform $transition-base;
+  display: inline-flex; align-items: center; gap: $spacing-2;
+  background: transparent; color: #4ade80;
+  padding: 14px $spacing-6; border-radius: $border-radius-md;
+  font-weight: 600; font-size: $font-size-base; text-decoration: none;
+  border: 1.5px solid rgba(74,222,128,0.4);
+  transition: background $transition-base, border-color $transition-base, transform $transition-fast;
 
   &:hover {
-    background: rgba(74, 222, 128, 0.12);
+    background: rgba(74,222,128,0.08);
+    border-color: rgba(74,222,128,0.7);
     transform: translateY(-2px);
   }
-
-  @include sm { width: 100%; max-width: 320px; justify-content: center; }
+  @include sm { width: 100%; justify-content: center; }
 }
 
 .cta__trust {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: $spacing-4;
+  display: flex; align-items: center; gap: $spacing-6;
+  flex-wrap: wrap; justify-content: center; margin-top: $spacing-2;
 }
 
 .cta__trust_item {
-  display: inline-flex;
-  align-items: center;
-  gap: $spacing-2;
-  font-size: 11px;
-  font-weight: 600;
-  color: rgba(255, 255, 255, 0.5);
-  letter-spacing: 0.3px;
+  display: flex; align-items: center; gap: $spacing-2;
+  font-size: 11px; font-weight: 600;
+  color: rgba(255,255,255,0.4); letter-spacing: 0.3px;
 }
 
 .cta__trust_dot {
-  width: 5px;
-  height: 5px;
-  border-radius: $border-radius-full;
-  background: $color-accent;
+  width: 5px; height: 5px; border-radius: $border-radius-full;
+  background: $color-accent; opacity: 0.5;
 }

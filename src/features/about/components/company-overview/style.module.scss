@@ -1,166 +1,174 @@
 @use 'variables' as *;
 @use 'mixins' as *;
 
-.overview {
-  @include section-padding;
-  background: $color-white;
-  opacity: 0;
-  transform: translateY(20px);
+.ov {
+  background: $surface-primary;
+  padding: $spacing-24 0;
+  opacity: 0; transform: translateY(16px);
   transition: opacity 0.7s ease, transform 0.7s ease;
+
+  @include lg { padding: $spacing-20 0; }
+  @include md { padding: $spacing-16 0; }
+  @include sm { padding: $spacing-12 0; }
 }
 
-.overview_visible { opacity: 1; transform: none; }
+.ov_visible { opacity: 1; transform: none; }
 
-.overview__container { @include container; }
+.ov__container { @include container; display: flex; flex-direction: column; gap: $spacing-14; }
 
-.overview__header {
-  max-width: 720px;
-  margin-bottom: $spacing-12;
+// ── Intro row ─────────────────────────────
+.ov__intro {
+  display: grid;
+  grid-template-columns: 1fr 340px;
+  gap: $spacing-16;
+  align-items: start;
 
-  @include md { margin-bottom: $spacing-8; }
+  @include lg { grid-template-columns: 1fr 280px; gap: $spacing-10; }
+  @include md { grid-template-columns: 1fr; gap: $spacing-8; }
 }
 
-.overview__eyebrow {
+.ov__intro_text { display: flex; flex-direction: column; gap: $spacing-4; }
+
+.ov__eyebrow {
   @include section-eyebrow;
   color: $color-primary;
 }
 
-.overview__title {
-  font-size: $font-size-4xl;
-  font-weight: 800;
-  color: $color-text;
-  letter-spacing: -0.5px;
-  margin-bottom: $spacing-4;
-  line-height: 1.15;
+.ov__title {
+  font-size: $font-size-5xl; font-weight: 800; color: $color-text;
+  line-height: 1.05; letter-spacing: -1px; margin: 0;
 
+  @include lg { font-size: $font-size-4xl; }
   @include md { font-size: $font-size-3xl; }
   @include sm { font-size: $font-size-2xl; }
 }
 
-.overview__tagline {
-  font-size: $font-size-lg;
-  font-weight: 600;
-  color: $color-accent;
-  font-style: italic;
+.ov__tagline {
+  font-size: $font-size-lg; font-weight: 600;
+  color: $color-primary; letter-spacing: 0.2px;
+
+  @include sm { font-size: $font-size-base; }
 }
 
-.overview__grid {
+.ov__who_text {
+  font-size: $font-size-base; color: $color-text-light;
+  line-height: 1.8; max-width: 560px; margin: 0;
+
+  @include sm { font-size: $font-size-sm; }
+}
+
+// Impact grid — right side
+.ov__impact {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: $spacing-6;
+  gap: $spacing-4;
 
-  @include md { grid-template-columns: 1fr; }
+  @include md { grid-template-columns: repeat(4, 1fr); }
+  @include sm { grid-template-columns: repeat(2, 1fr); }
 }
 
-.overview__block {
-  padding: $spacing-8;
+.ov__impact_item {
+  display: flex; flex-direction: column; gap: $spacing-1;
+  padding: $spacing-5 $spacing-4;
   background: $surface-secondary;
-  border: 1px solid $color-gray-200;
-  border-radius: $border-radius-lg;
+  border-radius: $border-radius-md;
   border-inline-start: 3px solid $color-primary;
-}
 
-.overview__block_purpose {
-  grid-column: 1 / -1;
-  border-inline-start-color: $color-accent;
-  background: linear-gradient(135deg, $surface-secondary 0%, rgba(201, 162, 39, 0.04) 100%);
-}
-
-.overview__block_title {
-  font-size: $font-size-xs;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 1.5px;
-  color: $color-primary;
-  margin-bottom: $spacing-4;
-}
-
-.overview__block_text {
-  font-size: $font-size-sm;
-  color: $color-text-light;
-  line-height: 1.85;
-}
-
-.overview__list {
-  display: flex;
-  flex-direction: column;
-  gap: $spacing-3;
-}
-
-.overview__list_item {
-  display: flex;
-  align-items: flex-start;
-  gap: $spacing-3;
-  font-size: $font-size-sm;
-  color: $color-text;
-  line-height: 1.65;
-}
-
-.overview__list_dot {
-  width: 6px;
-  height: 6px;
-  border-radius: $border-radius-full;
-  background: $color-accent;
-  flex-shrink: 0;
-  margin-top: 7px;
-}
-
-.overview__impact {
-  grid-column: 1 / -1;
-  padding: $spacing-8;
-  background: $color-primary-dark;
-  border-radius: $border-radius-xl;
-  position: relative;
-  overflow: hidden;
-
-  &::before {
-    content: '';
-    position: absolute;
-    inset: 0;
-    background: radial-gradient(circle at 80% 20%, rgba(201, 162, 39, 0.08) 0%, transparent 50%);
-    pointer-events: none;
+  @include motion-safe {
+    .ov_visible & {
+      animation: fadeUp 0.5s ease both;
+      animation-delay: var(--delay, 0ms);
+    }
   }
 }
 
-.overview__impact_title {
-  font-size: $font-size-xs;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 1.5px;
-  color: $color-accent;
-  margin-bottom: $spacing-6;
-  position: relative;
+.ov__impact_value {
+  font-size: $font-size-3xl; font-weight: 900;
+  color: $color-primary; line-height: 1;
 }
 
-.overview__impact_grid {
+.ov__impact_label {
+  font-size: $font-size-xs; color: $color-text-muted;
+  font-weight: 600; letter-spacing: 0.3px;
+}
+
+// ── Divider ───────────────────────────────
+.ov__divider {
+  height: 1px;
+  background: linear-gradient(to right, transparent, $color-gray-200 20%, $color-gray-200 80%, transparent);
+}
+
+// ── Body: 3-column ────────────────────────
+.ov__body {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: $spacing-6;
-  position: relative;
+  grid-template-columns: repeat(3, 1fr);
+  gap: $spacing-10;
 
   @include lg { grid-template-columns: repeat(2, 1fr); }
-  @include sm { grid-template-columns: 1fr 1fr; gap: $spacing-4; }
+  @include md { grid-template-columns: 1fr; gap: $spacing-8; }
 }
 
-.overview__impact_item {
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
+.ov__col { display: flex; flex-direction: column; gap: $spacing-4; }
+
+.ov__col_badge {
+  font-size: $font-size-xs; font-weight: 700; text-transform: uppercase;
+  letter-spacing: 2px; color: $color-accent;
+  background: rgba(201,162,39,0.1); border: 1px solid rgba(201,162,39,0.25);
+  border-radius: $border-radius-full; padding: 3px $spacing-4;
+  display: inline-block; width: fit-content;
 }
 
-.overview__impact_value {
-  font-size: $font-size-4xl;
-  font-weight: 800;
-  color: $color-white;
-  letter-spacing: -1px;
-  line-height: 1;
-
-  @include sm { font-size: $font-size-3xl; }
+.ov__col_title {
+  font-size: $font-size-lg; font-weight: 800; color: $color-text;
+  line-height: 1.2; margin: 0;
 }
 
-.overview__impact_label {
-  font-size: $font-size-xs;
-  font-weight: 600;
-  color: rgba(255, 255, 255, 0.5);
-  letter-spacing: 0.3px;
+.ov__col_text {
+  font-size: $font-size-sm; color: $color-text-light;
+  line-height: 1.75; margin: 0;
+}
+
+// What we do list
+.ov__list { display: flex; flex-direction: column; gap: $spacing-3; list-style: none; margin: 0; padding: 0; }
+
+.ov__list_item {
+  display: flex; align-items: flex-start; gap: $spacing-2;
+  font-size: $font-size-sm; color: $color-text-light; line-height: 1.6;
+
+  @include motion-safe {
+    .ov_visible & {
+      animation: slideIn 0.45s ease both;
+      animation-delay: var(--delay, 0ms);
+    }
+  }
+}
+
+.ov__list_dot {
+  width: 6px; height: 6px; border-radius: $border-radius-full;
+  background: $color-accent; flex-shrink: 0; margin-top: 6px;
+}
+
+// Mission list
+.ov__mission_list { display: flex; flex-direction: column; gap: $spacing-4; list-style: none; margin: 0; padding: 0; }
+
+.ov__mission_item {
+  display: flex; gap: $spacing-3; align-items: flex-start;
+  font-size: $font-size-sm; color: $color-text-light; line-height: 1.65;
+}
+
+.ov__mission_num {
+  font-size: 10px; font-weight: 900; color: $color-accent;
+  background: rgba(201,162,39,0.08); border: 1px solid rgba(201,162,39,0.2);
+  border-radius: $border-radius-sm; padding: 2px $spacing-2;
+  flex-shrink: 0; margin-top: 2px; letter-spacing: 0.5px;
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(14px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideIn {
+  from { opacity: 0; transform: translateX(10px); }
+  to   { opacity: 1; transform: translateX(0); }
 }

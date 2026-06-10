@@ -2,7 +2,6 @@
 
 import { useTranslations } from 'next-intl';
 import Link from 'next/link';
-import Image from 'next/image';
 import { useEffect, useRef, useState } from 'react';
 import styles from './style.module.scss';
 
@@ -32,22 +31,8 @@ export default function AboutCta({ locale }: Props) {
       className={`${styles.cta} ${visible ? styles.cta_visible : ''}`}
       aria-labelledby="about-cta-title"
     >
-      <div className={styles.cta__bg_wrap} aria-hidden="true">
-        <div className={styles.cta__bg}>
-          <Image
-            src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1920&q=85"
-            alt=""
-            fill
-            sizes="100vw"
-            style={{ objectFit: 'cover', objectPosition: 'center 45%' }}
-          />
-        </div>
-      </div>
-      <div className={styles.cta__overlay} aria-hidden="true" />
-      <div className={styles.cta__overlay_vignette} aria-hidden="true" />
-
       <div className={styles.cta__container}>
-        <div className={styles.cta__eyebrow}>
+        <div>
           <span className={styles.cta__eyebrow_badge}>{t('eyebrow_badge')}</span>
         </div>
 

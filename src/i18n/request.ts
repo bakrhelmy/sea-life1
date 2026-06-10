@@ -12,10 +12,12 @@ export default getRequestConfig(async ({requestLocale}) => {
   const home    = (await import(`../features/home/i18n/${locale}.json`)).default;
   const about   = (await import(`../features/about/i18n/${locale}.json`)).default;
   const contact = (await import(`../features/contact/i18n/${locale}.json`)).default;
-  const team    = (await import(`../features/team/i18n/${locale}.json`)).default;
+  const team     = (await import(`../features/team/i18n/${locale}.json`)).default;
+  const services = (await import(`../features/services/i18n/${locale}.json`)).default;
+  const projects = (await import(`../features/projects/i18n/${locale}.json`)).default;
 
   return {
     locale,
-    messages: { ...common, home, about, contact, team }
+    messages: { ...common, home, about, contact, team, services, projects }
   };
 });

@@ -1,0 +1,159 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+.hero {
+  position: relative;
+  height: clamp(460px, 65vh, 620px);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  overflow: hidden;
+
+  @include md { height: clamp(400px, 58vh, 520px); }
+  @include sm { height: auto; min-height: 440px; }
+}
+
+.hero__bg_wrap { position: absolute; inset: 0; z-index: 0; overflow: hidden; }
+.hero__bg { position: absolute; inset: -8% 0; }
+
+.hero__overlay {
+  position: absolute; inset: 0; z-index: 1;
+  background: linear-gradient(
+    115deg,
+    rgba(5,5,4,0.93) 0%,
+    rgba(5,5,4,0.80) 40%,
+    rgba(5,5,4,0.50) 70%,
+    rgba(5,5,4,0.18) 100%
+  );
+}
+
+.hero__overlay_vignette {
+  position: absolute; inset: 0; z-index: 2;
+  background:
+    radial-gradient(ellipse 80% 50% at 50% 100%, rgba(0,0,0,0.55) 0%, transparent 70%),
+    radial-gradient(ellipse 40% 80% at 0% 50%, rgba(0,0,0,0.35) 0%, transparent 60%);
+}
+
+.hero__content {
+  position: relative;
+  z-index: 3;
+  padding: $spacing-16 $spacing-20 $spacing-14;
+  max-width: 820px;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.8s cubic-bezier(0.16,1,0.3,1), transform 0.8s cubic-bezier(0.16,1,0.3,1);
+
+  @include xl  { padding: $spacing-16 $spacing-16 $spacing-12; }
+  @include lg  { padding: $spacing-14 $spacing-12 $spacing-10; }
+  @include md  { padding: $spacing-12 $spacing-6  $spacing-8; }
+  @include sm  { padding: $spacing-10 $spacing-4  $spacing-8; }
+}
+
+.visible { opacity: 1 !important; transform: none !important; }
+
+.hero__breadcrumb {
+  display: flex; align-items: center; gap: $spacing-2;
+  font-size: $font-size-xs; margin-bottom: $spacing-5;
+
+  @include motion-safe { .visible & { animation: fadeUp 0.5s ease both 0.05s; } }
+
+  a { color: $color-accent; text-decoration: none;
+    &:hover { opacity: 0.8; } }
+  span { color: rgba(255,255,255,0.35); font-size: 10px; }
+  span:last-child { color: rgba(255,255,255,0.55); }
+}
+
+.hero__eyebrow {
+  display: flex; align-items: center; gap: $spacing-3;
+  margin-bottom: $spacing-5;
+
+  @include motion-safe { .visible & { animation: fadeUp 0.55s ease both 0.12s; } }
+}
+
+.hero__eyebrow_badge {
+  display: inline-flex; align-items: center; gap: 5px;
+  background: rgba(201,162,39,0.12); border: 1px solid rgba(201,162,39,0.35);
+  color: $color-accent; font-size: 10px; font-weight: 800;
+  letter-spacing: 2px; padding: 5px $spacing-3; border-radius: $border-radius-sm;
+}
+
+.hero__eyebrow_sep { width: 1px; height: 14px; background: rgba(255,255,255,0.2); }
+
+.hero__eyebrow_since {
+  font-size: 10px; font-weight: 600;
+  color: rgba(255,255,255,0.38); letter-spacing: 2px;
+}
+
+.hero__title {
+  display: flex; flex-direction: column; gap: $spacing-1;
+  margin-bottom: $spacing-4;
+
+  @include motion-safe { .visible & { animation: fadeUp 0.65s ease both 0.22s; } }
+}
+
+.hero__title_line1 {
+  font-size: clamp(2.2rem, 4.5vw, 3.5rem);
+  font-weight: 800; color: $color-white;
+  line-height: 1.06; letter-spacing: -1px; display: block;
+
+  @include sm { font-size: clamp(1.8rem, 7vw, 2.4rem); }
+}
+
+.hero__title_line2 {
+  font-size: clamp(1.4rem, 2.8vw, 2.2rem);
+  font-weight: 600; color: rgba(255,255,255,0.6);
+  line-height: 1.1; display: block;
+
+  @include sm { font-size: clamp(1.1rem, 5vw, 1.5rem); }
+}
+
+.hero__subtitle {
+  font-size: $font-size-base; color: rgba(255,255,255,0.58);
+  line-height: 1.75; max-width: 560px; margin-bottom: $spacing-6;
+
+  @include motion-safe { .visible & { animation: fadeUp 0.65s ease both 0.32s; } }
+  @include sm { font-size: $font-size-sm; }
+}
+
+.hero__actions {
+  margin-bottom: $spacing-6;
+
+  @include motion-safe { .visible & { animation: fadeUp 0.65s ease both 0.38s; } }
+}
+
+.hero__btn_primary {
+  display: inline-flex; align-items: center; gap: $spacing-2;
+  background: $color-white; color: $color-primary;
+  padding: 13px $spacing-8; border-radius: $border-radius-md;
+  font-weight: 700; font-size: $font-size-base;
+  text-decoration: none; border: 2px solid $color-white;
+  transition: background $transition-base, transform $transition-fast;
+
+  &:hover { background: rgba(255,255,255,0.92); transform: translateY(-2px); }
+}
+
+.hero__chips {
+  display: flex; gap: $spacing-2; flex-wrap: wrap;
+
+  @include motion-safe { .visible & { animation: fadeUp 0.65s ease both 0.46s; } }
+}
+
+.hero__chip {
+  display: inline-flex; align-items: center; gap: 5px;
+  background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.13);
+  border-radius: $border-radius-full; padding: 5px $spacing-4;
+  font-size: 11px; font-weight: 600; color: rgba(255,255,255,0.6);
+  letter-spacing: 0.3px; transition: all $transition-fast;
+
+  &:hover {
+    background: rgba(201,162,39,0.1); border-color: rgba(201,162,39,0.3);
+    color: $color-accent;
+  }
+}
+
+.hero__chip_icon { font-size: 7px; color: $color-accent; }
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(16px); }
+  to   { opacity: 1; transform: translateY(0); }
+}

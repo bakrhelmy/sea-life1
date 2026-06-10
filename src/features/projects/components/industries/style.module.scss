@@ -1,0 +1,182 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+.ind {
+  background: $surface-primary;
+  padding: $spacing-24 0;
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+
+  @include lg { padding: $spacing-20 0; }
+  @include md { padding: $spacing-16 0; }
+  @include sm { padding: $spacing-12 0; }
+}
+
+.ind_visible { opacity: 1; transform: none; }
+
+.ind__container {
+  @include container;
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-14;
+}
+
+.ind__header { max-width: 680px; }
+.ind__eyebrow { @include section-eyebrow; color: $color-primary; }
+
+.ind__title {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin-bottom: $spacing-4;
+}
+
+.ind__title_l1 {
+  font-size: $font-size-5xl;
+  font-weight: 800;
+  color: $color-text;
+  line-height: 1.05;
+  letter-spacing: -1.5px;
+  display: block;
+
+  @include lg { font-size: $font-size-4xl; }
+  @include md { font-size: $font-size-3xl; }
+  @include sm { font-size: $font-size-2xl; }
+}
+
+.ind__title_l2 {
+  font-size: $font-size-5xl;
+  font-weight: 800;
+  color: $color-primary;
+  line-height: 1.05;
+  letter-spacing: -1.5px;
+  display: block;
+
+  @include lg { font-size: $font-size-4xl; }
+  @include md { font-size: $font-size-3xl; }
+  @include sm { font-size: $font-size-2xl; }
+}
+
+.ind__subtitle {
+  font-size: $font-size-base;
+  color: $color-text-light;
+  line-height: 1.75;
+  margin: 0;
+}
+
+.ind__grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: $spacing-4;
+
+  @include xl { grid-template-columns: repeat(3, 1fr); }
+  @include md { grid-template-columns: repeat(2, 1fr); }
+  @include sm { grid-template-columns: 1fr; }
+}
+
+.ind__card {
+  position: relative;
+  padding: $spacing-6 $spacing-5;
+  background: $surface-primary;
+  border: 1px solid $color-gray-200;
+  border-radius: $border-radius-lg;
+  overflow: hidden;
+  cursor: default;
+  transition: border-color $transition-base, transform $transition-base, box-shadow $transition-base;
+
+  @include motion-safe {
+    .ind_visible & {
+      animation: cardIn 0.5s cubic-bezier(0.16, 1, 0.3, 1) both;
+      animation-delay: var(--delay, 0ms);
+    }
+  }
+
+  &::before {
+    content: '';
+    position: absolute;
+    inset-inline-start: 0;
+    top: 0;
+    bottom: 0;
+    width: 3px;
+    background: $color-primary;
+    transform: scaleY(0);
+    transform-origin: top;
+    transition: transform 0.35s ease;
+  }
+
+  &:hover, &.ind__card_hovered {
+    border-color: $color-primary;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.08);
+
+    &::before { transform: scaleY(1); }
+    .ind__icon { background: rgba(139, 0, 0, 0.1); color: $color-primary; }
+  }
+}
+
+.ind__icon {
+  width: 48px;
+  height: 48px;
+  border-radius: $border-radius-md;
+  background: $surface-secondary;
+  color: $color-gray-600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: $spacing-4;
+  transition: background $transition-base, color $transition-base;
+
+  svg { width: 22px; height: 22px; }
+}
+
+.ind__body { display: flex; flex-direction: column; gap: $spacing-3; }
+
+.ind__top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: $spacing-2;
+}
+
+.ind__name {
+  font-size: $font-size-base;
+  font-weight: 800;
+  color: $color-text;
+  line-height: 1.25;
+  margin: 0;
+}
+
+.ind__stat {
+  font-size: 9px;
+  font-weight: 700;
+  color: $color-accent;
+  background: rgba(201, 162, 39, 0.1);
+  border-radius: $border-radius-full;
+  padding: 2px $spacing-2;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.ind__desc {
+  font-size: $font-size-xs;
+  color: $color-text-light;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.ind__idx {
+  position: absolute;
+  bottom: $spacing-3;
+  inset-inline-end: $spacing-4;
+  font-size: 2.5rem;
+  font-weight: 900;
+  color: rgba(26, 26, 24, 0.04);
+  line-height: 1;
+  pointer-events: none;
+}
+
+@keyframes cardIn {
+  from { opacity: 0; transform: translateY(14px); }
+  to   { opacity: 1; transform: translateY(0); }
+}

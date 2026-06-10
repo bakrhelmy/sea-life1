@@ -2,178 +2,150 @@
 @use 'mixins' as *;
 
 .certs {
-  @include section-padding;
-  background: $surface-secondary;
-  border-top: 1px solid $color-gray-200;
-  opacity: 0;
-  transform: translateY(20px);
+  background: $surface-primary;
+  padding: $spacing-24 0;
+  opacity: 0; transform: translateY(16px);
   transition: opacity 0.7s ease, transform 0.7s ease;
+
+  @include lg { padding: $spacing-20 0; }
+  @include md { padding: $spacing-16 0; }
+  @include sm { padding: $spacing-12 0; }
 }
 
 .certs_visible { opacity: 1; transform: none; }
 
-.certs__container { @include container; }
+.certs__container { @include container; display: flex; flex-direction: column; gap: $spacing-14; }
 
-.certs__header {
-  text-align: center;
-  max-width: 680px;
-  margin: 0 auto $spacing-12;
-
-  @include md { margin-bottom: $spacing-8; }
-}
-
-.certs__eyebrow {
-  @include section-eyebrow;
-  color: $color-primary;
-}
+.certs__header { max-width: 680px; }
+.certs__eyebrow { @include section-eyebrow; color: $color-primary; }
 
 .certs__title {
-  font-size: $font-size-3xl;
-  font-weight: 800;
-  color: $color-text;
-  margin-bottom: $spacing-4;
-  letter-spacing: -0.5px;
+  font-size: $font-size-5xl; font-weight: 800; color: $color-text;
+  letter-spacing: -1px; line-height: 1.05; margin-bottom: $spacing-4;
 
-  @include md { font-size: $font-size-2xl; }
+  @include lg { font-size: $font-size-4xl; }
+  @include md { font-size: $font-size-3xl; }
+  @include sm { font-size: $font-size-2xl; }
 }
 
-.certs__subtitle {
-  font-size: $font-size-base;
-  color: $color-text-light;
-  line-height: 1.8;
-}
+.certs__subtitle { font-size: $font-size-base; color: $color-text-light; line-height: 1.75; margin: 0; }
 
+// ── Certs grid ────────────────────────────
 .certs__grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: $spacing-4;
-  margin-bottom: $spacing-10;
 
   @include lg { grid-template-columns: repeat(2, 1fr); }
-  @include sm { grid-template-columns: 1fr; }
+  @include sm { grid-template-columns: 1fr; gap: $spacing-3; }
 }
 
 .cert {
-  display: flex;
-  align-items: flex-start;
-  gap: $spacing-4;
-  padding: $spacing-5;
-  background: $color-white;
+  position: relative;
+  display: flex; align-items: center; gap: $spacing-4;
+  padding: $spacing-5 $spacing-5;
+  background: $surface-primary;
   border: 1px solid $color-gray-200;
   border-radius: $border-radius-lg;
-  transition: transform $transition-base, box-shadow $transition-base, border-color $transition-base;
-  opacity: 0;
-  transform: translateY(12px);
+  overflow: hidden; cursor: default; outline: none;
+  transition: border-color $transition-base, transform $transition-base;
 
-  .certs_visible & {
-    animation: certIn 0.5s ease forwards;
-    animation-delay: var(--delay, 0ms);
+  @include motion-safe {
+    .certs_visible & {
+      animation: certIn 0.5s cubic-bezier(0.16,1,0.3,1) both;
+      animation-delay: var(--delay, 0ms);
+    }
   }
 
-  &_hovered,
-  &:hover {
+  &:hover, &:focus-visible {
+    border-color: var(--cert-color, #{$color-primary});
     transform: translateY(-3px);
-    box-shadow: $shadow-md;
-    border-color: rgba(0, 0, 0, 0.08);
+    box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+
+    .cert__mark   { filter: grayscale(0%); opacity: 1; }
+    .cert__abbr   { color: var(--cert-color, #{$color-primary}); }
+    .cert__bar    { opacity: 1; transform: scaleX(1); }
+    .cert__check  { color: var(--cert-color, #{$color-primary}); opacity: 1; }
   }
+}
+
+.cert_hovered {
+  border-color: var(--cert-color, #{$color-primary});
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.08);
 }
 
 .cert__mark {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 4px;
-  flex-shrink: 0;
+  width: 52px; height: 52px;
+  border-radius: $border-radius-md;
+  background: $surface-secondary;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  flex-shrink: 0; position: relative; overflow: hidden;
+  filter: grayscale(100%); opacity: 0.55;
+  transition: filter $transition-base, opacity $transition-base;
 }
 
 .cert__abbr {
-  font-size: $font-size-sm;
-  font-weight: 800;
-  color: var(--cert-color, $color-primary);
-  letter-spacing: 0.5px;
+  font-size: $font-size-xs; font-weight: 900;
+  color: $color-gray-600; letter-spacing: 0.5px; z-index: 1;
+  transition: color $transition-base;
 }
 
 .cert__bar {
-  width: 28px;
-  height: 3px;
-  background: var(--cert-color, $color-primary);
-  border-radius: 2px;
+  position: absolute; bottom: 0; left: 0; right: 0; height: 3px;
+  background: var(--cert-color, #{$color-primary});
+  opacity: 0; transform: scaleX(0); transform-origin: left;
+  transition: opacity $transition-base, transform 0.3s ease;
 }
 
-.cert__body {
-  flex: 1;
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
-  min-width: 0;
-}
-
-.cert__name {
-  font-size: $font-size-sm;
-  font-weight: 700;
-  color: $color-text;
-  line-height: 1.35;
-}
-
-.cert__desc {
-  font-size: 11px;
-  color: $color-text-light;
-  line-height: 1.5;
-}
+.cert__body { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 3px; }
+.cert__name { font-size: $font-size-sm; font-weight: 700; color: $color-text; line-height: 1.3; }
+.cert__desc { font-size: 11px; color: $color-text-muted; line-height: 1.5; }
 
 .cert__check {
-  color: #16a34a;
-  flex-shrink: 0;
-  opacity: 0.8;
+  flex-shrink: 0; color: $color-gray-300; opacity: 0.5;
+  transition: color $transition-base, opacity $transition-base;
+  margin-inline-start: auto;
+  @include sm { display: none; }
 }
 
+// ── Issued certs ──────────────────────────
 .certs__issued {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: $spacing-6;
+  display: grid; grid-template-columns: 1fr 1fr; gap: $spacing-8;
   padding: $spacing-8;
-  background: $color-white;
-  border: 1px solid $color-gray-200;
+  background: $surface-secondary;
   border-radius: $border-radius-lg;
-  border-top: 3px solid $color-accent;
+  border: 1px solid $color-gray-200;
 
   @include sm { grid-template-columns: 1fr; gap: $spacing-6; }
 }
 
+.certs__issued_col { display: flex; flex-direction: column; gap: $spacing-4; }
+
 .certs__issued_title {
-  font-size: $font-size-xs;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 1.5px;
-  color: $color-primary;
-  margin-bottom: $spacing-4;
+  font-size: $font-size-sm; font-weight: 800; color: $color-text;
+  padding-bottom: $spacing-3; border-bottom: 2px solid $color-accent;
+  display: inline-block; width: fit-content;
 }
 
 .certs__issued_list {
-  display: flex;
-  flex-direction: column;
-  gap: $spacing-3;
+  list-style: none; margin: 0; padding: 0;
+  display: flex; flex-direction: column; gap: $spacing-3;
 
   li {
-    font-size: $font-size-sm;
-    color: $color-text-light;
-    line-height: 1.6;
-    padding-inline-start: $spacing-4;
-    position: relative;
+    font-size: $font-size-sm; color: $color-text-light; line-height: 1.5;
+    padding-inline-start: $spacing-4; position: relative;
 
     &::before {
       content: '';
-      position: absolute;
-      inset-inline-start: 0;
-      top: 9px;
-      width: 5px;
-      height: 5px;
-      border-radius: $border-radius-full;
+      position: absolute; inset-inline-start: 0; top: 8px;
+      width: 6px; height: 6px; border-radius: $border-radius-full;
       background: $color-accent;
     }
   }
 }
 
 @keyframes certIn {
-  to { opacity: 1; transform: translateY(0); }
+  from { opacity: 0; transform: translateY(14px); }
+  to   { opacity: 1; transform: translateY(0); }
 }

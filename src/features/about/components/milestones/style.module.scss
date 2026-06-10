@@ -2,117 +2,110 @@
 @use 'mixins' as *;
 
 .timeline {
-  @include section-padding;
-  background: $color-white;
-  opacity: 0;
-  transform: translateY(20px);
+  background: $surface-secondary;
+  padding: $spacing-24 0;
+  opacity: 0; transform: translateY(16px);
   transition: opacity 0.7s ease, transform 0.7s ease;
+
+  @include lg { padding: $spacing-20 0; }
+  @include md { padding: $spacing-16 0; }
+  @include sm { padding: $spacing-12 0; }
 }
 
 .timeline_visible { opacity: 1; transform: none; }
 
-.timeline__container { @include container; max-width: 800px; }
+.timeline__container { @include container; }
 
 .timeline__header {
-  text-align: center;
-  margin-bottom: $spacing-12;
+  max-width: 560px; margin-bottom: $spacing-16;
 
-  @include md { margin-bottom: $spacing-8; }
+  @include md { margin-bottom: $spacing-12; }
 }
 
-.timeline__eyebrow {
-  @include section-eyebrow;
-  color: $color-primary;
-}
+.timeline__eyebrow { @include section-eyebrow; color: $color-primary; }
 
 .timeline__title {
-  font-size: $font-size-3xl;
-  font-weight: 800;
-  color: $color-text;
-  margin-bottom: $spacing-4;
-  letter-spacing: -0.5px;
+  font-size: $font-size-5xl; font-weight: 800; color: $color-text;
+  letter-spacing: -1px; line-height: 1.05; margin-bottom: $spacing-4;
 
-  @include md { font-size: $font-size-2xl; }
+  @include lg { font-size: $font-size-4xl; }
+  @include md { font-size: $font-size-3xl; }
+  @include sm { font-size: $font-size-2xl; }
 }
 
 .timeline__subtitle {
-  font-size: $font-size-base;
-  color: $color-text-light;
-  line-height: 1.8;
+  font-size: $font-size-base; color: $color-text-light; line-height: 1.75; margin: 0;
 }
 
-.timeline__track {
-  position: relative;
-  padding-inline-start: $spacing-10;
+// ── Track ─────────────────────────────────
+.timeline__track { position: relative; }
 
-  @include sm { padding-inline-start: $spacing-8; }
-}
-
+// Vertical fill line
 .timeline__line {
   position: absolute;
-  inset-inline-start: 11px;
+  inset-inline-start: 19px;
   top: 8px;
-  bottom: 8px;
+  bottom: 0;
   width: 2px;
-  background: linear-gradient(180deg, $color-accent 0%, $color-primary 100%);
+  background: linear-gradient(to bottom, $color-primary, rgba(139,0,0,0.15));
   transform: scaleY(0);
   transform-origin: top;
-  border-radius: 1px;
+  z-index: 0;
+
+  @include md { inset-inline-start: 15px; }
 }
 
 .timeline__items {
-  display: flex;
-  flex-direction: column;
-  gap: $spacing-6;
+  display: flex; flex-direction: column; gap: 0;
+  position: relative; z-index: 1;
 }
 
+// ── Item ──────────────────────────────────
 .timeline__item {
-  display: grid;
-  grid-template-columns: 24px 1fr;
-  gap: $spacing-5;
-  position: relative;
-  opacity: 0;
-  transform: translateX(-12px);
+  display: flex; gap: $spacing-8; align-items: flex-start;
+  padding-bottom: $spacing-10;
 
-  .timeline_visible & {
-    animation: timelineIn 0.6s ease forwards;
-    animation-delay: var(--delay, 0ms);
+  &:last-child { padding-bottom: 0; }
+
+  @include motion-safe {
+    .timeline_visible & {
+      animation: fadeIn 0.55s cubic-bezier(0.16,1,0.3,1) both;
+      animation-delay: var(--delay, 0ms);
+    }
   }
 
-  :lang(ar) & {
-    transform: translateX(12px);
-  }
+  @include md { gap: $spacing-6; }
 }
 
 .timeline__marker {
-  display: flex;
-  justify-content: center;
-  padding-top: $spacing-5;
+  display: flex; flex-direction: column; align-items: center;
+  flex-shrink: 0; padding-top: 2px;
 }
 
 .timeline__dot {
-  width: 12px;
-  height: 12px;
+  width: 40px; height: 40px;
   border-radius: $border-radius-full;
-  background: $color-accent;
-  border: 3px solid $color-white;
-  box-shadow: 0 0 0 2px $color-primary;
+  background: $color-primary;
+  border: 3px solid $surface-secondary;
+  box-shadow: 0 0 0 1.5px $color-primary;
+  display: flex; align-items: center; justify-content: center;
   flex-shrink: 0;
+
+  @include md { width: 32px; height: 32px; }
 }
 
 .timeline__card {
+  flex: 1;
   padding: $spacing-5 $spacing-6;
-  background: $surface-secondary;
+  background: $surface-primary;
   border: 1px solid $color-gray-200;
   border-radius: $border-radius-lg;
-  border-inline-start: 3px solid $color-primary;
-  transition: box-shadow $transition-base, transform $transition-base;
+  transition: border-color $transition-base, box-shadow $transition-base, transform $transition-base;
 
   &:hover {
-    box-shadow: $shadow-md;
-    transform: translateX(4px);
-
-    :lang(ar) & { transform: translateX(-4px); }
+    border-color: $color-primary;
+    box-shadow: 0 8px 24px rgba(139,0,0,0.08);
+    transform: translateX(-2px);
   }
 
   @include sm { padding: $spacing-4 $spacing-5; }
@@ -120,26 +113,25 @@
 
 .timeline__year {
   display: inline-block;
-  font-size: $font-size-xs;
-  font-weight: 800;
-  color: $color-accent;
-  letter-spacing: 1.5px;
+  font-size: $font-size-xs; font-weight: 800;
+  color: $color-primary; letter-spacing: 1.5px;
+  background: rgba(139,0,0,0.07);
+  border: 1px solid rgba(139,0,0,0.15);
+  border-radius: $border-radius-full;
+  padding: 2px $spacing-3;
   margin-bottom: $spacing-2;
 }
 
 .timeline__item_title {
-  font-size: $font-size-lg;
-  font-weight: 700;
-  color: $color-text;
-  margin-bottom: $spacing-2;
+  font-size: $font-size-lg; font-weight: 800;
+  color: $color-text; line-height: 1.2; margin-bottom: $spacing-2;
 }
 
 .timeline__item_desc {
-  font-size: $font-size-sm;
-  color: $color-text-light;
-  line-height: 1.75;
+  font-size: $font-size-sm; color: $color-text-light; line-height: 1.65; margin: 0;
 }
 
-@keyframes timelineIn {
-  to { opacity: 1; transform: translateX(0); }
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateX(-12px); }
+  to   { opacity: 1; transform: translateX(0); }
 }
